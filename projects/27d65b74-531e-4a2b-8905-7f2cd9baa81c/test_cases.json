@@ -1,0 +1,989 @@
+{
+  "6e1f8a41-2cc8-4419-ae84-4dccc983e7a2": [
+    {
+      "id": "829bb311-5799-4906-8d06-7170bf6d5e84",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "6e1f8a41-2cc8-4419-ae84-4dccc983e7a2",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Scenario: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4",
+      "preconditions": [
+        "All scenario conditions are satisfied",
+        "System is ready for test execution"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User performs the required action in the system",
+          "expected_result": "System updates process status",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "User verifies the results",
+          "expected_result": "Results match expected values",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "User completes the workflow",
+          "expected_result": "Process completes successfully and results are saved",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Process executed successfully",
+        "All steps verified"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "auto",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "39b8075b-dbaa-4dce-b455-2ea8df958a6b": [
+    {
+      "id": "0af7a20f-8294-45d8-826e-1cf31fdc2cda",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "39b8075b-dbaa-4dce-b455-2ea8df958a6b",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Scenario: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd",
+      "preconditions": [
+        "All scenario conditions are satisfied",
+        "System is ready for test execution"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User performs the required action in the system",
+          "expected_result": "System updates process status",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "User verifies the results",
+          "expected_result": "Results match expected values",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "User completes the workflow",
+          "expected_result": "Process completes successfully and results are saved",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Process executed successfully",
+        "All steps verified"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "auto",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "1922f493-862e-409b-bc02-e67f697d00db": [
+    {
+      "id": "47dfa2c1-5b27-45e2-8f7e-9584cb0ac409",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "1922f493-862e-409b-bc02-e67f697d00db",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Scenario: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4",
+      "preconditions": [
+        "All scenario conditions are satisfied",
+        "System is ready for test execution"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User performs the required action in the system",
+          "expected_result": "System updates process status",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "User verifies the results",
+          "expected_result": "Results match expected values",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "User completes the workflow",
+          "expected_result": "Process completes successfully and results are saved",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Process executed successfully",
+        "All steps verified"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "auto",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "ee32b172-2a34-4697-9b6b-ba414becb0ed": [
+    {
+      "id": "a2bc7c7c-078b-4a50-bb4e-dccac376afdc",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "ee32b172-2a34-4697-9b6b-ba414becb0ed",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Scenario: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9",
+      "preconditions": [
+        "All scenario conditions are satisfied",
+        "System is ready for test execution"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User performs the required action in the system",
+          "expected_result": "System updates process status",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "User verifies the results",
+          "expected_result": "Results match expected values",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "User completes the workflow",
+          "expected_result": "Process completes successfully and results are saved",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Process executed successfully",
+        "All steps verified"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "auto",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "09507cc2-efe6-4ffa-82db-2a21731cd818": [
+    {
+      "id": "6223e2cf-ddc9-4b49-b2e3-88acfb262c24",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "09507cc2-efe6-4ffa-82db-2a21731cd818",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Scenario: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea",
+      "preconditions": [
+        "All scenario conditions are satisfied",
+        "System is ready for test execution"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User performs the required action in the system",
+          "expected_result": "System updates process status",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "User verifies the results",
+          "expected_result": "Results match expected values",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "User completes the workflow",
+          "expected_result": "Process completes successfully and results are saved",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Process executed successfully",
+        "All steps verified"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "auto",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "fallback": [
+    {
+      "id": "9730873f-1253-420e-8077-df0b25cd2da3",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 6",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "30880418-435a-4588-afb3-9c9ef51df627",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 7",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "2fb96f71-858a-4591-ae9d-a484430e6e39",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 8",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "8e5e5ea0-5d58-4a36-9dae-c085f75efc48",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 9",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "54a67d9f-606b-4841-9a75-dcc4a6e3698e",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 10",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "cd39dd2c-3345-4aa1-8892-adc3acf9a18f",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 11",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "fe08b83c-7778-4cc2-94cd-159db6e18faa",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 12",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "4dc174e8-aed9-4ddf-b3da-adf8762c7df6",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 13",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "c3bf36c3-8534-4743-932a-0232b13b3137",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 14",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "e99e8f63-a898-400d-9ced-f61c92cb8b05",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 15",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "4e21a63e-ffcd-4d37-bf44-33e5b195c9e4",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 16",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "5b38afc6-de55-4f96-8640-72a044581732",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 17",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "e2c623d3-83da-46cb-ba74-fb3271344972",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 18",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "63eb2eb4-047e-4a5f-8c99-3dc5b10c77d7",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 19",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "58c46756-78c2-4afd-96af-bfb8e9c9efb8",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 20",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "a6ba4b3a-1943-47c4-875e-d844d0475f55",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 21",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "12e9ecf0-656d-4af3-ba5f-932ff34a1022",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 22",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "70402dfd-b4fd-4cd5-82f3-aefbdc101109",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 23",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "b8cc68eb-7691-4c10-bedf-ba05660ee0ee",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 24",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "b6038bcb-c4e4-4373-affb-eea698f41692",
+      "chapter_id": "3d827158-19b4-4341-a262-276d9dd36c84",
+      "scenario_id": "fallback",
+      "source_document_id": "637dd904-bce9-413f-9ae6-88858ce0f842",
+      "title": "Test Case 25",
+      "preconditions": [
+        "Basic conditions are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Perform basic action",
+          "expected_result": "System updates status",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Action executed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T09:04:41.307446",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal structured fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ]
+}

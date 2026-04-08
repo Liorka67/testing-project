@@ -1,0 +1,288 @@
+{
+  "test_cases": [
+    {
+      "id": "9daa3f8c-0225-4b49-b435-b387ecb0db3d",
+      "chapter_id": "4ea53857-46da-4848-9e26-7e7152397e2b",
+      "scenario_id": "61a14b30-cb71-4bad-b24f-ea367f5f72fa",
+      "title": "בעל עסק פותח בקשה לרישוי עסק",
+      "preconditions": [
+        "המערכת רישוי עסקים פועלת",
+        "הנתונים במערכת רישוי בניה מעודכנים"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "בעל עסק נכנס למערכת רישוי עסקים",
+          "expected_result": "בעל עסק מחובר למערכת",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "מילוי טופס בקשה לרישוי עסק",
+          "expected_result": "פרטי הבקשה מוזנים במערכת",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "שליחת הבקשה למערכת רישוי בניה",
+          "expected_result": "הבקשה נשלחה בהצלחה למערכת רישוי בניה",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "קבלת אישור על קבלת הבקשה",
+          "expected_result": "המערכת מאשרת קבלת הבקשה",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "בקשה לרישוי עסק נפתחה בהצלחה במערכת"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-10T09:15:08.417314",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "המערכת רישוי עסקים",
+        "טופס בקשה לרישוי עסק",
+        "מערכת רישוי בניה",
+        "אישור קבלת הבקשה"
+      ],
+      "source_transitions": [
+        "כניסה למערכת",
+        "שליחת הבקשה",
+        "אישור קבלת הבקשה"
+      ]
+    },
+    {
+      "id": "e8e4376c-9411-4b9f-a7e0-be3ea63fd6d8",
+      "chapter_id": "4ea53857-46da-4848-9e26-7e7152397e2b",
+      "scenario_id": "b265e00c-7a19-4877-889e-b0789c127bca",
+      "title": "פותח בקשה להיתר שימוש חורג",
+      "preconditions": [
+        "מצב המערכת רישוי עסקים",
+        "מערכת רישוי בניה זמינה"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "מילוי פרטי הבקשה להיתר שימוש חורג",
+          "expected_result": "נתוני הבקשה הוזנו בהצלחה",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "שליחת הבקשה לאישור",
+          "expected_result": "הבקשה נשלחה להמשך טיפול",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "קבלת אישור ראשוני מהמערכת",
+          "expected_result": "אישור ראשוני התקבל",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "הבקשה להיתר שימוש חורג הושלמה בהצלחה"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-10T09:15:14.489694",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "מילוי פרטי הבקשה להיתר שימוש חורג",
+        "שליחת הבקשה לאישור",
+        "קבלת אישור ראשוני מהמערכת"
+      ],
+      "source_transitions": [
+        "שלב מילוי הבקשה",
+        "שלב שליחת הבקשה",
+        "שלב קבלת האישור"
+      ]
+    },
+    {
+      "id": "13477b05-f9fe-41f9-a096-a6f58a5a6d09",
+      "chapter_id": "4ea53857-46da-4848-9e26-7e7152397e2b",
+      "scenario_id": "c6001dd7-0168-4d15-8cbc-7264cd2285f2",
+      "title": "בקשה מטופלת במערכת רישוי בניה",
+      "preconditions": [
+        "המערכת רישוי בניה פעילה",
+        "הנתונים במערכת רישוי בניה מעודכנים"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "בדיקת בקשה חדשה במערכת רישוי בניה",
+          "expected_result": "הבקשה מופיעה ברשימת הבקשות",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "אישור הבקשה על ידי איש רישוי",
+          "expected_result": "הבקשה עוברת לשלב הבא",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "עדכון פרטי הבקשה במערכת רישוי עסקים",
+          "expected_result": "הנתונים מעודכנים במערכת רישוי עסקים",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "סיום תהליך הבקשה",
+          "expected_result": "הבקשה נסגרת במערכת רישוי בניה",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "הבקשה טופלה בהצלחה במערכת רישוי בניה"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-10T09:15:20.632185",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "בדיקת בקשה חדשה במערכת רישוי בניה",
+        "אישור הבקשה על ידי איש רישוי",
+        "עדכון פרטי הבקשה במערכת רישוי עסקים",
+        "סיום תהליך הבקשה"
+      ],
+      "source_transitions": [
+        "אישור בקשה",
+        "עדכון נתונים"
+      ]
+    },
+    {
+      "id": "00f51bcd-06bd-48a8-9a46-4feb4172dbdb",
+      "chapter_id": "4ea53857-46da-4848-9e26-7e7152397e2b",
+      "scenario_id": "af2b4ea6-f385-47e3-afe9-8acf30408e90",
+      "title": "יופק היתר לשימוש חורג",
+      "preconditions": [
+        "מערכת רישוי עסקים פעילה",
+        "מערכת רישוי בניה פעילה"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "כניסה למערכת רישוי עסקים",
+          "expected_result": "המערכת פועלת",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "בחירת אופציה להפקת היתר לשימוש חורג",
+          "expected_result": "המסך להפקת היתר לשימוש חורג מוצג",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "מילוי פרטי הבקשה להיתר",
+          "expected_result": "פרטי הבקשה נשמרים",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "שליחת הבקשה להיתר לשימוש חורג",
+          "expected_result": "הבקשה נשלחה בהצלחה",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "קבלת אישור על קבלת הבקשה",
+          "expected_result": "אישור קבלת הבקשה מוצג",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "היתר לשימוש חורג הונפק בהצלחה"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-10T09:15:28.477937",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "כניסה למערכת רישוי עסקים",
+        "בחירת אופציה להפקת היתר לשימוש חורג",
+        "מילוי פרטי הבקשה להיתר",
+        "שליחת הבקשה להיתר לשימוש חורג",
+        "קבלת אישור על קבלת הבקשה"
+      ],
+      "source_transitions": [
+        "בחירת אופציה להפקת היתר",
+        "שליחת הבקשה",
+        "קבלת אישור"
+      ]
+    },
+    {
+      "id": "29157c7f-c3d4-431d-ba6f-1a463a3baf5e",
+      "chapter_id": "4ea53857-46da-4848-9e26-7e7152397e2b",
+      "scenario_id": "b4f4d75c-64fb-4e5b-82c0-f7c7887b0aab",
+      "title": "בדיקת מעבר על רשומות / שיוך / מידע מוקדם / היתר",
+      "preconditions": [
+        "מערכת רישוי עסקים במצב פעיל",
+        "נתונים במערכת רישוי בניה מעודכנים"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "בדיקת רשומות במערכת רישוי בניה",
+          "expected_result": "רשומות מוצגות כראוי",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "שייך רשומה למערכת רישוי עסקים",
+          "expected_result": "הרשומה משויכת בהצלחה",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "אשר מידע מוקדם",
+          "expected_result": "מידע מוקדם מאושר",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "הנפקת היתר",
+          "expected_result": "היתר הונפק בהצלחה",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "תהליך ההנפקה הושלם בהצלחה עם כל הנתונים המעודכנים"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-10T09:15:35.870001",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "מערכת רישוי בניה",
+        "מערכת רישוי עסקים"
+      ],
+      "source_transitions": [
+        "בדיקת רשומות",
+        "שייך רשומה",
+        "אשר מידע מוקדם",
+        "הנפקת היתר"
+      ]
+    }
+  ],
+  "metadata": {
+    "exported_at": "2026-03-10T09:16:34.891919",
+    "total_count": 5,
+    "format": "json",
+    "version": "1.0"
+  }
+}

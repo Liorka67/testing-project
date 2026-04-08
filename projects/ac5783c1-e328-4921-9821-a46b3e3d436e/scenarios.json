@@ -1,0 +1,109 @@
+{
+  "14c7f464-dcc6-43ea-8eba-03eb1e556019": [
+    {
+      "id": "67fe5c77-f756-423e-9afc-9c45b68ddb4e",
+      "chapter_id": "14c7f464-dcc6-43ea-8eba-03eb1e556019",
+      "source_document_id": "728665ff-8418-42be-ac10-56811454fd79",
+      "name": "Happy Path - Create and Publish Weekly Schedule",
+      "description": null,
+      "created_at": "2026-03-29T14:29:28.887488",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "854fd009-c182-46fd-a602-f287752ec094",
+      "chapter_id": "14c7f464-dcc6-43ea-8eba-03eb1e556019",
+      "source_document_id": "728665ff-8418-42be-ac10-56811454fd79",
+      "name": "Edge Case - Maximum Night Shifts and Overtime Hours Constraints",
+      "description": null,
+      "created_at": "2026-03-29T14:29:28.887488",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "ab4a8e66-e02b-478e-af02-2f17ef18839d",
+      "chapter_id": "14c7f464-dcc6-43ea-8eba-03eb1e556019",
+      "source_document_id": "728665ff-8418-42be-ac10-56811454fd79",
+      "name": "Negative - Publish Without Manager Approval Rejection",
+      "description": null,
+      "created_at": "2026-03-29T14:29:28.887488",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "d78ac394-cf2a-47a2-b874-41e67f499464",
+      "chapter_id": "14c7f464-dcc6-43ea-8eba-03eb1e556019",
+      "source_document_id": "728665ff-8418-42be-ac10-56811454fd79",
+      "name": "Edge Case - Minimum Break Between Shifts Boundary Validation",
+      "description": null,
+      "created_at": "2026-03-29T14:29:28.887488",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "cd7beaf3-c2d0-4325-bfae-b31cb4646979",
+      "chapter_id": "14c7f464-dcc6-43ea-8eba-03eb1e556019",
+      "source_document_id": "728665ff-8418-42be-ac10-56811454fd79",
+      "name": "Negative - Shift Manager Role Unassigned Violation Detection",
+      "description": null,
+      "created_at": "2026-03-29T14:29:28.887488",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    }
+  ]
+}

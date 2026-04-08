@@ -1,0 +1,1235 @@
+{
+  "73a1473c-e147-4aba-b94b-b26828c1fa08": [
+    {
+      "id": "b09b1aee-ab0b-4d7e-aca1-de595415cb8d",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "73a1473c-e147-4aba-b94b-b26828c1fa08",
+      "source_document_id": "",
+      "title": "\u05d0\u05d9\u05e9\u05d5\u05e8 \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05d1\u05e2\u05ea \u05d7\u05e6\u05d9\u05d9\u05ea \u05d7\u05d5\u05d3\u05e9\u05d9\u05dd \u05e2\u05dd \u05d4\u05d2\u05d1\u05dc\u05d5\u05ea \u05e9\u05e2\u05d5\u05ea \u05e0\u05d5\u05e1\u05e4\u05d5\u05ea \u05de\u05e6\u05d8\u05d1\u05e8\u05d5\u05ea",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Log in to the system as a department manager and navigate to the Weekly Work Schedule screen.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Create a new work schedule for a week that spans across two calendar months (for example, the last week of month 1 and the first days of month 2).",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Add shifts to supervisors in the schedule, ensuring that the total accumulated overtime hours approach or exceed the monthly limit set by business rules.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Add additional shifts that would cause the accumulated overtime hours to exceed the allowed monthly threshold when crossing into the next month.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Attempt to save and publish the schedule with the overtime hour restrictions in place.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Verify that the system displays a validation warning or error message indicating that the accumulated overtime hours exceed the allowed limit for one or both months.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:13.381027",
+      "version": 1,
+      "metadata": {
+        "plain_text": "# Test Case: Shift Approval When Crossing Months with Accumulated Overtime Hour Restrictions\n\nStep 1: Log in to the system as a department manager and navigate to the Weekly Work Schedule screen.\n\nStep 2: Create a new work schedule for a week that spans across two calendar months (for example, the last week of month 1 and the first days of month 2).\n\nStep 3: Add shifts to supervisors in the schedule, ensuring that the total accumulated overtime hours approach or exceed the monthly limit set by business rules.\n\nStep 4: Add additional shifts that would cause the accumulated overtime hours to exceed the allowed monthly threshold when crossing into the next month.\n\nStep 5: Attempt to save and publish the schedule with the overtime hour restrictions in place.\n\nStep 6: Verify that the system displays a validation warning or error message indicating that the accumulated overtime hours exceed the allowed limit for one or both months.\n\nExpected result: The system prevents publishing the schedule and requires the manager to either remove overtime shifts, adjust the schedule to comply with overtime restrictions, or obtain special approval before the schedule can be published to supervisors.",
+        "mode": "emergency",
+        "source": "plain_text"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "91a04ed0-cca0-43ef-9ad2-0cd25e38291f": [
+    {
+      "id": "21db5f7f-d3d2-4f7d-a98b-a1dcf68a1661",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "91a04ed0-cca0-43ef-9ad2-0cd25e38291f",
+      "source_document_id": "",
+      "title": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Log in to the system as a district manager and navigate to the weekly work schedule screen (Screen 2).",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Select a specific week and click the button to create a new work schedule for the selected week.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Add shifts to the schedule by clicking the dedicated button above the schedule grid and selecting shift types (departmental or cross-departmental).",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Modify an existing shift by clicking on it and changing its type from the available options in the schedule.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Review the completed schedule to ensure all business rules are met, including proper shift distribution and constraint compliance.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Submit the schedule for approval by clicking the publish button and wait for the district manager approval notification.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:15.991082",
+      "version": 1,
+      "metadata": {
+        "plain_text": "Step 1: Log in to the system as a district manager and navigate to the weekly work schedule screen (Screen 2).\n\nStep 2: Select a specific week and click the button to create a new work schedule for the selected week.\n\nStep 3: Add shifts to the schedule by clicking the dedicated button above the schedule grid and selecting shift types (departmental or cross-departmental).\n\nStep 4: Modify an existing shift by clicking on it and changing its type from the available options in the schedule.\n\nStep 5: Review the completed schedule to ensure all business rules are met, including proper shift distribution and constraint compliance.\n\nStep 6: Submit the schedule for approval by clicking the publish button and wait for the district manager approval notification.\n\nExpected result: The weekly work schedule is successfully created with all shifts properly configured, saved in the system, and submitted for manager approval without any validation errors or constraint violations.",
+        "mode": "emergency",
+        "source": "plain_text"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "deb76c6a-a425-424a-8be9-f34e9bd8c445": [
+    {
+      "id": "ec11aff3-bf24-49c0-850c-308e1b5da7a3",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "deb76c6a-a425-424a-8be9-f34e9bd8c445",
+      "source_document_id": "",
+      "title": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Log in to the system as a district manager and navigate to the weekly work schedule screen.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Create a new work schedule for the current week by clicking the new schedule button and verify the empty schedule grid appears.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Add multiple shifts to different days using the dedicated shift button above the schedule, ensuring you add shifts that comply with business constraints.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Attempt to publish the schedule without manager approval by clicking the publish button and verify that the system displays an error message stating approval is required.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Request manager approval for the schedule and wait for the approval status to change to approved in the system.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Once approved, publish the schedule to supervisors and verify that all supervisors receive notification of the published schedule.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:18.969243",
+      "version": 1,
+      "metadata": {
+        "plain_text": "# Test Case: Weekly Work Schedule Screen - Business Rules - Multiple Constraints Apply\n\nStep 1: Log in to the system as a district manager and navigate to the weekly work schedule screen.\n\nStep 2: Create a new work schedule for the current week by clicking the new schedule button and verify the empty schedule grid appears.\n\nStep 3: Add multiple shifts to different days using the dedicated shift button above the schedule, ensuring you add shifts that comply with business constraints.\n\nStep 4: Attempt to publish the schedule without manager approval by clicking the publish button and verify that the system displays an error message stating approval is required.\n\nStep 5: Request manager approval for the schedule and wait for the approval status to change to approved in the system.\n\nStep 6: Once approved, publish the schedule to supervisors and verify that all supervisors receive notification of the published schedule.\n\nExpected result: The system enforces the business rule that schedules can only be published after manager approval is obtained, and all shifts are created and published successfully while maintaining all applicable business constraints and rules.",
+        "mode": "emergency",
+        "source": "plain_text"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "4bfbd85a-f8f4-4886-bef7-71ecdb42b2da": [
+    {
+      "id": "a61fadf8-fee5-4b13-930e-54e7a4dc713a",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "4bfbd85a-f8f4-4886-bef7-71ecdb42b2da",
+      "source_document_id": "",
+      "title": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the weekly work schedule screen as a district manager.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Click the button to create a new work schedule for the current week.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Attempt to add a shift by entering invalid data such as a negative number for shift hours or a date that is outside the selected week.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Try to save the schedule with the invalid input values.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Verify that the system displays an error message rejecting the invalid input and preventing the schedule from being saved.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Confirm that the invalid data is not stored in the system and the schedule remains in its previous state.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:22.260123",
+      "version": 1,
+      "metadata": {
+        "plain_text": "# Test Case: Screen 2 - Weekly Work Schedule - Negative Case - Invalid Input Rejected\n\nStep 1: Open the weekly work schedule screen as a district manager.\n\nStep 2: Click the button to create a new work schedule for the current week.\n\nStep 3: Attempt to add a shift by entering invalid data such as a negative number for shift hours or a date that is outside the selected week.\n\nStep 4: Try to save the schedule with the invalid input values.\n\nStep 5: Verify that the system displays an error message rejecting the invalid input and preventing the schedule from being saved.\n\nStep 6: Confirm that the invalid data is not stored in the system and the schedule remains in its previous state.\n\nExpected result: The system rejects the invalid input with a clear error message, prevents the save operation from completing, and maintains data integrity by not storing any incorrect values in the weekly work schedule.",
+        "mode": "emergency",
+        "source": "plain_text"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "3ac9fd40-a78a-4791-bae8-29ec84553335": [
+    {
+      "id": "05069dc2-4860-45e8-bdd3-69749128fd61",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "3ac9fd40-a78a-4791-bae8-29ec84553335",
+      "source_document_id": "",
+      "title": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the weekly work schedule screen and verify that the interface displays the current week with all available shift types (departmental and cross-departmental).",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Attempt to create a new work schedule for a week that has already been published and verify that the system prevents modification or displays an appropriate warning message.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Try to add a shift that exceeds the maximum allowed hours per inspector for the week and confirm that the system validates and rejects the entry with an error message.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Attempt to publish a work schedule without obtaining manager approval and verify that the system blocks the publication action and requires approval confirmation.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Add a shift using the dedicated button, then immediately delete it, and confirm that the deletion is processed correctly without affecting other shifts in the schedule.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Copy a schedule from the previous week and modify one shift type, then save the changes and verify that only the modified shift is updated while other shifts remain unchanged.",
+          "expected_result": "Outcome verified",
+          "notes": null
+        },
+        {
+          "step_number": 7,
+          "action": "Navigate forward and backward between multiple weeks using the navigation buttons and attempt to publish a schedule from a past week, then verify that the system enforces the business rule that only c",
+          "expected_result": "Outcome verified",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.975387",
+      "version": 1,
+      "metadata": {
+        "plain_text": "Step 1: Open the weekly work schedule screen and verify that the interface displays the current week with all available shift types (departmental and cross-departmental).\n\nStep 2: Attempt to create a new work schedule for a week that has already been published and verify that the system prevents modification or displays an appropriate warning message.\n\nStep 3: Try to add a shift that exceeds the maximum allowed hours per inspector for the week and confirm that the system validates and rejects the entry with an error message.\n\nStep 4: Attempt to publish a work schedule without obtaining manager approval and verify that the system blocks the publication action and requires approval confirmation.\n\nStep 5: Add a shift using the dedicated button, then immediately delete it, and confirm that the deletion is processed correctly without affecting other shifts in the schedule.\n\nStep 6: Copy a schedule from the previous week and modify one shift type, then save the changes and verify that only the modified shift is updated while other shifts remain unchanged.\n\nStep 7: Navigate forward and backward between multiple weeks using the navigation buttons and attempt to publish a schedule from a past week, then verify that the system enforces the business rule that only current or future schedules can be published.\n\nExpected result: All boundary conditions are properly handled with appropriate validation messages, the system prevents invalid operations, and the business rule requiring manager approval before publishing is consistently enforced across all test scenarios.",
+        "mode": "emergency",
+        "source": "plain_text"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "": [
+    {
+      "id": "61bc68ff-28a1-44e9-a3b3-809f2e290c4d",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 6",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 6",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 6",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.975387",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "1069ae60-fd47-4108-9cb2-c63ea810f8bc",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 7",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 7",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 7",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.975387",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "193e7b27-5a2a-46c1-b7ee-1da867f1fe8d",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 8",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 8",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 8",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.975387",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "ec57f4c1-1bee-44a3-97a4-f7528f6bd323",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 9",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 9",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 9",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.975387",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "577cb452-56f4-4f0c-98d0-700f36b59886",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 10",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 10",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 10",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.975387",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "af4e83f6-91c5-4239-94d2-f8d4cecb60b4",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 11",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 11",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 11",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.975387",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "e86f2a11-06c1-4504-93fb-c842d69b3cbe",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 12",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 12",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 12",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.975387",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "7eef98d3-a95d-4c13-8113-e0931ce2cef7",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 13",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 13",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 13",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.975387",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "fb2450a7-6677-4198-adad-bf510d365857",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 14",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 14",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 14",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.975387",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "68ef02e6-9273-4aef-8547-7e0d7fcf7b0f",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 15",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 15",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 15",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.975387",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "7c11f53d-77bb-4662-94a5-a0abf042d1b9",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 16",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 16",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 16",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.975387",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "158d15e1-7232-47b2-ae52-1dbcfbfd1d32",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 17",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 17",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 17",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.975387",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "94f0f85f-354e-48ba-b2d7-689621f4d7b6",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 18",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 18",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 18",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.975387",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "7c267d90-86ff-4b5c-b8de-cf92d332480b",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 19",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 19",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 19",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.975387",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "55dc2ea9-8d3c-4775-b873-68118fc12cc8",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 20",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 20",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 20",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.975387",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "42d58eb8-0640-4a59-bb84-2fff2ba477b1",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 21",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 21",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 21",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.978724",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "7cc73e10-e64d-4331-914b-e23852e50887",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 22",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 22",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 22",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.978724",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "2479b1f2-fdaa-41b2-83da-205202aab7b0",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 23",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 23",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 23",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.978724",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "6349ad96-c6d2-4443-9899-65030dbcaaca",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 24",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 24",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 24",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.978724",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "ad913ce9-296d-4ee8-9ff5-9155605e6fb1",
+      "chapter_id": "3ac5bf7a-6368-46c0-b5ac-389accbda806",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 25",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 25",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 25",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-02T10:10:26.978724",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ]
+}

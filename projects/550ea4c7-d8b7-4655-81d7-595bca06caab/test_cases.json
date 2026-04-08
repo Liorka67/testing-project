@@ -1,0 +1,479 @@
+{
+  "d9306411-bdab-4fe0-b716-60c1ef8caee4": [
+    {
+      "id": "4a6e704f-4009-418f-9063-dd5ce9079e0a",
+      "chapter_id": "53f87022-1650-4d12-98cc-fa48f7ab28cd",
+      "scenario_id": "d9306411-bdab-4fe0-b716-60c1ef8caee4",
+      "source_document_id": "",
+      "title": "\u05d9\u05e6\u05d9\u05e8\u05ea \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 \u05d7\u05d3\u05e9 \u05dc\u05e9\u05d1\u05d5\u05e2 \u05e0\u05d1\u05d7\u05e8",
+      "preconditions": [
+        "\u05d4\u05de\u05e9\u05ea\u05de\u05e9 \u05d4\u05d5\u05d0 \u05de\u05e0\u05d4\u05dc \u05e0\u05e4\u05d4 \u05e2\u05dd \u05d4\u05e8\u05e9\u05d0\u05d5\u05ea \u05de\u05dc\u05d0\u05d5\u05ea",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05db\u05d9\u05dc\u05d4 \u05d4\u05d2\u05d3\u05e8\u05d5\u05ea \u05d0\u05d2\u05e4\u05d9\u05d5\u05ea \u05ea\u05e7\u05e4\u05d5\u05ea",
+        "\u05e7\u05d9\u05d9\u05de\u05d9\u05dd \u05e4\u05e7\u05d7\u05d9\u05dd \u05e8\u05e9\u05d5\u05de\u05d9\u05dd \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+        "\u05e7\u05d9\u05d9\u05de\u05d5\u05ea \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05de\u05d5\u05d2\u05d3\u05e8\u05d5\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05e4\u05ea\u05d7 \u05d0\u05ea \u05de\u05e1\u05da \u05e1\u05d9\u05d3\u05d5\u05e8 \u05d4\u05e2\u05d1\u05d5\u05d3\u05d4 \u05d4\u05e9\u05d1\u05d5\u05e2\u05d9",
+          "expected_result": "\u05de\u05e1\u05da \u05e1\u05d9\u05d3\u05d5\u05e8 \u05d4\u05e2\u05d1\u05d5\u05d3\u05d4 \u05e0\u05d8\u05e2\u05df \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05e2\u05dd \u05dc\u05d5\u05d7 \u05e9\u05d1\u05d5\u05e2\u05d9 \u05e8\u05d9\u05e7 \u05d0\u05d5 \u05e2\u05dd \u05e0\u05ea\u05d5\u05e0\u05d9\u05dd \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05d1\u05d7\u05e8 \u05e9\u05d1\u05d5\u05e2 \u05e1\u05e4\u05e6\u05d9\u05e4\u05d9 \u05de\u05ea\u05d5\u05da \u05d1\u05d7\u05d9\u05e8\u05ea \u05ea\u05d0\u05e8\u05d9\u05db\u05d9\u05dd",
+          "expected_result": "\u05d4\u05e9\u05d1\u05d5\u05e2 \u05d4\u05e0\u05d1\u05d7\u05e8 \u05de\u05d5\u05e6\u05d2 \u05d1\u05db\u05d5\u05ea\u05e8\u05ea \u05d4\u05de\u05e1\u05da \u05d5\u05d4\u05d4\u05d2\u05d3\u05e8\u05d5\u05ea \u05de\u05ea\u05e2\u05d3\u05db\u05e0\u05d5\u05ea \u05d1\u05d4\u05ea\u05d0\u05dd",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05dc\u05d7\u05e5 \u05e2\u05dc \u05db\u05e4\u05ea\u05d5\u05e8 '\u05d4\u05d5\u05e1\u05e3 \u05de\u05e9\u05de\u05e8\u05ea' \u05de\u05e2\u05dc \u05d4\u05dc\u05d5\u05d7 \u05d4\u05e9\u05d1\u05d5\u05e2\u05d9",
+          "expected_result": "\u05e4\u05d5\u05e4\u05d0\u05e4 '\u05d4\u05d5\u05e1\u05e3 \u05de\u05e9\u05de\u05e8\u05ea' \u05e0\u05e4\u05ea\u05d7 \u05e2\u05dd DDL \u05e9\u05dc \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05d6\u05de\u05d9\u05e0\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "\u05d1\u05d7\u05e8 \u05de\u05e9\u05de\u05e8\u05ea \u05de\u05ea\u05d5\u05da \u05d4-DDL \u05d1\u05e4\u05d5\u05e4\u05d0\u05e4",
+          "expected_result": "\u05d4\u05de\u05e9\u05de\u05e8\u05ea \u05d4\u05e0\u05d1\u05d7\u05e8\u05ea \u05de\u05d5\u05e6\u05d2\u05ea \u05db\u05d1\u05d7\u05d9\u05e8\u05d4 \u05d1\u05e4\u05d5\u05e4\u05d0\u05e4",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "\u05dc\u05d7\u05e5 \u05e2\u05dc \u05db\u05e4\u05ea\u05d5\u05e8 '\u05d4\u05d5\u05e1\u05e3' \u05d1\u05e4\u05d5\u05e4\u05d0\u05e4",
+          "expected_result": "\u05d4\u05de\u05e9\u05de\u05e8\u05ea \u05de\u05ea\u05d5\u05d5\u05e1\u05e4\u05ea \u05dc\u05dc\u05d5\u05d7 \u05d4\u05e9\u05d1\u05d5\u05e2\u05d9 \u05d1\u05ea\u05d0 \u05d4\u05de\u05ea\u05d0\u05d9\u05dd \u05dc\u05d9\u05d5\u05dd \u05d5\u05e9\u05e2\u05d4",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "\u05d1\u05d7\u05e8 \u05e4\u05e7\u05d7 \u05de\u05ea\u05d5\u05da DDL \u05d1\u05ea\u05d0 \u05d4\u05de\u05e9\u05de\u05e8\u05ea",
+          "expected_result": "\u05e9\u05dd \u05d4\u05e4\u05e7\u05d7 \u05de\u05d5\u05e6\u05d2 \u05d1\u05ea\u05d0 \u05d4\u05de\u05e9\u05de\u05e8\u05ea \u05e2\u05dd \u05d0\u05d9\u05d9\u05e7\u05d5\u05e0\u05d9 \u05e8\u05d9\u05e9\u05d9\u05d5\u05df \u05d5\u05d2\u05d5\u05d3\u05dc \u05e9\u05e2\u05d5\u05ea \u05e0\u05d5\u05e1\u05e4\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 7,
+          "action": "\u05d7\u05d6\u05d5\u05e8 \u05e2\u05dc \u05d4\u05d5\u05e1\u05e4\u05ea \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05e0\u05d5\u05e1\u05e4\u05d5\u05ea \u05db\u05e0\u05d3\u05e8\u05e9",
+          "expected_result": "\u05db\u05dc \u05de\u05e9\u05de\u05e8\u05d4 \u05e0\u05d5\u05e1\u05e4\u05ea \u05de\u05ea\u05d5\u05d5\u05e1\u05e4\u05ea \u05dc\u05dc\u05d5\u05d7 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+          "notes": null
+        },
+        {
+          "step_number": 8,
+          "action": "\u05dc\u05d7\u05e5 \u05e2\u05dc \u05db\u05e4\u05ea\u05d5\u05e8 '\u05e9\u05de\u05d5\u05e8' \u05d1\u05e1\u05e8\u05d2\u05dc \u05d4\u05e4\u05e2\u05d5\u05dc\u05d5\u05ea",
+          "expected_result": "\u05e1\u05d9\u05d3\u05d5\u05e8 \u05d4\u05e2\u05d1\u05d5\u05d3\u05d4 \u05e0\u05e9\u05de\u05e8 \u05d1\u05de\u05e2\u05e8\u05db\u05ea \u05d5\u05de\u05d5\u05e6\u05d2\u05ea \u05d4\u05d5\u05d3\u05e2\u05ea \u05d0\u05d9\u05e9\u05d5\u05e8 \u05e9\u05de\u05d9\u05e8\u05d4",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 \u05d7\u05d3\u05e9 \u05e0\u05d5\u05e6\u05e8 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05e2\u05dd \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05d5\u05e4\u05e7\u05d7\u05d9\u05dd \u05de\u05d0\u05d5\u05d9\u05e9\u05d9\u05dd"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:41:29.206877",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "d521a376-8923-4a30-8504-d396feeabef4": [
+    {
+      "id": "694da77a-9c65-4bea-9616-f5808be26d88",
+      "chapter_id": "53f87022-1650-4d12-98cc-fa48f7ab28cd",
+      "scenario_id": "d521a376-8923-4a30-8504-d396feeabef4",
+      "source_document_id": "",
+      "title": "\u05e4\u05e8\u05e1\u05d5\u05dd \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05dc\u05d0\u05d7\u05e8 \u05d0\u05d9\u05e9\u05d5\u05e8 \u05de\u05e0\u05d4\u05dc",
+      "preconditions": [
+        "\u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 \u05e7\u05d9\u05d9\u05dd \u05d5\u05e2\u05e8\u05d5\u05da \u05d1\u05d4\u05e9\u05dc\u05de\u05d5\u05ea",
+        "\u05db\u05dc \u05d4\u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05de\u05d0\u05d5\u05d9\u05e9\u05d5\u05ea \u05d1\u05e4\u05e7\u05d7\u05d9\u05dd",
+        "\u05db\u05dc \u05d4\u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d4\u05e2\u05e1\u05e7\u05d9\u05d9\u05dd \u05de\u05ea\u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e9\u05ea\u05de\u05e9 \u05d4\u05d5\u05d0 \u05de\u05e0\u05d4\u05dc \u05e0\u05e4\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05e4\u05ea\u05d7 \u05d0\u05ea \u05de\u05e1\u05da \u05e1\u05d9\u05d3\u05d5\u05e8 \u05d4\u05e2\u05d1\u05d5\u05d3\u05d4 \u05d4\u05e9\u05d1\u05d5\u05e2\u05d9 \u05e2\u05dd \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e7\u05d9\u05d9\u05dd",
+          "expected_result": "\u05e1\u05d9\u05d3\u05d5\u05e8 \u05d4\u05e2\u05d1\u05d5\u05d3\u05d4 \u05d4\u05e7\u05d9\u05d9\u05dd \u05de\u05d5\u05e6\u05d2 \u05d1\u05dc\u05d5\u05d7 \u05d4\u05e9\u05d1\u05d5\u05e2\u05d9 \u05e2\u05dd \u05db\u05dc \u05d4\u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05d5\u05d4\u05e4\u05e7\u05d7\u05d9\u05dd",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05d1\u05d3\u05d5\u05e7 \u05e9\u05db\u05dc \u05d4\u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05e2\u05d5\u05de\u05d3\u05d5\u05ea \u05d1\u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d4\u05e2\u05e1\u05e7\u05d9\u05d9\u05dd",
+          "expected_result": "\u05d0\u05d9\u05df \u05d4\u05d5\u05d3\u05e2\u05d5\u05ea \u05e9\u05d2\u05d9\u05d0\u05d4 \u05d0\u05d5 \u05d0\u05d6\u05d4\u05e8\u05d4 \u05e2\u05dc \u05d4\u05e4\u05e8\u05d5\u05ea \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05dc\u05d7\u05e5 \u05e2\u05dc \u05db\u05e4\u05ea\u05d5\u05e8 '\u05e4\u05e8\u05e1\u05dd' \u05d1\u05e1\u05e8\u05d2\u05dc \u05d4\u05e4\u05e2\u05d5\u05dc\u05d5\u05ea",
+          "expected_result": "\u05d3\u05d9\u05d0\u05dc\u05d5\u05d2 \u05d0\u05d9\u05e9\u05d5\u05e8 \u05de\u05d5\u05e4\u05d9\u05e2 \u05e2\u05dd \u05e4\u05e8\u05d8\u05d9 \u05d4\u05e1\u05d9\u05d3\u05d5\u05e8 \u05dc\u05e4\u05e8\u05e1\u05d5\u05dd",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "\u05d0\u05e9\u05e8 \u05d0\u05ea \u05e4\u05e8\u05e1\u05d5\u05dd \u05d4\u05e1\u05d9\u05d3\u05d5\u05e8 \u05d1\u05d3\u05d9\u05d0\u05dc\u05d5\u05d2",
+          "expected_result": "\u05d4\u05d3\u05d9\u05d0\u05dc\u05d5\u05d2 \u05e0\u05e1\u05d2\u05e8 \u05d5\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d1\u05d3\u05ea \u05d0\u05ea \u05d1\u05e7\u05e9\u05ea \u05d4\u05e4\u05e8\u05e1\u05d5\u05dd",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "\u05d4\u05de\u05ea\u05df \u05dc\u05d4\u05e9\u05dc\u05de\u05ea \u05ea\u05d4\u05dc\u05d9\u05da \u05d4\u05e4\u05e8\u05e1\u05d5\u05dd",
+          "expected_result": "\u05d4\u05d5\u05d3\u05e2\u05ea \u05d4\u05e6\u05dc\u05d7\u05d4 \u05de\u05d5\u05e6\u05d2\u05ea \u05d4\u05de\u05e6\u05d9\u05d9\u05e0\u05ea \u05e9\u05d4\u05e1\u05d9\u05d3\u05d5\u05e8 \u05e4\u05d5\u05e8\u05e1\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05dc\u05e4\u05e7\u05d7\u05d9\u05dd",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "\u05d1\u05d3\u05d5\u05e7 \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05e1\u05d9\u05d3\u05d5\u05e8 \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05e1\u05d9\u05d3\u05d5\u05e8 \u05de\u05e9\u05ea\u05e0\u05d4 \u05dc'\u05e4\u05d5\u05e8\u05e1\u05dd' \u05d5\u05d6\u05de\u05df \u05d4\u05e4\u05e8\u05e1\u05d5\u05dd \u05e8\u05e9\u05d5\u05dd",
+          "notes": null
+        },
+        {
+          "step_number": 7,
+          "action": "\u05d0\u05de\u05ea \u05e9\u05d4\u05e4\u05e7\u05d7\u05d9\u05dd \u05e7\u05d9\u05d1\u05dc\u05d5 \u05d4\u05ea\u05e8\u05d0\u05d4 \u05e2\u05dc \u05d4\u05e1\u05d9\u05d3\u05d5\u05e8 \u05d4\u05d7\u05d3\u05e9",
+          "expected_result": "\u05d4\u05d5\u05d3\u05e2\u05d5\u05ea \u05d0\u05d5 \u05d4\u05ea\u05e8\u05d0\u05d5\u05ea \u05e0\u05e9\u05dc\u05d7\u05d5 \u05dc\u05db\u05dc \u05d4\u05e4\u05e7\u05d7\u05d9\u05dd \u05d4\u05de\u05d0\u05d5\u05d9\u05e9\u05d9\u05dd \u05d1\u05e1\u05d9\u05d3\u05d5\u05e8",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05e1\u05d9\u05d3\u05d5\u05e8 \u05d4\u05e2\u05d1\u05d5\u05d3\u05d4 \u05e4\u05d5\u05e8\u05e1\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05db\u05dc \u05d4\u05e4\u05e7\u05d7\u05d9\u05dd \u05e7\u05d9\u05d1\u05dc\u05d5 \u05d4\u05ea\u05e8\u05d0\u05d4 \u05e2\u05dc \u05d4\u05e1\u05d9\u05d3\u05d5\u05e8 \u05d4\u05d7\u05d3\u05e9"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:41:29.206877",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "f9346560-f284-43cc-9626-1473b7978721": [
+    {
+      "id": "bd428698-2b22-41ee-8ef5-14070de25cb9",
+      "chapter_id": "53f87022-1650-4d12-98cc-fa48f7ab28cd",
+      "scenario_id": "f9346560-f284-43cc-9626-1473b7978721",
+      "source_document_id": "",
+      "title": "\u05d4\u05e2\u05ea\u05e7\u05ea \u05e1\u05d9\u05d3\u05d5\u05e8 \u05de\u05e9\u05d1\u05d5\u05e2 \u05e7\u05d5\u05d3\u05dd \u05db\u05d1\u05e1\u05d9\u05e1 \u05dc\u05e9\u05d9\u05e0\u05d5\u05d9\u05d9\u05dd",
+      "preconditions": [
+        "\u05e7\u05d9\u05d9\u05dd \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05de\u05dc\u05d0 \u05de\u05e9\u05d1\u05d5\u05e2 \u05e7\u05d5\u05d3\u05dd",
+        "\u05d4\u05de\u05e9\u05ea\u05de\u05e9 \u05e0\u05de\u05e6\u05d0 \u05d1\u05de\u05e1\u05da \u05e1\u05d9\u05d3\u05d5\u05e8 \u05d4\u05e2\u05d1\u05d5\u05d3\u05d4 \u05d4\u05e9\u05d1\u05d5\u05e2\u05d9",
+        "\u05d1\u05d7\u05e8 \u05e9\u05d1\u05d5\u05e2 \u05d7\u05d3\u05e9 \u05e9\u05d0\u05dc\u05d9\u05d5 \u05e8\u05d5\u05e6\u05d9\u05dd \u05dc\u05d4\u05e2\u05ea\u05d9\u05e7"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05e4\u05ea\u05d7 \u05d0\u05ea \u05de\u05e1\u05da \u05e1\u05d9\u05d3\u05d5\u05e8 \u05d4\u05e2\u05d1\u05d5\u05d3\u05d4 \u05d4\u05e9\u05d1\u05d5\u05e2\u05d9",
+          "expected_result": "\u05de\u05e1\u05da \u05e1\u05d9\u05d3\u05d5\u05e8 \u05d4\u05e2\u05d1\u05d5\u05d3\u05d4 \u05e0\u05d8\u05e2\u05df \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05d1\u05d7\u05e8 \u05e9\u05d1\u05d5\u05e2 \u05d7\u05d3\u05e9 \u05e9\u05d0\u05dc\u05d9\u05d5 \u05ea\u05e8\u05e6\u05d4 \u05dc\u05d4\u05e2\u05ea\u05d9\u05e7 \u05d0\u05ea \u05d4\u05e1\u05d9\u05d3\u05d5\u05e8",
+          "expected_result": "\u05dc\u05d5\u05d7 \u05d4\u05e9\u05d1\u05d5\u05e2\u05d9 \u05de\u05ea\u05e2\u05d3\u05db\u05df \u05dc\u05e9\u05d1\u05d5\u05e2 \u05d4\u05e0\u05d1\u05d7\u05e8",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05dc\u05d7\u05e5 \u05e2\u05dc \u05db\u05e4\u05ea\u05d5\u05e8 '\u05d4\u05e2\u05ea\u05e7 \u05de\u05e9\u05d1\u05d5\u05e2 \u05e7\u05d5\u05d3\u05dd' \u05d1\u05e1\u05e8\u05d2\u05dc \u05d4\u05e4\u05e2\u05d5\u05dc\u05d5\u05ea",
+          "expected_result": "\u05d3\u05d9\u05d0\u05dc\u05d5\u05d2 \u05d0\u05d9\u05e9\u05d5\u05e8 \u05de\u05d5\u05e4\u05d9\u05e2 \u05d4\u05de\u05d1\u05e7\u05e9 \u05d0\u05d9\u05e9\u05d5\u05e8 \u05dc\u05d4\u05e2\u05ea\u05e7\u05d4",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "\u05d0\u05e9\u05e8 \u05d0\u05ea \u05d1\u05e7\u05e9\u05ea \u05d4\u05d4\u05e2\u05ea\u05e7\u05d4 \u05d1\u05d3\u05d9\u05d0\u05dc\u05d5\u05d2",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e9\u05ea\u05d7\u05d6\u05e8\u05ea \u05d0\u05ea \u05e1\u05d9\u05d3\u05d5\u05e8 \u05d4\u05e9\u05d1\u05d5\u05e2 \u05d4\u05e7\u05d5\u05d3\u05dd",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "\u05d4\u05de\u05ea\u05df \u05dc\u05d4\u05e9\u05dc\u05de\u05ea \u05ea\u05d4\u05dc\u05d9\u05da \u05d4\u05d4\u05e2\u05ea\u05e7\u05d4",
+          "expected_result": "\u05db\u05dc \u05d4\u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05d5\u05d4\u05e4\u05e7\u05d7\u05d9\u05dd \u05de\u05d4\u05e9\u05d1\u05d5\u05e2 \u05d4\u05e7\u05d5\u05d3\u05dd \u05de\u05d5\u05e6\u05d2\u05d9\u05dd \u05d1\u05dc\u05d5\u05d7 \u05d4\u05e9\u05d1\u05d5\u05e2\u05d9 \u05d4\u05d7\u05d3\u05e9",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "\u05d1\u05d3\u05d5\u05e7 \u05e9\u05db\u05dc \u05d4\u05e4\u05e8\u05d8\u05d9\u05dd \u05d4\u05d5\u05e2\u05ea\u05e7\u05d5 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+          "expected_result": "\u05de\u05e9\u05de\u05e8\u05d5\u05ea, \u05e4\u05e7\u05d7\u05d9\u05dd, \u05d5\u05e1\u05d5\u05d2\u05d9 \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05d6\u05d4\u05d9\u05dd \u05dc\u05e9\u05d1\u05d5\u05e2 \u05d4\u05e7\u05d5\u05d3\u05dd \u05de\u05d5\u05e6\u05d2\u05d9\u05dd",
+          "notes": null
+        },
+        {
+          "step_number": 7,
+          "action": "\u05e2\u05e8\u05d5\u05da \u05d0\u05ea \u05d4\u05e1\u05d9\u05d3\u05d5\u05e8 \u05dc\u05e4\u05d9 \u05d4\u05e6\u05d5\u05e8\u05da (\u05d4\u05d5\u05e1\u05e3/\u05de\u05d7\u05e7 \u05de\u05e9\u05de\u05e8\u05d5\u05ea)",
+          "expected_result": "\u05d4\u05e9\u05d9\u05e0\u05d5\u05d9\u05d9\u05dd \u05de\u05ea\u05d1\u05e6\u05e2\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05e2\u05dc \u05d4\u05e1\u05d9\u05d3\u05d5\u05e8 \u05d4\u05de\u05d5\u05e2\u05ea\u05e7",
+          "notes": null
+        },
+        {
+          "step_number": 8,
+          "action": "\u05e9\u05de\u05d5\u05e8 \u05d0\u05ea \u05d4\u05e1\u05d9\u05d3\u05d5\u05e8 \u05d4\u05de\u05e2\u05d5\u05d3\u05db\u05df",
+          "expected_result": "\u05d4\u05e1\u05d9\u05d3\u05d5\u05e8 \u05d4\u05d7\u05d3\u05e9 \u05e0\u05e9\u05de\u05e8 \u05e2\u05dd \u05d4\u05e9\u05d9\u05e0\u05d5\u05d9\u05d9\u05dd \u05d4\u05de\u05ea\u05d0\u05d9\u05de\u05d9\u05dd",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05e1\u05d9\u05d3\u05d5\u05e8 \u05d4\u05e2\u05d1\u05d5\u05d3\u05d4 \u05de\u05d4\u05e9\u05d1\u05d5\u05e2 \u05d4\u05e7\u05d5\u05d3\u05dd \u05d4\u05d5\u05e2\u05ea\u05e7 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05dc\u05e9\u05d1\u05d5\u05e2 \u05d4\u05d7\u05d3\u05e9 \u05d5\u05e0\u05d9\u05ea\u05df \u05dc\u05e2\u05e8\u05d5\u05da \u05d0\u05d5\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:41:29.206877",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "fb86d923-f0bd-4734-803e-2cfe8232f6be": [
+    {
+      "id": "9e5d1100-e730-4c2c-a718-99bedae1fedb",
+      "chapter_id": "53f87022-1650-4d12-98cc-fa48f7ab28cd",
+      "scenario_id": "fb86d923-f0bd-4734-803e-2cfe8232f6be",
+      "source_document_id": "",
+      "title": "\u05d4\u05d5\u05e1\u05e4\u05ea \u05de\u05e9\u05de\u05e8\u05ea \u05d1\u05d0\u05de\u05e6\u05e2\u05d5\u05ea \u05db\u05e4\u05ea\u05d5\u05e8 \u05d9\u05d9\u05e2\u05d5\u05d3\u05d9 \u05d5\u05d0\u05d9\u05de\u05d5\u05ea \u05db\u05dc \u05db\u05dc\u05dc\u05d9 \u05d4\u05e2\u05e1\u05e7\u05d9\u05dd",
+      "preconditions": [
+        "\u05de\u05e1\u05da \u05e1\u05d9\u05d3\u05d5\u05e8 \u05d4\u05e2\u05d1\u05d5\u05d3\u05d4 \u05d4\u05e9\u05d1\u05d5\u05e2\u05d9 \u05e4\u05ea\u05d5\u05d7",
+        "\u05e9\u05d1\u05d5\u05e2 \u05e1\u05e4\u05e6\u05d9\u05e4\u05d9 \u05e0\u05d1\u05d7\u05e8",
+        "\u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05de\u05d5\u05d2\u05d3\u05e8\u05d5\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+        "\u05d4\u05d2\u05d3\u05e8\u05d5\u05ea \u05d0\u05d2\u05e4\u05d9\u05d5\u05ea \u05e7\u05d9\u05d9\u05de\u05d5\u05ea"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05dc\u05d7\u05e5 \u05e2\u05dc \u05db\u05e4\u05ea\u05d5\u05e8 '\u05d4\u05d5\u05e1\u05e3 \u05de\u05e9\u05de\u05e8\u05ea' \u05de\u05e2\u05dc \u05d4\u05dc\u05d5\u05d7 \u05d4\u05e9\u05d1\u05d5\u05e2\u05d9",
+          "expected_result": "\u05e4\u05d5\u05e4\u05d0\u05e4 '\u05d4\u05d5\u05e1\u05e3 \u05de\u05e9\u05de\u05e8\u05ea' \u05e0\u05e4\u05ea\u05d7 \u05e2\u05dd \u05db\u05d5\u05ea\u05e8\u05ea \u05d5DDL \u05e9\u05dc \u05de\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05d1\u05d3\u05d5\u05e7 \u05e9\u05e8\u05e9\u05d9\u05de\u05ea \u05d4\u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05de\u05db\u05d9\u05dc\u05d4 \u05e8\u05e7 \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05d1\u05ea\u05d5\u05e7\u05e3 \u05dc\u05e9\u05d1\u05d5\u05e2 \u05d4\u05e0\u05d1\u05d7\u05e8",
+          "expected_result": "\u05e8\u05e7 \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05d1\u05ea\u05d5\u05e7\u05e3 \u05dc\u05ea\u05d0\u05e8\u05d9\u05db\u05d9\u05dd \u05e9\u05dc \u05d4\u05e9\u05d1\u05d5\u05e2 \u05de\u05d5\u05e6\u05d2\u05d5\u05ea \u05d1DDL",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05d1\u05d7\u05e8 \u05de\u05e9\u05de\u05e8\u05ea \u05de\u05ea\u05d5\u05da \u05d4-DDL",
+          "expected_result": "\u05d4\u05de\u05e9\u05de\u05e8\u05ea \u05d4\u05e0\u05d1\u05d7\u05e8\u05ea \u05de\u05d5\u05e6\u05d2\u05ea \u05db\u05d1\u05d7\u05d9\u05e8\u05d4 \u05d1\u05e4\u05d5\u05e4\u05d0\u05e4",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "\u05dc\u05d7\u05e5 \u05e2\u05dc \u05db\u05e4\u05ea\u05d5\u05e8 '\u05d4\u05d5\u05e1\u05e3' \u05d1\u05e4\u05d5\u05e4\u05d0\u05e4",
+          "expected_result": "\u05d4\u05de\u05e9\u05de\u05e8\u05ea \u05de\u05ea\u05d5\u05d5\u05e1\u05e4\u05ea \u05dc\u05dc\u05d5\u05d7 \u05d4\u05e9\u05d1\u05d5\u05e2\u05d9 \u05d1\u05ea\u05d0 \u05d4\u05de\u05ea\u05d0\u05d9\u05dd",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "\u05d1\u05d7\u05e8 \u05e4\u05e7\u05d7 \u05e2\u05dd \u05e9\u05e2\u05d5\u05ea \u05e0\u05d5\u05e1\u05e4\u05d5\u05ea \u05e8\u05d1\u05d5\u05ea \u05deDDL",
+          "expected_result": "\u05d0\u05d9\u05d9\u05e7\u05d5\u05df \u05d0\u05d6\u05d4\u05e8\u05d4 \u05de\u05d5\u05e6\u05d2 \u05dc\u05d9\u05d3 \u05e9\u05dd \u05d4\u05e4\u05e7\u05d7 \u05d4\u05de\u05e6\u05d1\u05d9\u05e2 \u05e2\u05dc \u05e2\u05dc\u05d9\u05d9\u05d4 \u05d1\u05e9\u05e2\u05d5\u05ea \u05e0\u05d5\u05e1\u05e4\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "\u05d0\u05de\u05ea \u05e9\u05de\u05e1\u05e4\u05e8 \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05d4\u05dc\u05d9\u05dc\u05d4 \u05dc\u05d0 \u05d7\u05d5\u05e8\u05d2 \u05de\u05d4\u05de\u05e7\u05e1\u05d9\u05de\u05d5\u05dd \u05d4\u05de\u05d5\u05d2\u05d3\u05e8",
+          "expected_result": "\u05d0\u05dd \u05d4\u05d5\u05e1\u05e4\u05ea \u05de\u05e9\u05de\u05e8\u05ea \u05dc\u05d9\u05dc\u05d4 \u05ea\u05d7\u05e8\u05d5\u05d2 \u05de\u05d4\u05de\u05e7\u05e1\u05d9\u05de\u05d5\u05dd, \u05d4\u05d5\u05e6\u05d0\u05ea \u05d4\u05d5\u05d3\u05e2\u05ea \u05e9\u05d2\u05d9\u05d0\u05d4",
+          "notes": null
+        },
+        {
+          "step_number": 7,
+          "action": "\u05d0\u05de\u05ea \u05e9\u05d4\u05e4\u05e1\u05e7\u05d4 \u05d1\u05d9\u05df \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05e2\u05d5\u05de\u05d3\u05ea \u05d1\u05d3\u05e8\u05d9\u05e9\u05d4 \u05d4\u05de\u05d9\u05e0\u05d9\u05de\u05dc\u05d9\u05ea",
+          "expected_result": "\u05d0\u05dd \u05d4\u05e4\u05e1\u05e7\u05d4 \u05d0\u05d9\u05e0\u05d4 \u05de\u05e1\u05e4\u05d9\u05e7\u05d4, \u05d4\u05d5\u05e6\u05d0\u05ea \u05d4\u05d5\u05d3\u05e2\u05ea \u05e9\u05d2\u05d9\u05d0\u05d4",
+          "notes": null
+        },
+        {
+          "step_number": 8,
+          "action": "\u05d1\u05d3\u05d5\u05e7 \u05d0\u05dd \u05ea\u05e4\u05e7\u05d9\u05d3 \u05de\u05e0\u05d4\u05dc \u05de\u05e9\u05de\u05e8\u05ea \u05e7\u05d9\u05d9\u05dd",
+          "expected_result": "\u05d0\u05dd \u05e7\u05d9\u05d9\u05dd, \u05d3\u05e8\u05d5\u05e9 \u05e9\u05d9\u05d1\u05d5\u05e5 \u05de\u05e0\u05d4\u05dc \u05de\u05e9\u05de\u05e8\u05ea \u05d1\u05db\u05dc \u05de\u05e9\u05de\u05e8\u05d4",
+          "notes": null
+        },
+        {
+          "step_number": 9,
+          "action": "\u05e9\u05de\u05d5\u05e8 \u05d0\u05ea \u05d4\u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05dd \u05d4\u05de\u05e9\u05de\u05e8\u05ea \u05d4\u05d7\u05d3\u05e9\u05d4",
+          "expected_result": "\u05d4\u05e1\u05d9\u05d3\u05d5\u05e8 \u05e0\u05e9\u05de\u05e8 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05e2\u05dd \u05db\u05dc \u05d4\u05db\u05dc\u05dc\u05d9\u05dd \u05de\u05ea\u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05de\u05e9\u05de\u05e8\u05ea \u05d7\u05d3\u05e9\u05d4 \u05e0\u05d5\u05e1\u05e4\u05ea \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05e2\u05dd \u05d0\u05d9\u05de\u05d5\u05ea \u05de\u05dc\u05d0 \u05e9\u05dc \u05db\u05dc \u05db\u05dc\u05dc\u05d9 \u05d4\u05e2\u05e1\u05e7\u05d9\u05dd"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:41:29.206877",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "d1cd93c5-c86a-486a-a379-913cf5317753": [
+    {
+      "id": "0ffc29fc-0728-49ff-8a8c-08b3504d8730",
+      "chapter_id": "53f87022-1650-4d12-98cc-fa48f7ab28cd",
+      "scenario_id": "d1cd93c5-c86a-486a-a379-913cf5317753",
+      "source_document_id": "",
+      "title": "[FALLBACK] Validate maximum night shifts per week constraint violation",
+      "preconditions": [],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Execute scenario",
+          "expected_result": "System behaves as expected",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Scenario executed successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:41:29.206877",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "6954a5d4-59b3-4777-b395-289cd80fcc5e": [
+    {
+      "id": "8e4c4c10-0a23-49a2-b7e9-558219d60b2d",
+      "chapter_id": "53f87022-1650-4d12-98cc-fa48f7ab28cd",
+      "scenario_id": "6954a5d4-59b3-4777-b395-289cd80fcc5e",
+      "source_document_id": "",
+      "title": "[FALLBACK] Validate minimum break hours between shifts constraint violation",
+      "preconditions": [],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Execute scenario",
+          "expected_result": "System behaves as expected",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Scenario executed successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:41:29.210133",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "212381c6-ba15-4e75-8935-3164bbaefd27": [
+    {
+      "id": "6c484fc4-e528-4020-b180-d705e06feab5",
+      "chapter_id": "53f87022-1650-4d12-98cc-fa48f7ab28cd",
+      "scenario_id": "212381c6-ba15-4e75-8935-3164bbaefd27",
+      "source_document_id": "",
+      "title": "[FALLBACK] Delete existing shift from schedule",
+      "preconditions": [],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Execute scenario",
+          "expected_result": "System behaves as expected",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Scenario executed successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:41:29.210133",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "1307fb05-29a7-4fc5-be6f-58937c0421b4": [
+    {
+      "id": "151b5c47-ef67-4f5d-a1ad-b966ac79f652",
+      "chapter_id": "53f87022-1650-4d12-98cc-fa48f7ab28cd",
+      "scenario_id": "1307fb05-29a7-4fc5-be6f-58937c0421b4",
+      "source_document_id": "",
+      "title": "[FALLBACK] Change shift type within schedule",
+      "preconditions": [],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Execute scenario",
+          "expected_result": "System behaves as expected",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Scenario executed successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:41:29.210133",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "4ca85cd5-98ac-4736-9236-a998ad78a460": [
+    {
+      "id": "0a8eb2f4-f4f6-4b46-a34b-7f6ab7e8e8e5",
+      "chapter_id": "53f87022-1650-4d12-98cc-fa48f7ab28cd",
+      "scenario_id": "4ca85cd5-98ac-4736-9236-a998ad78a460",
+      "source_document_id": "",
+      "title": "[FALLBACK] Validate shift manager role must be staffed in every shift",
+      "preconditions": [],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Execute scenario",
+          "expected_result": "System behaves as expected",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Scenario executed successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:41:29.210133",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "d90921a4-9899-4ff0-b999-8a5d3fae8438": [
+    {
+      "id": "7a802589-aa43-413e-9ce2-cbb887264c46",
+      "chapter_id": "53f87022-1650-4d12-98cc-fa48f7ab28cd",
+      "scenario_id": "d90921a4-9899-4ff0-b999-8a5d3fae8438",
+      "source_document_id": "",
+      "title": "[FALLBACK] Navigate between weeks and verify special calendar dates display correctly",
+      "preconditions": [],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Execute scenario",
+          "expected_result": "System behaves as expected",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Scenario executed successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:41:29.210133",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ]
+}

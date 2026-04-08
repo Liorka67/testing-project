@@ -1,0 +1,529 @@
+{
+  "b77c882f-dbcb-4a8e-b46d-586742b6d75f": [
+    {
+      "id": "ea2baafd-bb85-4397-b409-1f135cac4fbd",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Create new weekly schedule for selected week",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "95ebfb50-ea48-46ed-a829-9cd125a7daba",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Edit existing schedule",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "33ed6573-4b72-43be-b47e-84a5305087ae",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Save and publish schedule to inspectors",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "db3f90d3-293b-4f70-aa63-3bca8382f35a",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Copy schedule from previous week as basis",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "3f71fe02-5632-441f-8ed2-67663dfbb871",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Filter by shift types - departmental shifts",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "1cb0d4d3-3646-4198-9e83-e60cb8693a28",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Filter by shift types - cross-departmental shifts",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "a16b414f-4214-4d07-8282-e1da44444c5f",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Navigate weeks forward and backward",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "bf4af86c-2fc4-4c8b-aa20-d24adc7926b0",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Add new shift using dedicated button",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "c54ff2b6-60f6-4a69-99d8-0a7eb5cb95e5",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Delete existing shift from schedule",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "82bd7d42-ab50-4efc-9843-0ac046832d37",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Change shift type in schedule",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "46b054fc-2717-4004-92e4-4cc8f84111a0",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Publish requires manager approval",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "e102ca34-893c-482b-a109-f3b99b5398c5",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Validate maximum night shifts per week constraint",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "cf2ec766-5aab-469b-ae9f-596ccf7d78b3",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Validate minimum break hours between shifts constraint",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "0fb508be-a9cc-4980-be79-c49b8c546897",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Validate maximum shifts with overtime per week",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "5726db93-024b-4988-80fa-cf290d9fd314",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Validate maximum shift rejections per week",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "7430b13f-ee6c-43a6-b219-98aed5ffd05c",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Validate annual shift rejection limit",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "20189b51-0e7e-4d36-86fb-111fac35f4af",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Validate maximum on-call hours per week",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "174e5151-d275-42e9-a486-f55d2a37ea66",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Validate maximum consecutive work hours in routine mode",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "9c335110-02e5-4546-a9e8-de4f00149bc6",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Validate maximum consecutive work hours in emergency mode",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "8fc86724-a435-4898-b47a-0d1de9f34bfe",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Shift manager role must be staffed in every shift",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "5f7d7add-fed8-4ea0-b9dd-70efec481cac",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Display special dates - Jewish holidays and eve",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "adc0ad91-8a05-4faf-aa9a-0642a84c1124",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Display special dates - Muslim holidays",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "63c57916-eb5d-49da-b5d9-78ba2da47f79",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Display special dates - Fridays and Saturdays",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "4e54f69c-812b-44fc-8c2a-fd93b36dbd92",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Attempt to publish without manager approval",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "46358ba9-b3b2-4dc0-8d5e-a87620bca791",
+      "chapter_id": "b77c882f-dbcb-4a8e-b46d-586742b6d75f",
+      "source_document_id": "2c6d818a-d24f-4fef-aacf-68d96d702efe",
+      "name": "Attempt to add shift violating all business constraints simultaneously",
+      "description": null,
+      "created_at": "2026-03-29T14:50:37.013464",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    }
+  ]
+}

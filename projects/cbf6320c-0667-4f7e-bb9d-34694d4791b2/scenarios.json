@@ -1,0 +1,529 @@
+{
+  "074e16c7-369a-4b09-8cea-e949b0f7b3c2": [
+    {
+      "id": "a4b9aa54-a31c-476e-a383-3ca47e07fccb",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "District manager creates a new weekly work schedule for a selected week",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "e1ea193a-bbbd-4b74-8dd2-8d5dc8b3718d",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "District manager successfully saves a work schedule using the Save button",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "b94006b4-ae88-49f5-9457-05f3e15c2a97",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "District manager publishes a work schedule after manager approval",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "124c540e-0084-4e14-9ec9-1c259c75a0a0",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "District manager copies previous week schedule as base for new schedule",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "60be20c3-b291-4347-a1d9-47d734d12d69",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "District manager adds a new shift using the dedicated Add Shift button above the schedule",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "00ea25e1-e39e-4dda-9f8d-f697753385d3",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "Add Shift popup opens with correct title and shift name DDL when Add Shift button is clicked",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "9da83029-2be7-4c5f-8d9f-48c32afe494e",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "Shift DDL in popup displays only shifts valid within the selected week date range",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "cb0712eb-afc1-4e41-a5f1-c47f6c66d27c",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "Shift DDL in popup displays only shifts relevant to the specific district",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "90a71a6e-0bb6-4131-a622-0e953a606dee",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "District manager selects a shift from the popup DDL and confirms by clicking Add button",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "8549705b-3b5d-4fd9-9222-12cb3a25541b",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "Inspector is assigned to a shift slot using the DDL containing district inspectors list",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "bbb079fa-12ae-4be9-811c-ea8f58cfcd40",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "Inspector DDL displays monthly overtime hours next to each inspector name",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "36da09ab-f8eb-4041-a9c8-7699cd0e4065",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "Inspector DDL displays driving license and motorcycle license icons when applicable",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "375bc4c7-ddf1-4f73-a665-ee328c23ac8b",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "Constraint compliance indication is displayed when an inspector is selected from DDL",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "9dd241a3-589c-495b-ab4d-6da257948bd3",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "District manager deletes an existing shift from the schedule using the delete icon",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "7ffdfb41-5b64-48e2-8cec-2ed659aa5358",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "District manager replaces a shift type using the replace icon next to the shift name",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "412164d3-29c3-481e-a204-82f8c91cfcad",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "Weekly board displays days and hours with inspector assignments for each shift",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "14456597-bb64-4354-8adb-21049fa240cd",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "Day header shows indication for Jewish calendar special days such as holidays and Shabbat",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "efa5d7b6-4fe4-4010-a9a9-db9f8860c360",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "Day header shows indication for Muslim calendar special days",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "2cab0b35-06b1-4002-9fdb-0fd5e3d8c479",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "Day header shows indication for Fridays and Saturdays",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "1d5a22cf-98ae-4a3c-8b08-f2b8ef6bf7b7",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "Left column displays available shifts ordered by regular shifts first then standby shifts",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "f197a6cd-6f9c-4cc5-bf1c-053ae619b254",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "Shifts within each type in left column are sorted by shift start time from earliest to latest",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "aebcceec-b840-498f-8d23-4be2df4052c2",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "Filter by shift type displays only sectoral shifts when sectoral filter is selected",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "d9bc0fc7-d69a-4288-8913-d2586b2fe054",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "Filter by shift type displays only cross-sectoral shifts when cross-sectoral filter is selected",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "e22e5ed6-7d3f-4daa-8f99-336749b229f0",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "District manager navigates forward and backward between weeks successfully",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "5244ffb3-8d24-4b6b-ad90-93348ff27c82",
+      "chapter_id": "074e16c7-369a-4b09-8cea-e949b0f7b3c2",
+      "source_document_id": "4ec01643-763c-4cac-ad4a-4550018c88c0",
+      "name": "Left column displays cross-sectoral shifts and special event super-sectoral shifts defined for the district",
+      "description": null,
+      "created_at": "2026-03-26T12:56:14.974397",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                 STEP_NUMBER CRASH: ROOT CAUSE & FIX                        ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+┌─ SEARCH RESULTS ─────────────────────────────────────────────────────────┐
+│                                                                             │
+│ Searched for: step_number, step["step_number"], step['step_number']       │
+│ Location: Entire app/ directory (Python files only)                        │
+│                                                                             │
+│ FINDINGS:                                                                   │
+│ ✓ NO direct unsafe dictionary access found                                │
+│ ✓ ALL integrations use getattr(step, 'step_number', i+1) fallback         │
+│ ✓ Creation code ALWAYS sets step_number=len(test_steps)+1                 │
+│ ✗ CRASH LOCATION FOUND: TestStep.from_dict() deserialization              │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─ ROOT CAUSE ─────────────────────────────────────────────────────────────┐
+│                                                                             │
+│ FILE: app/core/models.py                                                   │
+│ LINES: 270-272                                                             │
+│                                                                             │
+│ CODE (BEFORE FIX):                                                         │
+│ ┌─────────────────────────────────────────────────────────────────────┐   │
+│ │ @classmethod                                                         │   │
+│ │ def from_dict(cls, data: Dict[str, Any]) -> 'TestStep':             │   │
+│ │     """Create from dictionary"""                                    │   │
+│ │     return cls(**data)  # ❌ CRASHES IF 'step_number' IS MISSING    │   │
+│ └─────────────────────────────────────────────────────────────────────┘   │
+│                                                                             │
+│ WHY IT CRASHES:                                                            │
+│ • TestStep dataclass requires: step_number: int (no default value)        │
+│ • cls(**data) requires ALL required fields to be in dict                  │
+│ • If JSON/storage dict is missing 'step_number', TypeError raised         │
+│ • Example: TypeError: __init__() missing 1 required positional arg...    │
+│                                                                             │
+│ WHEN IT HAPPENS:                                                           │
+│ 1. Loading TestCase from JSON (storage, database, file)                   │
+│ 2. TestCase.from_dict() → calls TestStep.from_dict() for each step       │
+│ 3. Stored JSON has steps without 'step_number' field                      │
+│ 4. Deserialization crashes with cryptic error                             │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─ THE FIX ────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│ SOLUTION 1: TestStep.from_dict() - Fallback for Missing step_number      │
+│ ├─ Use data.get('step_number') instead of data['step_number']            │
+│ ├─ If missing: log warning, use default value (0)                        │
+│ ├─ Also try both 'expected' and 'expected_result' field names            │
+│ └─ Fixed in: app/core/models.py lines 270-293                            │
+│                                                                             │
+│ SOLUTION 2: TestCase.from_dict() - Per-Step Error Handling               │
+│ ├─ Loop through each step with try-except                                │
+│ ├─ If step_number invalid (≤0): fix to sequential (i+1)                  │
+│ ├─ Log which step failed (index) + full exception                        │
+│ └─ Fixed in: app/core/models.py lines 337-382                            │
+│                                                                             │
+│ SOLUTION 3: test_case_generator.py - Full Traceback Logging              │
+│ ├─ Import traceback module in exception handlers                         │
+│ ├─ Call traceback.print_exc() to show full stack                         │
+│ ├─ Log exception type: type(e).__name__                                   │
+│ └─ Fixed in: app/generation/test_case_generator.py lines 871-882         │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─ VERIFICATION ───────────────────────────────────────────────────────────┐
+│                                                                             │
+│ Syntax checked:                                                            │
+│ ✓ app/core/models.py                                                      │
+│ ✓ app/generation/test_case_generator.py                                   │
+│                                                                             │
+│ Expected behavior:                                                         │
+│ ✓ Missing step_number → warning logged + defaults to 0                   │
+│ ✓ Invalid step_number (≤0) → auto-corrected to sequential (1,2,3...)    │
+│ ✓ Parse failures → full traceback + clear error message                  │
+│ ✓ All errors include step index that failed                               │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─ FILES MODIFIED ─────────────────────────────────────────────────────────┐
+│                                                                             │
+│ 1. app/core/models.py                                                      │
+│    ├─ TestStep.from_dict() - Enhanced with fallback (lines 270-293)      │
+│    └─ TestCase.from_dict() - Enhanced with error handling (337-382)      │
+│                                                                             │
+│ 2. app/generation/test_case_generator.py                                   │
+│    └─ Exception handlers - Added traceback logging (lines 871-882)        │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+

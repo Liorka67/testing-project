@@ -1,0 +1,109 @@
+{
+  "057cdd1b-9675-47e8-8bad-687a9bc3457c": [
+    {
+      "id": "d2b9ae61-daad-44ff-a482-bb6eeab09ede",
+      "chapter_id": "057cdd1b-9675-47e8-8bad-687a9bc3457c",
+      "source_document_id": "d387a534-26a3-4056-931d-d5f158f00e86",
+      "name": "Happy Path - Create and Publish Weekly Schedule",
+      "description": null,
+      "created_at": "2026-03-29T14:13:28.467710",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "0f3164a2-ca6e-40d6-b6af-54f52348dcfa",
+      "chapter_id": "057cdd1b-9675-47e8-8bad-687a9bc3457c",
+      "source_document_id": "d387a534-26a3-4056-931d-d5f158f00e86",
+      "name": "Business Rule Validation - Night Shifts Constraint Exceeded",
+      "description": null,
+      "created_at": "2026-03-29T14:13:28.467710",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "52c9eca5-5ac3-4cfe-9181-0b8ff7305e8e",
+      "chapter_id": "057cdd1b-9675-47e8-8bad-687a9bc3457c",
+      "source_document_id": "d387a534-26a3-4056-931d-d5f158f00e86",
+      "name": "Edge Case - Assign Shift Supervisor with Minimum Break Violation",
+      "description": null,
+      "created_at": "2026-03-29T14:13:28.467710",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "26a9b434-b783-4fe9-bbd8-1f3eb0fdb5a4",
+      "chapter_id": "057cdd1b-9675-47e8-8bad-687a9bc3457c",
+      "source_document_id": "d387a534-26a3-4056-931d-d5f158f00e86",
+      "name": "Functional - Copy Previous Week Schedule and Modify Shifts",
+      "description": null,
+      "created_at": "2026-03-29T14:13:28.467710",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "94899640-2b4b-4663-b041-2d1084ee0c98",
+      "chapter_id": "057cdd1b-9675-47e8-8bad-687a9bc3457c",
+      "source_document_id": "d387a534-26a3-4056-931d-d5f158f00e86",
+      "name": "Negative - Publish Schedule Without Manager Approval",
+      "description": null,
+      "created_at": "2026-03-29T14:13:28.467710",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    }
+  ]
+}

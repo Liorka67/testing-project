@@ -1,0 +1,989 @@
+{
+  "1df7ea38-0da8-48b4-8649-c61969c2c006": [
+    {
+      "id": "17dd9085-475b-4a48-972d-ca0a2efa82b4",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "1df7ea38-0da8-48b4-8649-c61969c2c006",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Scenario: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4",
+      "preconditions": [
+        "All conditions required for '\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4' scenario are satisfied",
+        "System is ready for test execution"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User navigates to the '\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4' section in the system",
+          "expected_result": "The '\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4' page is displayed with all required fields visible and enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "User updates the required '\u05de\u05e1\u05da' information",
+          "expected_result": "Each '\u05de\u05e1\u05da' value is accepted; no errors appear for valid data entries",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "User submits the '\u05de\u05e1\u05da' request for \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4",
+          "expected_result": "System validates and processes; '\u05de\u05e1\u05da' executes successfully; a unique tracking ID is assigned",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4 operation completes successfully with updated status visible",
+        "All \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4 steps are verified and confirmed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "auto",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4",
+        "note": "Created as dynamic scenario-based fallback to ensure quality"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "e05db221-fe5c-4df3-8301-d1a1e3392b98": [
+    {
+      "id": "d1556eb3-10ee-4df0-acd9-4084db024eda",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "e05db221-fe5c-4df3-8301-d1a1e3392b98",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Scenario: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd",
+      "preconditions": [
+        "All conditions required for '\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd' scenario are satisfied",
+        "System is ready for test execution"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User navigates to the '\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd' section in the system",
+          "expected_result": "The '\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd' page is displayed with all required fields visible and enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "User updates the required '\u05de\u05e1\u05da' information",
+          "expected_result": "Each '\u05de\u05e1\u05da' value is accepted; no errors appear for valid data entries",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "User submits the '\u05de\u05e1\u05da' request for \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd",
+          "expected_result": "System validates and processes; '\u05de\u05e1\u05da' executes successfully; a unique tracking ID is assigned",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd operation completes successfully with updated status visible",
+        "All \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd steps are verified and confirmed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "auto",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd",
+        "note": "Created as dynamic scenario-based fallback to ensure quality"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "fcc7d7f1-e25b-4f10-b3de-7b927602d196": [
+    {
+      "id": "302b136f-0d7a-486c-bb18-3e193520d468",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fcc7d7f1-e25b-4f10-b3de-7b927602d196",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Scenario: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4",
+      "preconditions": [
+        "All conditions required for '\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4' scenario are satisfied",
+        "System is ready for test execution"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User navigates to the '\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4' section in the system",
+          "expected_result": "The '\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4' page is displayed with all required fields visible and enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "User updates the required '\u05de\u05e1\u05da' information",
+          "expected_result": "Each '\u05de\u05e1\u05da' value is accepted; no errors appear for valid data entries",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "User submits the '\u05de\u05e1\u05da' request for \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4",
+          "expected_result": "System validates and processes; '\u05de\u05e1\u05da' executes successfully; a unique tracking ID is assigned",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4 operation completes successfully with updated status visible",
+        "All \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4 steps are verified and confirmed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "auto",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4",
+        "note": "Created as dynamic scenario-based fallback to ensure quality"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "8189cf19-181f-48df-86c5-2d1b216ab944": [
+    {
+      "id": "665b351c-927c-48b6-ac34-a247d03f7263",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "8189cf19-181f-48df-86c5-2d1b216ab944",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Scenario: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9",
+      "preconditions": [
+        "All conditions required for '\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9' scenario are satisfied",
+        "System is ready for test execution"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User navigates to the '\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9' section in the system",
+          "expected_result": "The '\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9' page is displayed with all required fields visible and enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "User updates the required '\u05de\u05e1\u05da' information",
+          "expected_result": "Each '\u05de\u05e1\u05da' value is accepted; no errors appear for valid data entries",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "User submits the '\u05de\u05e1\u05da' request for \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9",
+          "expected_result": "System validates and processes; '\u05de\u05e1\u05da' executes successfully; a unique tracking ID is assigned",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9 operation completes successfully with updated status visible",
+        "All \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9 steps are verified and confirmed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "auto",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9",
+        "note": "Created as dynamic scenario-based fallback to ensure quality"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "bc7868be-f386-4f8a-b379-df6a0d6e40fd": [
+    {
+      "id": "91d399da-d804-4c76-a921-ca70a89686d1",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "bc7868be-f386-4f8a-b379-df6a0d6e40fd",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Scenario: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea",
+      "preconditions": [
+        "All conditions required for '\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea' scenario are satisfied",
+        "System is ready for test execution"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User navigates to the '\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea' section in the system",
+          "expected_result": "The '\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea' page is displayed with all required fields visible and enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "User updates the required '\u05de\u05e1\u05da' information",
+          "expected_result": "Each '\u05de\u05e1\u05da' value is accepted; no errors appear for valid data entries",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "User submits the '\u05de\u05e1\u05da' request for \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea",
+          "expected_result": "System validates and processes; '\u05de\u05e1\u05da' executes successfully; a unique tracking ID is assigned",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea operation completes successfully with updated status visible",
+        "All \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea steps are verified and confirmed"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "auto",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea",
+        "note": "Created as dynamic scenario-based fallback to ensure quality"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "fallback": [
+    {
+      "id": "7e11b8bd-8e95-4ed7-babb-9e0c9050fde7",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 6",
+      "preconditions": [
+        "All conditions for 'Test Case 6' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 6",
+          "expected_result": "System updates Test Case 6 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 6 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "eada75dd-09f2-4b3d-9cf4-513f4e2e4cb9",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 7",
+      "preconditions": [
+        "All conditions for 'Test Case 7' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 7",
+          "expected_result": "System updates Test Case 7 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 7 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "bcda2e4b-cfbb-4e5f-a46f-d25bcb9bb054",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 8",
+      "preconditions": [
+        "All conditions for 'Test Case 8' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 8",
+          "expected_result": "System updates Test Case 8 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 8 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "0bbd7aff-13a7-49f8-a2e9-e2a45e8be324",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 9",
+      "preconditions": [
+        "All conditions for 'Test Case 9' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 9",
+          "expected_result": "System updates Test Case 9 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 9 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "801c1be9-cebc-4e08-b0d3-abad10d67026",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 10",
+      "preconditions": [
+        "All conditions for 'Test Case 10' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 10",
+          "expected_result": "System updates Test Case 10 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 10 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "af26d829-97b9-4c47-9707-8a33a4b2f1e7",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 11",
+      "preconditions": [
+        "All conditions for 'Test Case 11' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 11",
+          "expected_result": "System updates Test Case 11 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 11 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "bec74322-ca28-4a4b-957e-53af2f306299",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 12",
+      "preconditions": [
+        "All conditions for 'Test Case 12' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 12",
+          "expected_result": "System updates Test Case 12 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 12 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "ad49c73e-baf9-425b-901a-2f75d11d2d84",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 13",
+      "preconditions": [
+        "All conditions for 'Test Case 13' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 13",
+          "expected_result": "System updates Test Case 13 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 13 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "55a1bbda-70d3-4970-8f4a-5871c078e4a3",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 14",
+      "preconditions": [
+        "All conditions for 'Test Case 14' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 14",
+          "expected_result": "System updates Test Case 14 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 14 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "fdf02685-8f1b-4e5b-9f5d-ffeed71f05a4",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 15",
+      "preconditions": [
+        "All conditions for 'Test Case 15' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 15",
+          "expected_result": "System updates Test Case 15 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 15 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "d62e087c-5cb2-4ca3-90f3-a6a6ec0d93d4",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 16",
+      "preconditions": [
+        "All conditions for 'Test Case 16' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 16",
+          "expected_result": "System updates Test Case 16 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 16 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "5012295e-e633-42c1-ac16-10833ef8a1f8",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 17",
+      "preconditions": [
+        "All conditions for 'Test Case 17' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 17",
+          "expected_result": "System updates Test Case 17 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 17 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "fc64a619-7463-464c-9de6-2b9919ebb814",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 18",
+      "preconditions": [
+        "All conditions for 'Test Case 18' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 18",
+          "expected_result": "System updates Test Case 18 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 18 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "6cc559c5-624e-48ff-a163-4cf241f7a207",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 19",
+      "preconditions": [
+        "All conditions for 'Test Case 19' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 19",
+          "expected_result": "System updates Test Case 19 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 19 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "6cd8eaf2-098d-4cb4-a560-2f18f189e53a",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 20",
+      "preconditions": [
+        "All conditions for 'Test Case 20' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 20",
+          "expected_result": "System updates Test Case 20 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 20 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "83ad38d3-1c78-4f0e-a267-8f94b874e865",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 21",
+      "preconditions": [
+        "All conditions for 'Test Case 21' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 21",
+          "expected_result": "System updates Test Case 21 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 21 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "30150da5-7ecc-479f-ba5e-eb1da5bd2dd6",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 22",
+      "preconditions": [
+        "All conditions for 'Test Case 22' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 22",
+          "expected_result": "System updates Test Case 22 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 22 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "75e77ba5-9bf6-4e95-988f-51a7380ce4ea",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 23",
+      "preconditions": [
+        "All conditions for 'Test Case 23' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 23",
+          "expected_result": "System updates Test Case 23 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 23 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "de958074-9a92-4067-979d-8f7fea7a99fe",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 24",
+      "preconditions": [
+        "All conditions for 'Test Case 24' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 24",
+          "expected_result": "System updates Test Case 24 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 24 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "7afcae1a-c00b-4683-bd2f-87c1449568a8",
+      "chapter_id": "42d5a1cd-2b11-45eb-8688-cb0404618587",
+      "scenario_id": "fallback",
+      "source_document_id": "830117c4-e48c-4420-967c-44270c00a9eb",
+      "title": "Test Case 25",
+      "preconditions": [
+        "All conditions for 'Test Case 25' are met"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "User executes the 'case' operation for Test Case 25",
+          "expected_result": "System updates Test Case 25 status with a new assigned identifier",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Case 25 operation executed successfully"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "minimal"
+      ],
+      "created_at": "2026-04-05T16:23:50.260738",
+      "version": 1,
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "language": "auto",
+        "note": "Minimal dynamic fallback test case"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ]
+}

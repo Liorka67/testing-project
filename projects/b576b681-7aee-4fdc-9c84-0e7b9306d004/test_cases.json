@@ -1,0 +1,1327 @@
+{
+  "710de75e-9481-45ee-bdb4-f0a00e418e05": [
+    {
+      "id": "8817923c-3fa3-40ad-a291-e36f476d554d",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "710de75e-9481-45ee-bdb4-f0a00e418e05",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "c5b7a76b-3cd0-4966-94f3-7f0cd266e83b": [
+    {
+      "id": "0a44af93-1b62-46b0-b4df-89b7299e799e",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "c5b7a76b-3cd0-4966-94f3-7f0cd266e83b",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "7618144a-cb14-40e1-a946-c58aa7f391aa": [
+    {
+      "id": "40b68698-b3c2-4e75-8be8-70c97ccda04c",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "7618144a-cb14-40e1-a946-c58aa7f391aa",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "055ecdfd-a648-4d8b-abce-8055f5ced639": [
+    {
+      "id": "2a0da114-7f99-4bff-a07f-605a01930718",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "055ecdfd-a648-4d8b-abce-8055f5ced639",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "96c22a49-4ed3-41fd-9dc7-57c746a0fd28": [
+    {
+      "id": "c1b1a455-2067-47da-ac51-2161545430d9",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "96c22a49-4ed3-41fd-9dc7-57c746a0fd28",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "12ca75ea-5f97-4749-bb0a-55f98ba12af1": [
+    {
+      "id": "31a3fcab-a6e0-446d-8367-b887d4ba0cf3",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "12ca75ea-5f97-4749-bb0a-55f98ba12af1",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4 (variation 2)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4 (variation 2)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "74ef1254-e1c8-480b-ac03-1c41c092a32d": [
+    {
+      "id": "c9d766a9-cf11-414c-9627-f4ec34594f51",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "74ef1254-e1c8-480b-ac03-1c41c092a32d",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd (variation 2)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd (variation 2)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "04622efc-abfc-4b9e-a154-e570e1488e6d": [
+    {
+      "id": "003c57ad-93c4-43d7-9a6a-b064857fa58b",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "04622efc-abfc-4b9e-a154-e570e1488e6d",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4 (variation 2)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4 (variation 2)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "dba4f8be-a91d-4c68-b447-df7a6cb291c0": [
+    {
+      "id": "d35e3e8d-3cda-4236-92f1-1d08b838ad19",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "dba4f8be-a91d-4c68-b447-df7a6cb291c0",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9 (variation 2)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9 (variation 2)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "a0f47161-32fb-43e4-a715-4634df9b485b": [
+    {
+      "id": "4c484860-0edf-4bf8-981b-111d13132bf9",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "a0f47161-32fb-43e4-a715-4634df9b485b",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea (variation 2)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea (variation 2)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "ff568249-eebd-43a0-8e60-aeefacec4150": [
+    {
+      "id": "044b3867-3a8c-4a9b-8174-2c42c573d517",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "ff568249-eebd-43a0-8e60-aeefacec4150",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4 (variation 3)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4 (variation 3)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "d5993058-5301-47ab-a4a7-fea9d45b367f": [
+    {
+      "id": "60220055-5413-4122-8a3c-b2a98317c5bd",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "d5993058-5301-47ab-a4a7-fea9d45b367f",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd (variation 3)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd (variation 3)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "08d849a9-8ab2-4ac2-831c-f1418442e163": [
+    {
+      "id": "a35fc3bb-4682-45ab-9a71-14862c6e730a",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "08d849a9-8ab2-4ac2-831c-f1418442e163",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4 (variation 3)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4 (variation 3)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "0d54c66e-e9d0-4a45-b727-06154ebf3a9d": [
+    {
+      "id": "6c40e95a-2185-4d35-8feb-dc9f9f67f0e9",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "0d54c66e-e9d0-4a45-b727-06154ebf3a9d",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9 (variation 3)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9 (variation 3)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "871abd63-997e-4fdb-9766-6ee86217cff3": [
+    {
+      "id": "7945b9e5-ad9c-41bd-8f0a-3082761a3c63",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "871abd63-997e-4fdb-9766-6ee86217cff3",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea (variation 3)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea (variation 3)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "513f61e8-7c4f-44e3-b601-b955352ce014": [
+    {
+      "id": "5eea1414-1ede-41e1-b2fa-73953e0deed2",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "513f61e8-7c4f-44e3-b601-b955352ce014",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4 (variation 4)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4 (variation 4)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "2d0cfa7d-22c8-45d5-bd27-910f3c08b069": [
+    {
+      "id": "c3721020-9241-4e80-9ec0-48eadc29fc2d",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "2d0cfa7d-22c8-45d5-bd27-910f3c08b069",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd (variation 4)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd (variation 4)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "65a0c40b-1a8f-4e02-b44b-1a9b64e15f30": [
+    {
+      "id": "28da8a28-edc5-4455-8aed-f2ecf9d54059",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "65a0c40b-1a8f-4e02-b44b-1a9b64e15f30",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4 (variation 4)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4 (variation 4)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "397c20f1-1405-4ca3-b5ad-0cebe1569274": [
+    {
+      "id": "6b4adb2d-e453-4047-99c8-594025e032ae",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "397c20f1-1405-4ca3-b5ad-0cebe1569274",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9 (variation 4)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9 (variation 4)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "0124b264-e410-4f91-84dc-e87aef3c1f45": [
+    {
+      "id": "2cdfe768-90a7-43a2-92b8-19545065960c",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "0124b264-e410-4f91-84dc-e87aef3c1f45",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea (variation 4)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea (variation 4)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "14fb3ca4-8a5d-499d-a76e-2176ecd4d005": [
+    {
+      "id": "e153e8dd-ac7b-4b06-bb3a-077776923ff7",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "14fb3ca4-8a5d-499d-a76e-2176ecd4d005",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4 (variation 5)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4 (variation 5)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "4223cf07-7238-4baf-a287-bc05bb9bdc86": [
+    {
+      "id": "e51851c2-c0b1-4ba6-b01b-5fdae46cff66",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "4223cf07-7238-4baf-a287-bc05bb9bdc86",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd (variation 5)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd (variation 5)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "c10a0cb2-546f-4def-885f-4c8348391ad3": [
+    {
+      "id": "3a8c8233-f8ec-4087-bb6c-3ec4e83b9024",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "c10a0cb2-546f-4def-885f-4c8348391ad3",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4 (variation 5)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4 (variation 5)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "c0f8c475-d589-40ed-8822-0268b5a5367f": [
+    {
+      "id": "9c130c31-7d42-448b-90ef-781d62479507",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "c0f8c475-d589-40ed-8822-0268b5a5367f",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9 (variation 5)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9 (variation 5)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "59824687-0d34-4fc8-ac5e-23b33a397277": [
+    {
+      "id": "385ac694-4b4b-4202-a895-1292ea37821b",
+      "chapter_id": "1eb6d447-291d-4b6c-b5e6-93f8478dc7ca",
+      "scenario_id": "59824687-0d34-4fc8-ac5e-23b33a397277",
+      "source_document_id": "97711175-11b4-4ae2-9c83-b85b90b5f164",
+      "title": "\u05ea\u05e8\u05d7\u05d9\u05e9: \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea (variation 5)",
+      "preconditions": [
+        "\u05d4\u05ea\u05e0\u05d0\u05d9\u05dd \u05d4\u05db\u05d5\u05dc\u05dc\u05d9\u05dd \u05d1\u05ea\u05e8\u05d7\u05d9\u05e9 \u05e7\u05d9\u05d9\u05de\u05d9\u05dd",
+        "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05d5\u05db\u05e0\u05d4 \u05dc\u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e6\u05d9\u05d2 \u05d0\u05ea \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05de\u05e2\u05e8\u05db\u05ea",
+          "expected_result": "\u05d4\u05de\u05e2\u05e8\u05db\u05ea \u05de\u05e2\u05d3\u05db\u05e0\u05ea \u05d0\u05ea \u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05d0\u05de\u05ea \u05d0\u05ea \u05d4\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea",
+          "expected_result": "\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05ea\u05d5\u05d0\u05de\u05d5\u05ea \u05dc\u05e6\u05d9\u05e4\u05d9\u05d5\u05ea",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "\u05de\u05e9\u05ea\u05de\u05e9 \u05de\u05e9\u05dc\u05d9\u05dd \u05d0\u05ea \u05d4\u05ea\u05d4\u05dc\u05d9\u05da",
+          "expected_result": "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05de\u05e1\u05ea\u05d9\u05d9\u05dd \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4 \u05d5\u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05e0\u05e9\u05de\u05e8\u05d5\u05ea",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "\u05d4\u05ea\u05d4\u05dc\u05d9\u05da \u05d1\u05d5\u05e6\u05e2 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+        "\u05db\u05dc \u05d4\u05e9\u05dc\u05d1\u05d9\u05dd \u05d0\u05d5\u05de\u05ea\u05d5"
+      ],
+      "postconditions": null,
+      "priority": "MEDIUM",
+      "tags": [
+        "fallback",
+        "phase3"
+      ],
+      "created_at": "2026-04-03T11:09:20.988163",
+      "version": 1,
+      "metadata": {
+        "generation_method": "fallback_phase3",
+        "language": "hebrew",
+        "based_on_scenario": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea (variation 5)",
+        "note": "Created as fallback to ensure exact count delivery"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ]
+}

@@ -1,0 +1,1344 @@
+{
+  "18567eb9-5df0-4290-b626-a156a17474bb": [
+    {
+      "id": "c2405df7-7704-4bc4-9385-c890a9fb87af",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "18567eb9-5df0-4290-b626-a156a17474bb",
+      "source_document_id": "",
+      "title": "Create new weekly schedule for selected week successfully",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Log in to the system as a district manager with appropriate permissions to create weekly schedules.",
+          "expected_result": "Completion of: Log in to the system as a district manager with ap",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Navigate to the weekly work schedule screen for supervisors.",
+          "expected_result": "Completion of: Navigate to the weekly work schedule screen for su",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Select a specific week from the calendar or week navigation options that does not have an existing s",
+          "expected_result": "Completion of: Select a specific week from the calendar or week n",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Click the button to create a new weekly schedule for the selected week.",
+          "expected_result": "Completion of: Click the button to create a new weekly schedule f",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Verify that a blank schedule template appears with the selected week displayed and all required fiel",
+          "expected_result": "Completion of: Verify that a blank schedule template appears with",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Add shifts to the schedule using the dedicated shift button and assign them to supervisors according",
+          "expected_result": "Completion of: Add shifts to the schedule using the dedicated shi",
+          "notes": null
+        },
+        {
+          "step_number": 7,
+          "action": "Save the newly created weekly schedule and confirm that it is stored in the system without publishin",
+          "expected_result": "Completion of: Save the newly created weekly schedule and confirm",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:18.267259",
+      "version": 1,
+      "metadata": {
+        "plain_text": "Step 1: Log in to the system as a district manager with appropriate permissions to create weekly schedules.\n\nStep 2: Navigate to the weekly work schedule screen for supervisors.\n\nStep 3: Select a specific week from the calendar or week navigation options that does not have an existing schedule.\n\nStep 4: Click the button to create a new weekly schedule for the selected week.\n\nStep 5: Verify that a blank schedule template appears with the selected week displayed and all required fields are ready for input.\n\nStep 6: Add shifts to the schedule using the dedicated shift button and assign them to supervisors according to business requirements.\n\nStep 7: Save the newly created weekly schedule and confirm that it is stored in the system without publishing it yet.\n\nExpected result: The new weekly schedule is successfully created for the selected week, saved in the system, and is ready for editing or approval before publishing to supervisors.",
+        "mode": "emergency",
+        "source": "plain_text"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "676e740a-487f-44e9-a6e2-fcdbdf133872": [
+    {
+      "id": "cf00c58c-c8fb-46f5-82b0-4e0b31aa760c",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "676e740a-487f-44e9-a6e2-fcdbdf133872",
+      "source_document_id": "",
+      "title": "Copy previous week schedule as basis and modify shifts",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Log in to the system as a district manager with scheduling permissions.",
+          "expected_result": "Completion of: Log in to the system as a district manager with sc",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Navigate to the weekly work schedule screen and select the current week.",
+          "expected_result": "Completion of: Navigate to the weekly work schedule screen and se",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Click on the \"Copy Previous Week Schedule\" button to import last week's schedule as a template.",
+          "expected_result": "Completion of: Click on the \"Copy Previous Week Schedule\" button ",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Verify that all shifts from the previous week appear in the current week's schedule with the same su",
+          "expected_result": "Completion of: Verify that all shifts from the previous week appe",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Modify at least two shifts by changing shift types, supervisors, or removing unnecessary shifts usin",
+          "expected_result": "Completion of: Modify at least two shifts by changing shift types",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Save the modified schedule and verify that all changes are retained without violating business rules",
+          "expected_result": "Completion of: Save the modified schedule and verify that all cha",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:22.692715",
+      "version": 1,
+      "metadata": {
+        "plain_text": "Step 1: Log in to the system as a district manager with scheduling permissions.\n\nStep 2: Navigate to the weekly work schedule screen and select the current week.\n\nStep 3: Click on the \"Copy Previous Week Schedule\" button to import last week's schedule as a template.\n\nStep 4: Verify that all shifts from the previous week appear in the current week's schedule with the same supervisors and shift types.\n\nStep 5: Modify at least two shifts by changing shift types, supervisors, or removing unnecessary shifts using the edit and delete functions.\n\nStep 6: Save the modified schedule and verify that all changes are retained without violating business rules and constraints.\n\nExpected result: The system successfully copies the previous week's schedule, allows modifications to individual shifts, saves the changes, and displays a confirmation message that the schedule is ready for review and approval before publishing to supervisors.",
+        "mode": "emergency",
+        "source": "plain_text"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "48654f87-603c-4193-9b4e-573677d0bc55": [
+    {
+      "id": "e2c89303-de78-4903-89d3-a4f638807d0d",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "48654f87-603c-4193-9b4e-573677d0bc55",
+      "source_document_id": "",
+      "title": "Publish schedule only after manager approval",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Log in to the system as a district manager with appropriate permissions.",
+          "expected_result": "Completion of: Log in to the system as a district manager with ap",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Navigate to the weekly work schedule screen and create a new schedule for the selected week by addin",
+          "expected_result": "Completion of: Navigate to the weekly work schedule screen and cr",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Complete the schedule by adding, editing, or removing shifts as needed, ensuring all business constr",
+          "expected_result": "Completion of: Complete the schedule by adding, editing, or remov",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Save the draft schedule without publishing it.",
+          "expected_result": "Completion of: Save the draft schedule without publishing it.",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Submit the schedule for manager approval by clicking the approval request button.",
+          "expected_result": "Completion of: Submit the schedule for manager approval by clicki",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Log out and log back in as the approving manager, then navigate to pending schedules and review the ",
+          "expected_result": "Completion of: Log out and log back in as the approving manager, ",
+          "notes": null
+        },
+        {
+          "step_number": 7,
+          "action": "Approve the schedule as the manager.",
+          "expected_result": "Completion of: Approve the schedule as the manager.",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:25.238570",
+      "version": 1,
+      "metadata": {
+        "plain_text": "Step 1: Log in to the system as a district manager with appropriate permissions.\n\nStep 2: Navigate to the weekly work schedule screen and create a new schedule for the selected week by adding shifts for supervisors.\n\nStep 3: Complete the schedule by adding, editing, or removing shifts as needed, ensuring all business constraints are met.\n\nStep 4: Save the draft schedule without publishing it.\n\nStep 5: Submit the schedule for manager approval by clicking the approval request button.\n\nStep 6: Log out and log back in as the approving manager, then navigate to pending schedules and review the submitted schedule.\n\nStep 7: Approve the schedule as the manager.\n\nExpected result: The schedule is now published and becomes visible to all supervisors. The schedule cannot be published without manager approval, and only after approval is granted does the system allow the schedule to be released to the supervisors.",
+        "mode": "emergency",
+        "source": "plain_text"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "bb047118-28b5-46c5-9337-5681dfa6c4af": [
+    {
+      "id": "264b3f3a-27f3-497c-8120-a323e8ccdb3a",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "bb047118-28b5-46c5-9337-5681dfa6c4af",
+      "source_document_id": "",
+      "title": "Validate maximum night shifts constraint per week",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Log in to the scheduling system as a district manager with appropriate permissions.",
+          "expected_result": "Completion of: Log in to the scheduling system as a district mana",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Navigate to the weekly work schedule screen and create a new schedule for the selected week.",
+          "expected_result": "Completion of: Navigate to the weekly work schedule screen and cr",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Add night shifts to multiple inspectors in the schedule, assigning them night shifts for each day of",
+          "expected_result": "Completion of: Add night shifts to multiple inspectors in the sch",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Attempt to assign an eighth night shift to an inspector who already has seven night shifts scheduled",
+          "expected_result": "Completion of: Attempt to assign an eighth night shift to an insp",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Verify that the system displays an error message or warning indicating that the maximum number of ni",
+          "expected_result": "Completion of: Verify that the system displays an error message o",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Confirm that the eighth night shift assignment is rejected and cannot be saved to the schedule.",
+          "expected_result": "Completion of: Confirm that the eighth night shift assignment is ",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:27.551095",
+      "version": 1,
+      "metadata": {
+        "plain_text": "Step 1: Log in to the scheduling system as a district manager with appropriate permissions.\n\nStep 2: Navigate to the weekly work schedule screen and create a new schedule for the selected week.\n\nStep 3: Add night shifts to multiple inspectors in the schedule, assigning them night shifts for each day of the week.\n\nStep 4: Attempt to assign an eighth night shift to an inspector who already has seven night shifts scheduled for the week.\n\nStep 5: Verify that the system displays an error message or warning indicating that the maximum number of night shifts per week has been exceeded.\n\nStep 6: Confirm that the eighth night shift assignment is rejected and cannot be saved to the schedule.\n\nExpected result: The system enforces the maximum night shifts constraint per week and prevents assignment of more than the allowed number of night shifts to any single inspector, displaying a clear validation error message to the user.",
+        "mode": "emergency",
+        "source": "plain_text"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "70c851f5-e171-4079-86d2-f11b5e38cba0": [
+    {
+      "id": "13c15509-153c-413b-a21a-dff6c455febe",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "70c851f5-e171-4079-86d2-f11b5e38cba0",
+      "source_document_id": "",
+      "title": "Validate minimum break hours between consecutive shifts",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Log in to the system as a district manager with schedule management permissions.",
+          "expected_result": "Completion of: Log in to the system as a district manager with sc",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Navigate to the weekly work schedule screen and create a new schedule for the selected week.",
+          "expected_result": "Completion of: Navigate to the weekly work schedule screen and cr",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Add a shift for an inspector that ends at 18:00 on Monday.",
+          "expected_result": "Completion of: Add a shift for an inspector that ends at 18:00 on",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Add a consecutive shift for the same inspector that starts at 22:00 on Monday, which violates the mi",
+          "expected_result": "Completion of: Add a consecutive shift for the same inspector tha",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Attempt to save the schedule with the conflicting shifts.",
+          "expected_result": "Completion of: Attempt to save the schedule with the conflicting ",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Verify that the system displays an error message preventing the schedule from being saved.",
+          "expected_result": "Completion of: Verify that the system displays an error message p",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:30.161071",
+      "version": 1,
+      "metadata": {
+        "plain_text": "Step 1: Log in to the system as a district manager with schedule management permissions.\n\nStep 2: Navigate to the weekly work schedule screen and create a new schedule for the selected week.\n\nStep 3: Add a shift for an inspector that ends at 18:00 on Monday.\n\nStep 4: Add a consecutive shift for the same inspector that starts at 22:00 on Monday, which violates the minimum break hours requirement of 4 hours between shifts.\n\nStep 5: Attempt to save the schedule with the conflicting shifts.\n\nStep 6: Verify that the system displays an error message preventing the schedule from being saved.\n\nExpected result: The system should reject the schedule and show a validation error message stating that the minimum required break hours between consecutive shifts has not been met, preventing the schedule from being saved until the shifts are adjusted to comply with the break hour requirement.",
+        "mode": "emergency",
+        "source": "plain_text"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "2f1e93a2-0d97-4350-b792-ca4a036a5b17": [
+    {
+      "id": "4855d986-b12e-4802-891a-f64a1962157b",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "2f1e93a2-0d97-4350-b792-ca4a036a5b17",
+      "source_document_id": "",
+      "title": "Attempt to publish schedule violating business rules",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Log in to the system as a department manager with scheduling permissions.",
+          "expected_result": "Completion of: Log in to the system as a department manager with ",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Navigate to the Weekly Work Schedule screen and create a new schedule for the current week.",
+          "expected_result": "Completion of: Navigate to the Weekly Work Schedule screen and cr",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Add multiple shifts to the schedule, including at least one shift assignment that violates a busines",
+          "expected_result": "Completion of: Add multiple shifts to the schedule, including at ",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Attempt to publish the schedule without obtaining the required manager approval.",
+          "expected_result": "Completion of: Attempt to publish the schedule without obtaining ",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Observe the system response when trying to publish the schedule with business rule violations.",
+          "expected_result": "Completion of: Observe the system response when trying to publish",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Verify that the system displays a clear error message indicating which business rule was violated an",
+          "expected_result": "Completion of: Verify that the system displays a clear error mess",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:32.670212",
+      "version": 1,
+      "metadata": {
+        "plain_text": "Step 1: Log in to the system as a department manager with scheduling permissions.\n\nStep 2: Navigate to the Weekly Work Schedule screen and create a new schedule for the current week.\n\nStep 3: Add multiple shifts to the schedule, including at least one shift assignment that violates a business rule such as assigning the same supervisor to overlapping shifts or exceeding maximum weekly hours.\n\nStep 4: Attempt to publish the schedule without obtaining the required manager approval.\n\nStep 5: Observe the system response when trying to publish the schedule with business rule violations.\n\nStep 6: Verify that the system displays a clear error message indicating which business rule was violated and prevents the schedule from being published.\n\nExpected result: The system should block the publication and display a specific error message stating that manager approval is required and that one or more business rule violations exist, such as conflicting shift assignments or hour limits exceeded.",
+        "mode": "emergency",
+        "source": "plain_text"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "0a2beb96-1255-44b4-9ada-875244f2095e": [
+    {
+      "id": "aedbf4f2-03d1-487a-a538-c918268a8d1a",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "0a2beb96-1255-44b4-9ada-875244f2095e",
+      "source_document_id": "",
+      "title": "Delete shift from schedule and verify removal",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Log in to the system as a district manager with schedule management permissions.",
+          "expected_result": "Completion of: Log in to the system as a district manager with sc",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Navigate to the weekly work schedule screen for the current week.",
+          "expected_result": "Completion of: Navigate to the weekly work schedule screen for th",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Locate an existing shift in the schedule that is assigned to a supervisor.",
+          "expected_result": "Completion of: Locate an existing shift in the schedule that is a",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Click on the shift to select it and verify that a delete option appears.",
+          "expected_result": "Completion of: Click on the shift to select it and verify that a ",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Click the delete button to remove the shift from the schedule.",
+          "expected_result": "Completion of: Click the delete button to remove the shift from t",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Confirm the deletion action when prompted by the system.",
+          "expected_result": "Completion of: Confirm the deletion action when prompted by the s",
+          "notes": null
+        },
+        {
+          "step_number": 7,
+          "action": "Verify that the shift has been completely removed from the weekly schedule display and is no longer ",
+          "expected_result": "Completion of: Verify that the shift has been completely removed ",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:35.220147",
+      "version": 1,
+      "metadata": {
+        "plain_text": "Step 1: Log in to the system as a district manager with schedule management permissions.\n\nStep 2: Navigate to the weekly work schedule screen for the current week.\n\nStep 3: Locate an existing shift in the schedule that is assigned to a supervisor.\n\nStep 4: Click on the shift to select it and verify that a delete option appears.\n\nStep 5: Click the delete button to remove the shift from the schedule.\n\nStep 6: Confirm the deletion action when prompted by the system.\n\nStep 7: Verify that the shift has been completely removed from the weekly schedule display and is no longer visible in the supervisor's assigned shifts.\n\nExpected result: The shift is successfully deleted from the schedule, the supervisor no longer has that shift assigned, and the schedule reflects the removal without any residual data.",
+        "mode": "emergency",
+        "source": "plain_text"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "71ba7c8e-bb84-4ed3-8718-e3c3626d52f1": [
+    {
+      "id": "b6aba6c1-b299-4de7-94d6-c948fc1da076",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "71ba7c8e-bb84-4ed3-8718-e3c3626d52f1",
+      "source_document_id": "",
+      "title": "Filter and display shifts by type and department",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Log in to the system as a department manager with appropriate permissions.",
+          "expected_result": "Completion of: Log in to the system as a department manager with ",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Navigate to the weekly work schedule screen for the selected week.",
+          "expected_result": "Completion of: Navigate to the weekly work schedule screen for th",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Click on the filter button and select shift type filter option.",
+          "expected_result": "Completion of: Click on the filter button and select shift type f",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Choose a specific shift type from the dropdown menu, such as \"departmental shifts\" or \"cross-departm",
+          "expected_result": "Completion of: Choose a specific shift type from the dropdown men",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Apply the filter and verify that only shifts matching the selected type are displayed on the schedul",
+          "expected_result": "Completion of: Apply the filter and verify that only shifts match",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Add a department filter by selecting a specific department from the available options.",
+          "expected_result": "Completion of: Add a department filter by selecting a specific de",
+          "notes": null
+        },
+        {
+          "step_number": 7,
+          "action": "Confirm that the schedule now displays only shifts that match both the selected shift type and depar",
+          "expected_result": "Completion of: Confirm that the schedule now displays only shifts",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:37.636504",
+      "version": 1,
+      "metadata": {
+        "plain_text": "Step 1: Log in to the system as a department manager with appropriate permissions.\n\nStep 2: Navigate to the weekly work schedule screen for the selected week.\n\nStep 3: Click on the filter button and select shift type filter option.\n\nStep 4: Choose a specific shift type from the dropdown menu, such as \"departmental shifts\" or \"cross-departmental shifts\".\n\nStep 5: Apply the filter and verify that only shifts matching the selected type are displayed on the schedule.\n\nStep 6: Add a department filter by selecting a specific department from the available options.\n\nStep 7: Confirm that the schedule now displays only shifts that match both the selected shift type and department criteria.\n\nExpected result: The system successfully filters and displays shifts based on the selected type and department, showing only relevant shifts while hiding all non-matching entries. The filter selections remain visible and can be modified or cleared as needed.",
+        "mode": "emergency",
+        "source": "plain_text"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "f63a106c-8e8e-42c4-8926-051a0a1bee2d": [
+    {
+      "id": "c13f2f97-abd1-42cc-918e-fb1c92742bdd",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "f63a106c-8e8e-42c4-8926-051a0a1bee2d",
+      "source_document_id": "",
+      "title": "Assign supervisor to all shifts when shift manager role exists",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Log in to the system as a district manager with shift manager role permissions.",
+          "expected_result": "Completion of: Log in to the system as a district manager with sh",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Navigate to the weekly work schedule screen for supervisors.",
+          "expected_result": "Completion of: Navigate to the weekly work schedule screen for su",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Create a new weekly schedule for the selected week by clicking the create new schedule button.",
+          "expected_result": "Completion of: Create a new weekly schedule for the selected week",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Add multiple shifts to the schedule using the dedicated shift addition button above the schedule gri",
+          "expected_result": "Completion of: Add multiple shifts to the schedule using the dedi",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Verify that the system automatically assigns a supervisor to each shift that was created when the sh",
+          "expected_result": "Completion of: Verify that the system automatically assigns a sup",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Save the schedule and submit it for manager approval.",
+          "expected_result": "Completion of: Save the schedule and submit it for manager approv",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:39.967225",
+      "version": 1,
+      "metadata": {
+        "plain_text": "Step 1: Log in to the system as a district manager with shift manager role permissions.\n\nStep 2: Navigate to the weekly work schedule screen for supervisors.\n\nStep 3: Create a new weekly schedule for the selected week by clicking the create new schedule button.\n\nStep 4: Add multiple shifts to the schedule using the dedicated shift addition button above the schedule grid.\n\nStep 5: Verify that the system automatically assigns a supervisor to each shift that was created when the shift manager role exists.\n\nStep 6: Save the schedule and submit it for manager approval.\n\nExpected result: All shifts in the weekly schedule have a supervisor assigned, and the system confirms the assignment before allowing the schedule to be published to supervisors.",
+        "mode": "emergency",
+        "source": "plain_text"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "233e57d2-863e-491c-b2b4-bb47c11e094a": [
+    {
+      "id": "f1c421fa-b3ed-41de-b903-576806238929",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "233e57d2-863e-491c-b2b4-bb47c11e094a",
+      "source_document_id": "",
+      "title": "Navigate between weeks and verify schedule persistence",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Log in to the system as a district manager and navigate to the weekly work schedule screen.",
+          "expected_result": "Completion of: Log in to the system as a district manager and nav",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Create a new work schedule for the current week by adding multiple shifts for different supervisors.",
+          "expected_result": "Completion of: Create a new work schedule for the current week by",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Make changes to the schedule such as modifying shift types and adding new shifts using the dedicated",
+          "expected_result": "Completion of: Make changes to the schedule such as modifying shi",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Navigate forward to the next week using the forward navigation button.",
+          "expected_result": "Completion of: Navigate forward to the next week using the forwar",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Verify that the schedule from the previous week is not automatically carried over and the new week d",
+          "expected_result": "Completion of: Verify that the schedule from the previous week is",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Navigate backward to return to the original week using the back navigation button.",
+          "expected_result": "Completion of: Navigate backward to return to the original week u",
+          "notes": null
+        },
+        {
+          "step_number": 7,
+          "action": "Verify that all the changes made in step 3 are still present and the schedule has been persisted exa",
+          "expected_result": "Completion of: Verify that all the changes made in step 3 are sti",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:42.998346",
+      "version": 1,
+      "metadata": {
+        "plain_text": "Step 1: Log in to the system as a district manager and navigate to the weekly work schedule screen.\n\nStep 2: Create a new work schedule for the current week by adding multiple shifts for different supervisors.\n\nStep 3: Make changes to the schedule such as modifying shift types and adding new shifts using the dedicated button.\n\nStep 4: Navigate forward to the next week using the forward navigation button.\n\nStep 5: Verify that the schedule from the previous week is not automatically carried over and the new week displays an empty or default schedule.\n\nStep 6: Navigate backward to return to the original week using the back navigation button.\n\nStep 7: Verify that all the changes made in step 3 are still present and the schedule has been persisted exactly as it was before navigating away.\n\nExpected result: The schedule data is preserved when navigating between weeks, and users can move forward and backward through weeks without losing any previously entered information or modifications.",
+        "mode": "emergency",
+        "source": "plain_text"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "": [
+    {
+      "id": "0f865535-3f55-44c5-bf0d-b08890c3fca3",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 11",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 11",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 11",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:42.999859",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "401e0520-149a-47d5-b581-de3d034c55de",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 12",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 12",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 12",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:42.999859",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "5787f988-4e11-42df-87e0-f6607d9d82c4",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 13",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 13",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 13",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:42.999859",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "150e9fff-3b75-4f6b-958b-28399b649e0e",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 14",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 14",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 14",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:42.999859",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "2e9dd36c-2ab5-4b32-b481-e9fa4ecc1879",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 15",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 15",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 15",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:42.999859",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "d4ab28cb-f4f8-407b-ac6f-8de49d25df84",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 16",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 16",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 16",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:42.999859",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "10c0982a-cc09-4b12-aa74-426916400fd1",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 17",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 17",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 17",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:42.999859",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "b93d376b-6489-4882-926f-ad6b3686c77d",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 18",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 18",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 18",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:42.999859",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "37f759bb-f66a-4eef-a09c-147a9d3dc1e2",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 19",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 19",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 19",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:42.999859",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "6617239d-a86f-4760-b788-0cc127dd76fa",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 20",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 20",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 20",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:42.999859",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "18722adc-9726-45a8-baa5-1316e2bddd3e",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 21",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 21",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 21",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:42.999859",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "8cc298fe-1a14-4342-9862-1bc2d824f0c5",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 22",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 22",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 22",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:42.999859",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "4a0dc11a-b821-4a82-a4ab-9f7a65fdf098",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 23",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 23",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 23",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:42.999859",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "df38e6c9-ac4e-4f79-ba26-d7b6143dd9ed",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 24",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 24",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 24",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:42.999859",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "ff7c3c29-6252-4e99-ba0d-7f877f2af836",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 25",
+      "preconditions": [
+        "Ready"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Initialize Test Scenario 25",
+          "expected_result": "System ready",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Execute Test Scenario 25",
+          "expected_result": "Execution successful",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Verify completion",
+          "expected_result": "Test completed",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Success"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-29T14:48:42.999859",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ]
+}

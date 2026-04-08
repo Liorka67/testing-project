@@ -1,0 +1,109 @@
+{
+  "627274fc-312a-4d0d-9f0e-0032e35118e6": [
+    {
+      "id": "eb3d5846-544e-477b-b227-27d407957a8b",
+      "chapter_id": "627274fc-312a-4d0d-9f0e-0032e35118e6",
+      "source_document_id": "1c1d38f2-12a2-4c55-8737-a2614af8de4b",
+      "name": "Happy Path - Create and Publish Weekly Schedule",
+      "description": null,
+      "created_at": "2026-03-29T14:10:06.237446",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "101c1f75-6261-44ee-a6fc-1077747d2dbd",
+      "chapter_id": "627274fc-312a-4d0d-9f0e-0032e35118e6",
+      "source_document_id": "1c1d38f2-12a2-4c55-8737-a2614af8de4b",
+      "name": "Business Rules Validation - Night Shift Limit Exceeded",
+      "description": null,
+      "created_at": "2026-03-29T14:10:06.237446",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "bd14b62c-90a2-4ab8-9ffb-27180ddcdc78",
+      "chapter_id": "627274fc-312a-4d0d-9f0e-0032e35118e6",
+      "source_document_id": "1c1d38f2-12a2-4c55-8737-a2614af8de4b",
+      "name": "Edge Case - Copy Schedule from Previous Week with Constraint Conflicts",
+      "description": null,
+      "created_at": "2026-03-29T14:10:06.237446",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "23a4ef37-fc3b-497f-b3e3-74f79da50ee9",
+      "chapter_id": "627274fc-312a-4d0d-9f0e-0032e35118e6",
+      "source_document_id": "1c1d38f2-12a2-4c55-8737-a2614af8de4b",
+      "name": "Negative - Publish Without Manager Approval",
+      "description": null,
+      "created_at": "2026-03-29T14:10:06.237446",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "146adb25-df3c-43c1-b111-1d80c09b8838",
+      "chapter_id": "627274fc-312a-4d0d-9f0e-0032e35118e6",
+      "source_document_id": "1c1d38f2-12a2-4c55-8737-a2614af8de4b",
+      "name": "Edge Case - Minimum Rest Period Between Shifts Boundary",
+      "description": null,
+      "created_at": "2026-03-29T14:10:06.237446",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    }
+  ]
+}

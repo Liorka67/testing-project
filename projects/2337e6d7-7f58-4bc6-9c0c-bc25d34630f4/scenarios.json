@@ -1,0 +1,42 @@
+{
+  "953d8b22-3921-4d0d-a266-9cf3082257a8": [
+    {
+      "id": "4a6b4a9b-7132-4ed9-ad34-8c47e5a8f89f",
+      "chapter_id": "953d8b22-3921-4d0d-a266-9cf3082257a8",
+      "source_document_id": "a1e8c870-d586-4f75-96ef-2fc33a1e7ca5",
+      "name": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4",
+      "description": "Fallback functional scenario for \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9",
+      "created_at": "2026-04-05T09:13:00.261219",
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 4.0,
+      "likelihood_score": 2.25,
+      "rationale": "Senior QA fallback FUNCTIONAL scenario",
+      "category": "FUNCTIONAL"
+    },
+    {
+      "id": "078568b9-8a74-4f00-a295-dc51e24d2c36",
+      "chapter_id": "953d8b22-3921-4d0d-a266-9cf3082257a8",
+      "source_document_id": "a1e8c870-d586-4f75-96ef-2fc33a1e7ca5",
+      "name": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd",
+      "description": "Fallback business_rule scenario for \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9",
+      "created_at": "2026-04-05T09:13:00.261219",
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 18.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.5,
+      "rationale": "Senior QA fallback BUSINESS_RULE scenario",
+      "category": "BUSINESS_RULE"
+    }
+  ]
+}

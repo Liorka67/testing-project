@@ -1,0 +1,65 @@
+application:
+  name: "Matrix Manual Testing Development"
+  version: "1.0.0-mvp"
+  storage_path: "./output_store"
+  log_level: "INFO"
+
+ai_service:
+  provider: "anthropic"
+  model: "claude-haiku-4-5-20251001"
+  temperature: 0.7
+  max_tokens: 4096
+  timeout: 60
+  retry_attempts: 3
+  require_consent: false
+
+document_processing:
+  supported_formats: ["pdf", "docx", "txt", "md"]
+  min_chapter_length: 100
+  max_chapter_length: 10000
+
+test_generation:
+  default_scenarios_per_chapter: 5
+  template_path: "./config/templates/test_case_template.txt"
+
+knowledge:
+  max_folder_size_gb: 1
+  cache_enabled: true
+
+logging:
+  sanitize_content: true
+  log_file: "./logs/app.log"
+  
+
+# Integration settings for external test management tools
+integrations:
+  # Enable/disable integration features
+  enabled: true
+  
+  # Default timeout for API calls (seconds)
+  api_timeout: 30
+  
+  # Jira integration configuration
+  jira:
+    enabled: true
+    url: "https://liorsworkspace-38575521.atlassian.net"
+    username: "lior.katz67@gmail.com"
+    password: "ATATT3xFfGF0gUM59RWrWXqJDODtdsuiEwYsjekhFxor2u-xcAJOSeLvk-m4Hu_ZAa6YdTaFFkAJ73SFftJQOZW8U85y10C7e2K96_iG4RpoE8vw-6uKBr9F4nCMr_C7eUNyp0Hen_Ss2Qzq6SEXn3X92JfjhI1sfT8vxI36eTPQNmI5YL4NvLE=6A898290"
+    project_key: "TEST"
+    additional_params:
+      issue_type_test: "Test"
+      issue_type_test_case: "Test"
+      custom_field_internal_id: "customfield_10000"
+      custom_field_scenario_link: "customfield_10001"
+  
+  # TFS/Azure DevOps integration configuration  
+  tfs:
+    enabled: false
+    url: ""  # e.g., "https://dev.azure.com/your-org" or "https://tfs.company.com/DefaultCollection"
+    username: ""  # Username or email
+    password: ""  # Personal Access Token (PAT)
+    project_key: ""  # Project name
+    additional_params:
+      area_path: ""  # Optional: specific area path
+      iteration_path: ""  # Optional: specific iteration path
+      test_plan_prefix: "Matrix Generated"

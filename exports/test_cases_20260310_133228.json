@@ -1,0 +1,132 @@
+{
+  "test_cases": [
+    {
+      "id": "537514b0-eddc-44ba-9693-a002154c3d2e",
+      "chapter_id": "801f0739-740d-4da7-b879-1a001c6a982e",
+      "scenario_id": "9ac28f60-a606-4db2-a384-5964f376303a",
+      "title": "בעל עסק פותח בקשה לרישוי עסק",
+      "preconditions": [
+        "המערכת רישוי עסקים זמינה",
+        "נתוני בעל העסק קיימים במערכת רישוי בניה"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "בעל עסק נכנס למערכת רישוי עסקים",
+          "expected_result": "המערכת מציגה את המסך הראשי",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "בעל עסק לוחץ על כפתור 'פתח בקשה חדשה'",
+          "expected_result": "המערכת מציגה טופס בקשה לרישוי עסק",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "בעל עסק ממלא את פרטי הבקשה בטופס",
+          "expected_result": "הנתונים נשמרים במערכת",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "בעל עסק לוחץ על כפתור 'שלח בקשה'",
+          "expected_result": "המערכת מאשרת את שליחת הבקשה",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "המערכת שולחת הודעת אישור לבעל העסק",
+          "expected_result": "ההודעה נשלחת בהצלחה",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "בקשה לרישוי עסק נפתחה בהצלחה"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-10T13:31:44.313333",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "המערכת מציגה את המסך הראשי",
+        "המערכת מציגה טופס בקשה לרישוי עסק",
+        "הנתונים נשמרים במערכת",
+        "המערכת מאשרת את שליחת הבקשה",
+        "ההודעה נשלחת בהצלחה"
+      ],
+      "source_transitions": [
+        "לוחץ על כפתור 'פתח בקשה חדשה'",
+        "לוחץ על כפתור 'שלח בקשה'"
+      ]
+    },
+    {
+      "id": "7bdaa9e1-fbe5-4dd6-9b1b-ff0cf9e685a1",
+      "chapter_id": "801f0739-740d-4da7-b879-1a001c6a982e",
+      "scenario_id": "a0f3d1f6-79fa-4c8f-a269-755b81b80826",
+      "title": "פותח בקשה להיתר שימוש חורג",
+      "preconditions": [
+        "המערכת רישוי עסקים פועלת",
+        "המערכת רישוי בניה פועלת"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "כניסה למערכת רישוי עסקים",
+          "expected_result": "המשתמש נמצא במערכת רישוי עסקים",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "פתיחת טופס בקשה להיתר שימוש חורג",
+          "expected_result": "הטופס להיתר שימוש חורג נפתח",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "מילוי פרטי הבקשה",
+          "expected_result": "פרטי הבקשה מולאו בהצלחה",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "שליחת הבקשה למערכת רישוי בניה",
+          "expected_result": "הבקשה נשלחה למערכת רישוי בניה",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "קבלת אישור מהמערכת רישוי בניה",
+          "expected_result": "הבקשה אושרה על ידי מערכת רישוי בניה",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "הבקשה להיתר שימוש חורג הושלמה בהצלחה"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-10T13:31:52.050029",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "מערכת רישוי עסקים",
+        "טופס בקשה להיתר שימוש חורג",
+        "מערכת רישוי בניה"
+      ],
+      "source_transitions": [
+        "שליחת הבקשה",
+        "קבלת אישור"
+      ]
+    }
+  ],
+  "metadata": {
+    "exported_at": "2026-03-10T13:32:28.258422",
+    "total_count": 2,
+    "format": "json",
+    "version": "1.0"
+  }
+}

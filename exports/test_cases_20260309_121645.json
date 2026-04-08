@@ -1,0 +1,369 @@
+{
+  "test_cases": [
+    {
+      "id": "ba4ed864-1473-4c16-9e62-bee94c04b077",
+      "chapter_id": "3b1e7e3e-6327-4196-8089-733cac870084",
+      "scenario_id": "f7ae6fb5-8645-4277-954b-8c1b7a66dd4f",
+      "title": "מערכת רישוי עסקים ורישוי בניה - פונקציה",
+      "preconditions": [
+        "המערכת רישוי עסקים ורישוי בניה זמינה",
+        "המשתמש מורשה לגשת למערכת"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "מערכת רישוי עסקים ורישוי בניה",
+          "expected_result": "מערכת פעילה ומוכנה לשימוש",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "ניהול ממשקים ביניהן",
+          "expected_result": "ממשקים בין המערכות מנוהלים כראוי",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "אפיון מפורט",
+          "expected_result": "אפיון הפונקציות המפורטות הושלם",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "שקף במערכת רישוי עסקים",
+          "expected_result": "נתונים משוקפים במערכת רישוי עסקים",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "עדכונים בין במערכות",
+          "expected_result": "עדכונים בין המערכות בוצעו בהצלחה",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "תרשים שמתאר את התהליך",
+          "expected_result": "תרשים התהליך זמין ונגיש",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "תהליך הרישוי הושלם בהצלחה"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-09T12:15:31.138190",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "מערכת רישוי עסקים ורישוי בניה",
+        "ניהול ממשקים ביניהן",
+        "אפיון מפורט",
+        "שקף במערכת רישוי עסקים",
+        "עדכונים בין במערכות",
+        "תרשים שמתאר את התהליך"
+      ],
+      "source_transitions": []
+    },
+    {
+      "id": "46f15d2d-463e-4b27-9e16-bccd99258073",
+      "chapter_id": "3b1e7e3e-6327-4196-8089-733cac870084",
+      "scenario_id": "132ad974-0d0b-4c95-bd67-75e24a5b34af",
+      "title": "ניהול ממשקים ביניהן - פונקציה",
+      "preconditions": [
+        "מערכת רישוי עסקים ורישוי בניה פעילה"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "מערכת רישוי עסקים ורישוי בניה",
+          "expected_result": "מערכת רישוי עסקים ורישוי בניה פועלת",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "ניהול ממשקים ביניהן",
+          "expected_result": "ניהול הממשקים בוצע בהצלחה",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "אפיון מפורט",
+          "expected_result": "אפיון המפורט הושלם",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "שקף במערכת רישוי עסקים",
+          "expected_result": "נתונים שוקפים במערכת רישוי עסקים",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "עדכונים בין במערכות",
+          "expected_result": "העדכונים בין המערכות בוצעו בהצלחה",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "תרשים שמתאר את התהליך",
+          "expected_result": "תרשים התהליך זמין ומשקף את המידע הנדרש",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "ניהול הממשקים הושלם בהצלחה"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-09T12:15:37.897905",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "מערכת רישוי עסקים ורישוי בניה",
+        "ניהול ממשקים ביניהן",
+        "אפיון מפורט",
+        "שקף במערכת רישוי עסקים",
+        "עדכונים בין במערכות",
+        "תרשים שמתאר את התהליך"
+      ],
+      "source_transitions": []
+    },
+    {
+      "id": "d02ce1aa-1cf7-43a6-ac3a-17350f0d2add",
+      "chapter_id": "3b1e7e3e-6327-4196-8089-733cac870084",
+      "scenario_id": "87d423ba-7d6b-4772-afc1-1bba311ce9ee",
+      "title": "אפיון מפורט - פונקציה",
+      "preconditions": [
+        "מערכת רישוי עסקים ורישוי בניה",
+        "ניהול ממשקים ביניהן"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "אפיון מפורט",
+          "expected_result": "שקף במערכת רישוי עסקים",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "עדכונים בין במערכות",
+          "expected_result": "תרשים שמתאר את התהליך",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "תרשים שמתאר את התהליך"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-09T12:15:42.300594",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "מערכת רישוי עסקים ורישוי בניה",
+        "ניהול ממשקים ביניהן",
+        "אפיון מפורט",
+        "שקף במערכת רישוי עסקים",
+        "עדכונים בין במערכות",
+        "תרשים שמתאר את התהליך"
+      ],
+      "source_transitions": []
+    },
+    {
+      "id": "f7c0ef62-1d0a-4bc5-8577-43ab47907ec3",
+      "chapter_id": "3b1e7e3e-6327-4196-8089-733cac870084",
+      "scenario_id": "e1db1478-4a6f-4fb5-903f-17029512762a",
+      "title": "שקף במערכת רישוי עסקים - פונקציה",
+      "preconditions": [
+        "מערכת רישוי עסקים ורישוי בניה פועלת",
+        "ניהול ממשקים ביניהן מוגדר"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "מערכת רישוי עסקים ורישוי בניה",
+          "expected_result": "ניהול ממשקים ביניהן",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "ניהול ממשקים ביניהן",
+          "expected_result": "אפיון מפורט",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "אפיון מפורט",
+          "expected_result": "שקף במערכת רישוי עסקים",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "שקף במערכת רישוי עסקים",
+          "expected_result": "עדכונים בין במערכות",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "עדכונים בין במערכות",
+          "expected_result": "תרשים שמתאר את התהליך",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "תרשים שמתאר את התהליך"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-09T12:15:47.868464",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "מערכת רישוי עסקים ורישוי בניה",
+        "ניהול ממשקים ביניהן",
+        "אפיון מפורט",
+        "שקף במערכת רישוי עסקים",
+        "עדכונים בין במערכות",
+        "תרשים שמתאר את התהליך"
+      ],
+      "source_transitions": []
+    },
+    {
+      "id": "282baf06-044c-4cec-96e2-865a0731d241",
+      "chapter_id": "3b1e7e3e-6327-4196-8089-733cac870084",
+      "scenario_id": "f7c4b972-4191-4dfa-9f9a-00519bf4dbaa",
+      "title": "עדכונים בין במערכות - פונקציה",
+      "preconditions": [
+        "מערכת רישוי עסקים ורישוי בניה פועלת",
+        "ממשקים בין המערכות מוגדרים"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "מערכת רישוי עסקים ורישוי בניה",
+          "expected_result": "מערכת פועלת כמצופה",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "ניהול ממשקים ביניהן",
+          "expected_result": "ממשקים מנוהלים בהצלחה",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "אפיון מפורט",
+          "expected_result": "אפיון הושלם",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "שקף במערכת רישוי עסקים",
+          "expected_result": "נתונים משוקפים במערכת רישוי עסקים",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "עדכונים בין במערכות",
+          "expected_result": "עדכונים בוצעו בין המערכות",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "תרשים שמתאר את התהליך",
+          "expected_result": "תרשים זמין ומעודכן",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "כל העדכונים בין המערכות בוצעו בהצלחה"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-09T12:15:54.656485",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "מערכת רישוי עסקים ורישוי בניה",
+        "ניהול ממשקים ביניהן",
+        "אפיון מפורט",
+        "שקף במערכת רישוי עסקים",
+        "עדכונים בין במערכות",
+        "תרשים שמתאר את התהליך"
+      ],
+      "source_transitions": []
+    },
+    {
+      "id": "ca48e601-bc47-4e75-83a5-876e3757009e",
+      "chapter_id": "3b1e7e3e-6327-4196-8089-733cac870084",
+      "scenario_id": "4deee6dd-871c-4370-9b18-6a8c77eb19b7",
+      "title": "תרשים שמתאר את התהליך",
+      "preconditions": [
+        "מערכת רישוי עסקים ורישוי בניה פועלת",
+        "ניהול ממשקים ביניהן מתבצע"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "מערכת רישוי עסקים ורישוי בניה",
+          "expected_result": "ניהול ממשקים ביניהן",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "ניהול ממשקים ביניהן",
+          "expected_result": "אפיון מפורט",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "אפיון מפורט",
+          "expected_result": "שקף במערכת רישוי עסקים",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "שקף במערכת רישוי עסקים",
+          "expected_result": "עדכונים בין במערכות",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "עדכונים בין במערכות",
+          "expected_result": "תרשים שמתאר את התהליך",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "תרשים שמתאר את התהליך"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-09T12:16:00.680828",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "מערכת רישוי עסקים ורישוי בניה",
+        "ניהול ממשקים ביניהן",
+        "אפיון מפורט",
+        "שקף במערכת רישוי עסקים",
+        "עדכונים בין במערכות",
+        "תרשים שמתאר את התהליך"
+      ],
+      "source_transitions": []
+    }
+  ],
+  "metadata": {
+    "exported_at": "2026-03-09T12:16:45.680565",
+    "total_count": 6,
+    "format": "json",
+    "version": "1.0"
+  }
+}

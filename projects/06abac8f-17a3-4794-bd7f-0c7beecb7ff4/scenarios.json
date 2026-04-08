@@ -1,0 +1,108 @@
+{
+  "adea8b64-0d2c-48eb-a612-e561d335b4b6": [
+    {
+      "id": "b938df7d-ce8f-4979-8d6b-5ca7462de5e7",
+      "chapter_id": "adea8b64-0d2c-48eb-a612-e561d335b4b6",
+      "source_document_id": "3edf2035-d182-46a0-b9a3-3a63a96ed094",
+      "name": "FUNCTIONAL: \u05de\u05e1\u05da 2: - happy path operation",
+      "description": "Minimal fallback functional scenario",
+      "created_at": "2026-04-02T08:23:00.345252",
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 4.0,
+      "likelihood_score": 2.25,
+      "rationale": "Fallback optimized scenario (parsing failed)",
+      "category": "FUNCTIONAL"
+    },
+    {
+      "id": "ad624193-e66c-4e0d-83cf-46e027b68870",
+      "chapter_id": "adea8b64-0d2c-48eb-a612-e561d335b4b6",
+      "source_document_id": "3edf2035-d182-46a0-b9a3-3a63a96ed094",
+      "name": "BUSINESS_RULE: \u05de\u05e1\u05da 2: - rule validation",
+      "description": "Minimal fallback business_rule scenario",
+      "created_at": "2026-04-02T08:23:00.345252",
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 18.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.5,
+      "rationale": "Fallback optimized scenario (parsing failed)",
+      "category": "BUSINESS_RULE"
+    },
+    {
+      "id": "afe52220-3e14-4826-aa6c-3c9c3811b5ca",
+      "chapter_id": "adea8b64-0d2c-48eb-a612-e561d335b4b6",
+      "source_document_id": "3edf2035-d182-46a0-b9a3-3a63a96ed094",
+      "name": "NEGATIVE: \u05de\u05e1\u05da 2: - error handling",
+      "description": "Minimal fallback negative scenario",
+      "created_at": "2026-04-02T08:23:00.345252",
+      "metadata": {
+        "generation_method": "minimal_fallback",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 20.0,
+      "impact_score": 4.0,
+      "likelihood_score": 5.0,
+      "rationale": "Fallback optimized scenario (parsing failed)",
+      "category": "NEGATIVE"
+    },
+    {
+      "id": "fb0dbfe4-02cf-4fd8-813f-a91e605dd9ea",
+      "chapter_id": "adea8b64-0d2c-48eb-a612-e561d335b4b6",
+      "source_document_id": "3edf2035-d182-46a0-b9a3-3a63a96ed094",
+      "name": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - Happy Path - Valid operation",
+      "description": "Fallback functional scenario for \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9",
+      "created_at": "2026-04-02T08:23:00.347012",
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 4.0,
+      "likelihood_score": 2.25,
+      "rationale": "Senior QA fallback FUNCTIONAL scenario",
+      "category": "FUNCTIONAL"
+    },
+    {
+      "id": "d8b638d8-dcd9-4c0f-a94a-636fb88dae80",
+      "chapter_id": "adea8b64-0d2c-48eb-a612-e561d335b4b6",
+      "source_document_id": "3edf2035-d182-46a0-b9a3-3a63a96ed094",
+      "name": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - Business Rule - Multiple constraints apply",
+      "description": "Fallback business_rule scenario for \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9",
+      "created_at": "2026-04-02T08:23:00.347012",
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 18.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.5,
+      "rationale": "Senior QA fallback BUSINESS_RULE scenario",
+      "category": "BUSINESS_RULE"
+    }
+  ]
+}

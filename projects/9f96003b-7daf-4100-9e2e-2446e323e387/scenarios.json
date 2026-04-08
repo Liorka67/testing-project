@@ -1,0 +1,214 @@
+{
+  "4f8e79a1-38bb-4296-beee-74e942071ca8": [
+    {
+      "id": "18567eb9-5df0-4290-b626-a156a17474bb",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "source_document_id": "2788a527-c08c-4bea-8015-084ce815d731",
+      "name": "Create new weekly schedule for selected week successfully",
+      "description": null,
+      "created_at": "2026-03-29T14:45:33.981430",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "676e740a-487f-44e9-a6e2-fcdbdf133872",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "source_document_id": "2788a527-c08c-4bea-8015-084ce815d731",
+      "name": "Copy previous week schedule as basis and modify shifts",
+      "description": null,
+      "created_at": "2026-03-29T14:45:33.981430",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "48654f87-603c-4193-9b4e-573677d0bc55",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "source_document_id": "2788a527-c08c-4bea-8015-084ce815d731",
+      "name": "Publish schedule only after manager approval",
+      "description": null,
+      "created_at": "2026-03-29T14:45:33.981430",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "bb047118-28b5-46c5-9337-5681dfa6c4af",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "source_document_id": "2788a527-c08c-4bea-8015-084ce815d731",
+      "name": "Validate maximum night shifts constraint per week",
+      "description": null,
+      "created_at": "2026-03-29T14:45:33.981430",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "70c851f5-e171-4079-86d2-f11b5e38cba0",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "source_document_id": "2788a527-c08c-4bea-8015-084ce815d731",
+      "name": "Validate minimum break hours between consecutive shifts",
+      "description": null,
+      "created_at": "2026-03-29T14:45:33.981430",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "2f1e93a2-0d97-4350-b792-ca4a036a5b17",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "source_document_id": "2788a527-c08c-4bea-8015-084ce815d731",
+      "name": "Attempt to publish schedule violating business rules",
+      "description": null,
+      "created_at": "2026-03-29T14:45:33.981430",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "0a2beb96-1255-44b4-9ada-875244f2095e",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "source_document_id": "2788a527-c08c-4bea-8015-084ce815d731",
+      "name": "Delete shift from schedule and verify removal",
+      "description": null,
+      "created_at": "2026-03-29T14:45:33.981430",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "71ba7c8e-bb84-4ed3-8718-e3c3626d52f1",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "source_document_id": "2788a527-c08c-4bea-8015-084ce815d731",
+      "name": "Filter and display shifts by type and department",
+      "description": null,
+      "created_at": "2026-03-29T14:45:33.981430",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "f63a106c-8e8e-42c4-8926-051a0a1bee2d",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "source_document_id": "2788a527-c08c-4bea-8015-084ce815d731",
+      "name": "Assign supervisor to all shifts when shift manager role exists",
+      "description": null,
+      "created_at": "2026-03-29T14:45:33.981430",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "233e57d2-863e-491c-b2b4-bb47c11e094a",
+      "chapter_id": "4f8e79a1-38bb-4296-beee-74e942071ca8",
+      "source_document_id": "2788a527-c08c-4bea-8015-084ce815d731",
+      "name": "Navigate between weeks and verify schedule persistence",
+      "description": null,
+      "created_at": "2026-03-29T14:45:33.981430",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    }
+  ]
+}

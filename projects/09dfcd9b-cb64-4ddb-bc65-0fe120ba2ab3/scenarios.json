@@ -1,0 +1,61 @@
+{
+  "dc31aa06-d5b9-41f5-8701-b782cca12880": [
+    {
+      "id": "273fa0e7-5860-4a30-a7a1-83f901555f19",
+      "chapter_id": "dc31aa06-d5b9-41f5-8701-b782cca12880",
+      "source_document_id": "245b275d-3fa7-4f6b-a8c5-ee4c0e087ae4",
+      "name": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4",
+      "description": "Fallback functional scenario for \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9",
+      "created_at": "2026-04-05T08:26:39.000201",
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 4.0,
+      "likelihood_score": 2.25,
+      "rationale": "Senior QA fallback FUNCTIONAL scenario",
+      "category": "FUNCTIONAL"
+    },
+    {
+      "id": "feae2f3d-a94b-46f0-9dcb-dacf399496a6",
+      "chapter_id": "dc31aa06-d5b9-41f5-8701-b782cca12880",
+      "source_document_id": "245b275d-3fa7-4f6b-a8c5-ee4c0e087ae4",
+      "name": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd",
+      "description": "Fallback business_rule scenario for \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9",
+      "created_at": "2026-04-05T08:26:39.000201",
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 18.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.5,
+      "rationale": "Senior QA fallback BUSINESS_RULE scenario",
+      "category": "BUSINESS_RULE"
+    },
+    {
+      "id": "fe8a9ddf-cf0f-41df-9ca4-92af44a1e03a",
+      "chapter_id": "dc31aa06-d5b9-41f5-8701-b782cca12880",
+      "source_document_id": "245b275d-3fa7-4f6b-a8c5-ee4c0e087ae4",
+      "name": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4",
+      "description": "Fallback negative scenario for \u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9",
+      "created_at": "2026-04-05T08:26:39.000201",
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 20.0,
+      "impact_score": 4.0,
+      "likelihood_score": 5.0,
+      "rationale": "Senior QA fallback NEGATIVE scenario",
+      "category": "NEGATIVE"
+    }
+  ]
+}

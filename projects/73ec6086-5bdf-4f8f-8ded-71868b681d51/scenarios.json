@@ -1,0 +1,109 @@
+{
+  "876563c1-740c-47a5-afd5-3cc3cf6ed39d": [
+    {
+      "id": "f7863ead-6983-4275-b518-860171d5f0ab",
+      "chapter_id": "876563c1-740c-47a5-afd5-3cc3cf6ed39d",
+      "source_document_id": "238a900e-558e-4dc8-a42f-309a91ce5e33",
+      "name": "Happy Path - Create and Publish Weekly Schedule",
+      "description": null,
+      "created_at": "2026-03-26T17:57:00.329911",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with optimized type"
+    },
+    {
+      "id": "0ca4a5c7-d40c-46f3-a427-a89a341b1575",
+      "chapter_id": "876563c1-740c-47a5-afd5-3cc3cf6ed39d",
+      "source_document_id": "238a900e-558e-4dc8-a42f-309a91ce5e33",
+      "name": "Edge Case - Maximum Night Shifts and Consecutive Hours Constraints",
+      "description": null,
+      "created_at": "2026-03-26T17:57:00.329911",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with optimized type"
+    },
+    {
+      "id": "35118a09-a5b2-4292-bd33-58f60b41d0cb",
+      "chapter_id": "876563c1-740c-47a5-afd5-3cc3cf6ed39d",
+      "source_document_id": "238a900e-558e-4dc8-a42f-309a91ce5e33",
+      "name": "Negative - Publish Without Manager Approval",
+      "description": null,
+      "created_at": "2026-03-26T17:57:00.329911",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with optimized type"
+    },
+    {
+      "id": "678e7b94-0b01-41d7-9f07-d9476352e062",
+      "chapter_id": "876563c1-740c-47a5-afd5-3cc3cf6ed39d",
+      "source_document_id": "238a900e-558e-4dc8-a42f-309a91ce5e33",
+      "name": "Edge Case - Copy Previous Week Schedule with Boundary Date Transitions",
+      "description": null,
+      "created_at": "2026-03-26T17:57:00.329911",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with optimized type"
+    },
+    {
+      "id": "adaa6343-1ec2-463d-9313-71a3ff5c5bd2",
+      "chapter_id": "876563c1-740c-47a5-afd5-3cc3cf6ed39d",
+      "source_document_id": "238a900e-558e-4dc8-a42f-309a91ce5e33",
+      "name": "Negative - Violate Minimum Break Hours Between Shifts Constraint",
+      "description": null,
+      "created_at": "2026-03-26T17:57:00.329911",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with optimized type"
+    }
+  ]
+}

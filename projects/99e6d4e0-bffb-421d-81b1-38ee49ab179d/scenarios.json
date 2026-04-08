@@ -1,0 +1,529 @@
+{
+  "a5a02b71-fa58-4339-a744-fed70018ca02": [
+    {
+      "id": "14ca67e2-647b-49ee-ab49-49eb554a1afc",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Display employee list with valid permissions for single department",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "ff4c81cb-4176-4701-a2e2-1222d94169e8",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Display employee list with 'All' option for authorized manager",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "9da1424a-1f5d-4638-80cf-6d3fc85b52ed",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Switch between multiple departments with proper authorization",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "6dc4fde1-48ed-49de-9637-e5837c00c2a8",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Display current month date range correctly based on system date",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "e9477c92-403a-457a-a69c-192d16cfb2fd",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Show department manager name when department is selected",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "29c05399-b385-4afb-bfc3-b6fb2d287ebe",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Display all required employee columns in table",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "e4fffdca-8e4c-4343-ba1f-803becd5e4fa",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Filter employees by department name",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "5cccf6f7-22c9-4b95-abd2-9a98a7513c65",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Filter employees by job title",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "d37f6db4-3a94-4cc6-a2fd-8b9a03196c2b",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Filter employees by name",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "799f127f-aa8d-4cbd-b181-6e2d26194557",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Filter employees by shift status",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "66b4525b-8795-4765-8be2-30611777d9e5",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Approve shift swap request with valid constraints",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "829d9440-4bed-4221-a4c7-75c8de4a8edb",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Reject shift swap request with constraint violation message",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "4015acc7-2780-4f85-a277-6d61a777de1f",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Prevent shift swap when weekly hours exceeded for either employee",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "3fc55de0-8b12-4e52-bc3a-ac60e423db12",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Prevent shift swap when monthly hours exceeded for either employee",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "c96860bf-9368-42ca-af48-c1946b859412",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Prevent shift swap when night shift limit exceeded for either employee",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "d578d244-e433-47f7-ab7c-aaf1d486e940",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Prevent shift swap when overtime hours exceeded for either employee",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "1483a2f7-0624-4b30-9d94-cff40dbb5f81",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Prevent shift swap when minimum rest period violated",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "e08b4198-bb62-4207-935f-dfec52315c69",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Prevent shift swap for shift with assigned shift manager",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "78925327-f802-4e2a-9552-57b484224567",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Deny access to unauthorized departments",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "1b2884a8-7838-42e6-be9b-fd6aaf322854",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Handle empty employee list for selected department",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "ab60acef-f98e-4f26-b71e-ee41692ca968",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Display correct shift count at month boundary",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "3436fd27-d61e-4891-8634-3a6e7696b9d6",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Handle multiple swap requests for same employee in one month",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "d7747e53-ac06-4244-ab95-98cd40692a98",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Validate automatic constraint checking only after manager approval",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "e0744fe4-1045-4048-8b19-1b366f342e53",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Persist shift swap changes only after manager final approval",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    },
+    {
+      "id": "b15878b8-ee0f-4e23-a58d-371c5556872e",
+      "chapter_id": "a5a02b71-fa58-4339-a744-fed70018ca02",
+      "source_document_id": "6eb0f5be-73b8-40d8-af28-b9300d82be9b",
+      "name": "Display absence count in employee table for current month",
+      "description": null,
+      "created_at": "2026-03-29T15:21:42.416012",
+      "metadata": {
+        "generation_method": "single_api_call",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated optimized scenario"
+    }
+  ]
+}

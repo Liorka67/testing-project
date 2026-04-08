@@ -1,0 +1,232 @@
+    def _extract_chapter_keywords(self, text: str, max_keywords: int = 50) -> List[str]:
+        """
+        Extract keywords from text (simple tokenization).
+        
+        Args:
+            text: Text to extract keywords from
+            max_keywords: Maximum number of keywords to return
+            
+        Returns:
+            List of keywords
+        """
+        # Common stop words to filter out
+        stop_words = {
+            'the', 'a', 'an', 'and', 'or', 'but', 'in', 'on', 'at', 'to', 'for',
+            'of', 'with', 'by', 'from', 'as', 'is', 'was', 'are', 'were', 'be',
+            'been', 'being', 'have', 'has', 'had', 'do', 'does', 'did', 'will',
+            'would', 'should', 'could', 'may', 'might', 'must', 'can', 'this',
+            'that', 'these', 'those', 'it', 'its', 'they', 'them', 'their'
+        }
+        
+        # Convert to lowercase and split
+        words = text.lower().split()
+        
+        # Filter and clean
+        keywords = []
+        for word in words:
+            # Remove punctuation
+            word = ''.join(c for c in word if c.isalnum())
+            # Filter: length >= 3, not a stop word
+            if len(word) >= 3 and word not in stop_words:
+                keywords.append(word)
+        
+        # Return unique keywords (preserve order)
+        seen = set()
+        unique_keywords = []
+        for kw in keywords:
+            if kw not in seen:
+                seen.add(kw)
+                unique_keywords.append(kw)
+                if len(unique_keywords) >= max_keywords:
+                    break
+        
+        return unique_keywords
+
+    def _extract_key_terms(self, text: str, max_terms: int = 30) -> List[str]:
+        """
+        Extract key terms from text for source grounding validation.
+        
+        Args:
+            text: Text to extract terms from
+            max_terms: Maximum number of terms to extract
+            
+        Returns:
+            List of key terms found in the text
+        """
+        import re
+        from collections import Counter
+        
+        # Clean and normalize text
+        text = text.lower()
+        
+        # Remove common stop words
+        stop_words = {
+            'the', 'a', 'an', 'and', 'or', 'but', 'in', 'on', 'at', 'to', 'for', 'of', 'with', 'by',
+            'from', 'up', 'about', 'into', 'through', 'during', 'before', 'after', 'above', 'below',
+            'is', 'are', 'was', 'were', 'be', 'been', 'being', 'have', 'has', 'had', 'do', 'does', 'did',
+            'will', 'would', 'could', 'should', 'may', 'might', 'must', 'can', 'shall',
+            'this', 'that', 'these', 'those', 'i', 'you', 'he', 'she', 'it', 'we', 'they',
+            'my', 'your', 'his', 'her', 'its', 'our', 'their',
+            # Hebrew stop words
+            'של', 'את', 'על', 'אל', 'מן', 'בין', 'כל', 'אם', 'כי', 'לא', 'לו', 'לה', 'להם', 'להן',
+            'זה', 'זו', 'זאת', 'אלה', 'אלו', 'הוא', 'היא', 'הם', 'הן', 'אני', 'אתה', 'את', 'אנחנו', 'אתם', 'אתן'
+        }
+        
+        # Extract words (including Hebrew)
+        words = re.findall(r'[\w\u0590-\u05FF]+', text)
+        
+        # Filter out stop words and short words
+        meaningful_words = [
+            word for word in words 
+            if len(word) >= 3 and word not in stop_words
+        ]
+        
+        # Count frequency and get most common terms
+        word_counts = Counter(meaningful_words)
+        key_terms = [word for word, count in word_counts.most_common(max_terms)]
+        
+        return key_terms
+
+    def _validate_source_grounding(self, scenarios: List[TestScenario], chapter_content: str) -> Dict[str, Any]:
+        """
+        Validate that generated scenarios are grounded in the source chapter content.
+
+        CRITICAL FIX: This validation is PERMISSIVE by design. We prefer keeping scenarios
+        over rejecting them. The validation provides signals for UI display but does NOT
+        prevent scenarios from being used.
+
+        Args:
+            scenarios: Generated scenarios to validate
+            chapter_content: Source chapter content
+
+        Returns:
+            Dictionary with validation results including grounding scores and rejected scenarios
+        """
+        logger.warning("=" * 80)
+        logger.warning(f"SOURCE GROUNDING VALIDATION: Processing {len(scenarios)} scenarios")
+        logger.warning("=" * 80)
+
+        chapter_terms = set(self._extract_key_terms(chapter_content))
+
+        validation_results = {
+            'chapter_terms': list(chapter_terms),
+            'scenario_validations': [],
+            'rejected_scenarios': [],  # CRITICAL: Will remain EMPTY - we never reject scenarios
+            'average_grounding_score': 0.0,
+            'benchmark_leakage_detected': False
+        }
+
+        # Define benchmark contamination terms (municipality/licensing domain)
+        benchmark_terms = {
+            'municipality', 'licensing', 'permit', 'license', 'building', 'construction',
+            'approval', 'exceptional', 'business', 'owner', 'request', 'issuance',
+            'רישוי', 'היתר', 'בניה', 'עסק', 'בקשה', 'אישור', 'חורג', 'שימוש', 'בעל'
+        }
+
+        grounding_scores = []
+        low_grounding_count = 0
+        leakage_count = 0
+
+        for scenario in scenarios:
+            scenario_terms = set(self._extract_key_terms(scenario.name))
+
+            # Calculate grounding score (overlap with chapter terms)
+            if chapter_terms:
+                overlap = len(scenario_terms.intersection(chapter_terms))
+                grounding_score = overlap / len(scenario_terms) if scenario_terms else 0.0
+            else:
+                grounding_score = 0.0
+
+            # Check for benchmark leakage
+            benchmark_overlap = scenario_terms.intersection(benchmark_terms)
+            chapter_benchmark_overlap = chapter_terms.intersection(benchmark_terms)
+
+            # Leakage detected if scenario uses benchmark terms not in chapter
+            leakage_terms = benchmark_overlap - chapter_benchmark_overlap
+            has_leakage = len(leakage_terms) > 0
+
+            if has_leakage:
+                validation_results['benchmark_leakage_detected'] = True
+                leakage_count += 1
+
+            # CRITICAL FIX: Mark is_valid for UI display only, but NEVER add to rejected_scenarios
+            is_valid = grounding_score >= 0.3 and not has_leakage
+
+            if grounding_score < 0.3:
+                low_grounding_count += 1
+
+            scenario_validation = {
+                'scenario_name': scenario.name,
+                'scenario_terms': list(scenario_terms),
+                'grounding_score': grounding_score,
+                'has_benchmark_leakage': has_leakage,
+                'leakage_terms': list(leakage_terms),
+                'is_valid': is_valid  # For display only, never blocks scenarios
+            }
+
+            validation_results['scenario_validations'].append(scenario_validation)
+
+            # CRITICAL: NEVER add to rejected_scenarios - we keep all scenarios
+            # Validation signals are for UI display and monitoring only
+            grounding_scores.append(grounding_score)
+
+        # Calculate average grounding score
+        if grounding_scores:
+            validation_results['average_grounding_score'] = sum(grounding_scores) / len(grounding_scores)
+
+        logger.warning("VALIDATION RESULTS:")
+        logger.warning(f"  Total scenarios: {len(scenarios)}")
+        logger.warning(f"  Low grounding (< 30%): {low_grounding_count}")
+        logger.warning(f"  With leakage: {leakage_count}")
+        logger.warning(f"  Average grounding score: {validation_results['average_grounding_score']:.2f}")
+        logger.warning(f"  Rejected scenarios: {len(validation_results['rejected_scenarios'])} (ALWAYS 0 - permissive mode)")
+        logger.warning("=" * 80)
+
+        return validation_results
+
+    def _detect_benchmark_leakage(self, scenarios: List[TestScenario], chapter_content: str) -> Dict[str, Any]:
+        """
+        Enhanced detection of benchmark leakage in generated scenarios.
+        
+        Args:
+            scenarios: Generated scenarios to check
+            chapter_content: Source chapter content
+            
+        Returns:
+            Dictionary with leakage detection results
+        """
+        # Define comprehensive benchmark domain terms
+        municipality_terms = {
+            'municipality', 'municipal', 'city', 'town', 'council', 'mayor', 'civic',
+            'עירייה', 'עיריית', 'עירוני', 'עיר', 'ראש', 'מועצה'
+        }
+        
+        licensing_terms = {
+            'license', 'licensing', 'permit', 'approval', 'authorization', 'certification',
+            'רישוי', 'רישיון', 'היתר', 'אישור', 'הרשאה', 'אימות'
+        }
+        
+        building_terms = {
+            'building', 'construction', 'architectural', 'engineering', 'structural',
+            'בניה', 'בנייה', 'קונסטרוקציה', 'אדריכלי', 'הנדסי', 'מבנה'
+        }
+        
+        business_terms = {
+            'business', 'commercial', 'enterprise', 'company', 'firm', 'owner',
+            'עסק', 'עסקי', 'מסחרי', 'חברה', 'בעל', 'בעלים'
+        }
+        
+        all_benchmark_terms = municipality_terms | licensing_terms | building_terms | business_terms
+        
+        # Extract terms from chapter
+        chapter_terms = set(self._extract_key_terms(chapter_content))
+        chapter_benchmark_terms = chapter_terms.intersection(all_benchmark_terms)
+        
+        leakage_results = {
+            'chapter_benchmark_terms': list(chapter_benchmark_terms),
+            'contaminated_scenarios': [],
+            'leakage_detected': False,
+            'leakage_summary': {}
+        }
+        
+        for scenario in scenarios:

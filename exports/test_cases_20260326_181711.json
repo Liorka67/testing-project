@@ -1,0 +1,444 @@
+{
+  "test_cases": [
+    {
+      "id": "91dcaa48-7d2e-43bb-9397-c87d260c15fd",
+      "chapter_id": "7e5ca44b-8399-47ef-9ec2-933ffce60edc",
+      "scenario_id": "716f7bfc-7e09-4aca-96bb-b68e2ef17597",
+      "source_document_id": "",
+      "title": "יצירת סידור עבודה שבועי חדש לשבוע נבחר",
+      "preconditions": [
+        "משתמש מחובר כמנהל נפה",
+        "למשתמש הרשאות לניהול סידורי עבודה",
+        "קיימות משמרות מוגדרות במערכת",
+        "קיימים פקחים מוגדרים בנפה"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "פתח את מסך ניהול סידורי העבודה",
+          "expected_result": "מסך סידור העבודה נטען בהצלחה עם לוח שבועי ריק עבור השבוע הנוכחי",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "בחר שבוע עתידי באמצעות כפתור הניווט 'קדימה'",
+          "expected_result": "הלוח השבועי מתעדכן להציג את הימים של השבוע הנבחר עם הצגת חגים וימים מיוחדים",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "לחץ על כפתור 'הוסף משמרת' מעל הלוח",
+          "expected_result": "פופאפ 'הוסף משמרת' נפתח עם DDL המציג את המשמרות הזמינות לתאריכי השבוע",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "בחר משמרת מרשימת ה-DDL (לדוגמה: משמרת א')",
+          "expected_result": "המשמרת הנבחרת מופיעה בתוך הפופאפ עם פרטיה (שעות התחלה וסיום)",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "לחץ על כפתור 'הוסף' בפופאפ",
+          "expected_result": "המשמרת מתווספת ללוח השבועי בזמן הנכון עם אפשרות בחירת פקח דרך DDL",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "בחר פקח מהרשימה בתא המשמרת",
+          "expected_result": "שם הפקח מופיע בתא המשמרת עם הצגת שעות נוספות שבוצעו והאייקונים של רישיונות",
+          "notes": null
+        },
+        {
+          "step_number": 7,
+          "action": "הוסף משמרות נוספות בעקבות אותה תהליך",
+          "expected_result": "כל משמרת מתווספת ללוח עם יכולת עריכה ומחיקה דרך אייקונים",
+          "notes": null
+        },
+        {
+          "step_number": 8,
+          "action": "לחץ על כפתור 'שמור'",
+          "expected_result": "סידור העבודה נשמר בהצלחה עם הודעת אישור",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "סידור עבודה שבועי חדש נוצר בהצלחה עם משמרות ופקחים משובצים, כל זאת תוך שמירה על אילוצי המערכת"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:14:37.027294",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "a23af490-0ecb-4f13-91e6-fda4cdc485e6",
+      "chapter_id": "7e5ca44b-8399-47ef-9ec2-933ffce60edc",
+      "scenario_id": "c576c4a5-ea23-42c6-abdb-a8bf30e7de45",
+      "source_document_id": "",
+      "title": "פרסום סידור העבודה רק לאחר אישור מנהל",
+      "preconditions": [
+        "משתמש מחובר כמנהל נפה",
+        "סידור עבודה קיים עם משמרות ופקחים משובצים",
+        "סידור העבודה עומד בכל האילוצים העסקיים",
+        "סידור העבודה לא פורסם עדיין"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "פתח את מסך סידור העבודה הקיים",
+          "expected_result": "סידור העבודה נטען עם כל המשמרות והפקחים המשובצים",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "בדוק את כל המשמרות והשיבוצים להבטחת תקינות",
+          "expected_result": "כל משמרת מציגה פקח משובץ עם סטטוס אייקון ירוק המציין עמידה בדרישות",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "לחץ על כפתור 'פרסם'",
+          "expected_result": "דיאלוג אישור מופיע עם בקשה לאישור מנהל לפני פרסום",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "בדוק את תוכן דיאלוג האישור עם כל הפרטים",
+          "expected_result": "דיאלוג מציג סיכום של סידור העבודה, תאריכים, ומספר פקחים המעורבים",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "לחץ על כפתור 'אישור' בדיאלוג",
+          "expected_result": "סידור העבודה פורסם בהצלחה עם הודעת אישור וסטטוס 'פורסם'",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "בדוק את סטטוס הסידור בממשק",
+          "expected_result": "סטטוס הסידור מעודכן ל'פורסם' עם תאריך ושעת הפרסום",
+          "notes": null
+        },
+        {
+          "step_number": 7,
+          "action": "בדוק שהודעות נשלחו לפקחים המשובצים",
+          "expected_result": "הודעות הודעה על סידור העבודה הופקו לכל הפקחים המשובצים",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "סידור העבודה פורסם בהצלחה רק לאחר אישור מנהל ברור, והפקחים קיבלו הודעה על הסידור החדש"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:14:37.027294",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "c907dd84-59be-488d-abe5-8bd366b73ccd",
+      "chapter_id": "7e5ca44b-8399-47ef-9ec2-933ffce60edc",
+      "scenario_id": "19ce2da0-5cdf-4929-814f-b3de186824ad",
+      "source_document_id": "",
+      "title": "אימות אילוץ מספר משמרות לילה מקסימלי בשבוע",
+      "preconditions": [
+        "משתמש מחובר כמנהל נפה",
+        "הגדרות האגף קובעות מקסימום 3 משמרות לילה בשבוע",
+        "קיימות משמרות לילה מוגדרות במערכת",
+        "סידור עבודה ריק לשבוע נוכחי"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "פתח את מסך סידור העבודה לשבוע נוכחי",
+          "expected_result": "מסך ריק עם לוח שבועי מוכן לשיבוץ משמרות",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "הוסף משמרת לילה ראשונה (שעות 22:00-06:00) ביום ראשון",
+          "expected_result": "משמרת לילה מופיעה בלוח עם סמן ציון משמרת לילה",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "הוסף משמרת לילה שנייה ביום שלישי",
+          "expected_result": "משמרת לילה שנייה מופיעה בלוח, מונה משמרות לילה מעודכן ל-2",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "הוסף משמרת לילה שלישית ביום חמישי",
+          "expected_result": "משמרת לילה שלישית מופיעה בלוח, מונה משמרות לילה מעודכן ל-3",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "נסה להוסיף משמרת לילה רביעית ביום שבת",
+          "expected_result": "מערכת מציגה הודעת שגיאה: 'חרוג מהמקסימום המותר של 3 משמרות לילה בשבוע'",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "בדוק שכפתור 'פרסם' מעוטר באדום עם סימן אזהרה",
+          "expected_result": "כפתור 'פרסם' מעוטר באדום עם הודעת אזהרה על הפרת האילוץ",
+          "notes": null
+        },
+        {
+          "step_number": 7,
+          "action": "מחק אחת מהמשמרות הלילה",
+          "expected_result": "מונה משמרות לילה מעודכן ל-2, סימן האזהרה נעלם",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "מערכת מונעת בהצלחה הוספת יותר מ-3 משמרות לילה בשבוע ומציגה הודעות שגיאה ברורות"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:14:37.027294",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "01d9c34e-e0ef-4b4b-9ada-18a5afe5277c",
+      "chapter_id": "7e5ca44b-8399-47ef-9ec2-933ffce60edc",
+      "scenario_id": "614ebee5-eda0-4600-bf8a-ff833b134075",
+      "source_document_id": "",
+      "title": "אכיפת מספר שעות הפסקה מינימלי בין משמרות עוקבות",
+      "preconditions": [
+        "משתמש מחובר כמנהל נפה",
+        "הגדרות האגף קובעות 11 שעות הפסקה מינימום בין משמרות",
+        "סידור עבודה ריק לשבוע נוכחי",
+        "קיימות משמרות שונות מוגדרות במערכת"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "פתח את מסך סידור העבודה",
+          "expected_result": "מסך סידור העבודה נטען עם לוח שבועי ריק",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "הוסף משמרת א' (07:00-15:00) ביום ראשון לפקח 'כהן'",
+          "expected_result": "משמרת א' מופיעה בלוח עם כהן משובץ",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "נסה להוסיף משמרת ב' (23:00-07:00) באותו יום לאותו פקח",
+          "expected_result": "מערכת מציגה אזהרה: 'הפסקה לא מספיקה בין משמרות - דרוש 11 שעות'",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "הוסף משמרת ב' (02:00-10:00) ביום שני לאותו פקח",
+          "expected_result": "מערכת מקבלת את השיבוץ כיוון שקיימות 11 שעות הפסקה בין סיום משמרת א' (15:00) להתחלת משמרת ב' (02:00 של יום שני)",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "בדוק את הצגת הודעת אזהרה בממשק עבור השיבוץ הלא חוקי",
+          "expected_result": "הודעת אזהרה מופיעה ברור עם ציון הפקח, המשמרות, וגודל ההפסקה החסרה",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "נסה לפרסם סידור עם הפרה של האילוץ",
+          "expected_result": "כפתור 'פרסם' מעוטר באדום ומערכת מונעת פרסום עם הודעה ברורה",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "מערכת מונעת בהצלחה שיבוץ משמרות עוקבות ללא הפסקה מינימלית נדרשת ומציגה הודעות שגיאה ברורות"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:14:37.027294",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "4db5ae36-16b2-43ec-93a5-2164741dde4d",
+      "chapter_id": "7e5ca44b-8399-47ef-9ec2-933ffce60edc",
+      "scenario_id": "be08c163-f1a6-4af8-b0e4-f666f6dc0eed",
+      "source_document_id": "",
+      "title": "[FALLBACK] Copy previous week schedule as template with modifications",
+      "preconditions": [],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Execute scenario",
+          "expected_result": "System behaves as expected",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Scenario executed successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:14:37.027294",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "1e2303f7-fef2-4a3e-8e47-855a7ea8193d",
+      "chapter_id": "7e5ca44b-8399-47ef-9ec2-933ffce60edc",
+      "scenario_id": "cda627bb-1cc8-4b7d-80f0-b7839ec43f6a",
+      "source_document_id": "",
+      "title": "[FALLBACK] Add and delete shifts with validation of shift manager assignment",
+      "preconditions": [],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Execute scenario",
+          "expected_result": "System behaves as expected",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Scenario executed successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:14:37.027294",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "9106438b-4510-4d48-b76b-c987179b15ee",
+      "chapter_id": "7e5ca44b-8399-47ef-9ec2-933ffce60edc",
+      "scenario_id": "19c75fa3-095c-4f6d-9153-8ef882a4369b",
+      "source_document_id": "",
+      "title": "[FALLBACK] Filter shifts by type and display Jewish/Islamic holidays correctly",
+      "preconditions": [],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Execute scenario",
+          "expected_result": "System behaves as expected",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Scenario executed successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:14:37.032343",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "a5e808ce-0ef0-4c5f-85cd-715083aa364f",
+      "chapter_id": "7e5ca44b-8399-47ef-9ec2-933ffce60edc",
+      "scenario_id": "44ff5233-6653-4d20-9b3e-57b6f33fb7e5",
+      "source_document_id": "",
+      "title": "[FALLBACK] Attempt to publish schedule with constraint violations",
+      "preconditions": [],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Execute scenario",
+          "expected_result": "System behaves as expected",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Scenario executed successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:14:37.032343",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "24a9b7b4-af23-4db3-9c04-1d77f6b2e580",
+      "chapter_id": "7e5ca44b-8399-47ef-9ec2-933ffce60edc",
+      "scenario_id": "367b1b3f-e2d2-40bd-b610-a96b1ca4ff4c",
+      "source_document_id": "",
+      "title": "[FALLBACK] Handle edge case of assigning inspector with maximum overtime hours reached",
+      "preconditions": [],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Execute scenario",
+          "expected_result": "System behaves as expected",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Scenario executed successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:14:37.032343",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "0e5afedc-aa00-4a1a-8854-08c2b0c196a6",
+      "chapter_id": "7e5ca44b-8399-47ef-9ec2-933ffce60edc",
+      "scenario_id": "54374f68-2499-4cd7-a3e9-af9d0c06fd7a",
+      "source_document_id": "",
+      "title": "[FALLBACK] Navigate between weeks with empty schedule and validate data persistence",
+      "preconditions": [],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Execute scenario",
+          "expected_result": "System behaves as expected",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Scenario executed successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-26T18:14:37.032343",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "metadata": {
+    "exported_at": "2026-03-26T18:17:11.321554",
+    "total_count": 10,
+    "format": "json",
+    "version": "1.0"
+  }
+}

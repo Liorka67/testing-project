@@ -1,0 +1,9 @@
+CRITICAL: Replace this placeholder file with your actual Matrix logo
+
+Steps:
+1. Delete this file: app/ui/assets/matrix_logo.png
+2. Save your Matrix logo image as: app/ui/assets/matrix_logo.png
+3. Restart Streamlit: streamlit run app/ui/streamlit_app.py
+
+The logo will display at 140px width with preserved aspect ratio.
+No fallbacks - the actual logo image will be used directly.

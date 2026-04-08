@@ -1,0 +1,205 @@
+{
+  "test_cases": [
+    {
+      "id": "2582c14a-a724-4b7e-b5bb-9c76c5086e29",
+      "chapter_id": "ac2c1189-57b8-4dd5-bc19-46c2fd3d50b2",
+      "scenario_id": "2784afe0-414a-45cb-97b4-ee1205183cb7",
+      "title": "בעל עסק פותח בקשה להיתר שימוש חורג",
+      "preconditions": [
+        "נתונים קיימים במערכת רישוי בניה"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "תחנת רישוי הנדסי",
+          "expected_result": "נתונים קיימים במערכת רישוי בניה",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "להעמיק בנתונים הקיימים",
+          "expected_result": "נתונים קיימים במערכת רישוי בניה",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "נתונים קיימים במערכת רישוי בניה"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-09T14:29:31.407352",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "תחנת רישוי הנדסי",
+        "נתונים קיימים במערכת רישוי בניה"
+      ],
+      "source_transitions": [
+        "להעמיק בנתונים הקיימים"
+      ]
+    },
+    {
+      "id": "3f146c9e-50da-46eb-98e4-ac6105f06503",
+      "chapter_id": "ac2c1189-57b8-4dd5-bc19-46c2fd3d50b2",
+      "scenario_id": "b28afc8c-b54d-4532-bbf6-0400e37c2418",
+      "title": "בדיקת נתונים קיימים במערכת רישוי בניה",
+      "preconditions": [
+        "נתונים קיימים במערכת רישוי בניה"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "תחנת רישוי הנדסי",
+          "expected_result": "נתונים קיימים במערכת רישוי בניה",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "להעמיק בנתונים הקיימים",
+          "expected_result": "נתונים קיימים במערכת רישוי בניה",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "נתונים קיימים במערכת רישוי בניה"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-09T14:29:35.703613",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "תחנת רישוי הנדסי",
+        "נתונים קיימים במערכת רישוי בניה"
+      ],
+      "source_transitions": [
+        "להעמיק בנתונים הקיימים"
+      ]
+    },
+    {
+      "id": "fcc4b01e-c0d2-4398-9fb5-046ddd734c8a",
+      "chapter_id": "ac2c1189-57b8-4dd5-bc19-46c2fd3d50b2",
+      "scenario_id": "e6505852-4fdf-4965-9271-92d99a8321c3",
+      "title": "בקשה מטופלת במערכת רישוי בניה",
+      "preconditions": [
+        "נתונים קיימים במערכת רישוי בניה"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "תחנת רישוי הנדסי",
+          "expected_result": "נתונים קיימים במערכת רישוי בניה",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "להעמיק בנתונים הקיימים",
+          "expected_result": "נתונים קיימים במערכת רישוי בניה",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "נתונים קיימים במערכת רישוי בניה"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-09T14:29:39.060246",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "תחנת רישוי הנדסי",
+        "נתונים קיימים במערכת רישוי בניה"
+      ],
+      "source_transitions": [
+        "להעמיק בנתונים הקיימים"
+      ]
+    },
+    {
+      "id": "91bee913-bb60-4a03-9f16-8f63992b1e18",
+      "chapter_id": "ac2c1189-57b8-4dd5-bc19-46c2fd3d50b2",
+      "scenario_id": "f5bb3ac0-69df-4e0f-a178-496b9834d76b",
+      "title": "יופק היתר לשימוש חורג",
+      "preconditions": [
+        "נתונים קיימים במערכת רישוי בניה"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "תחנת רישוי הנדסי",
+          "expected_result": "נתונים קיימים במערכת רישוי בניה",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "להעמיק בנתונים הקיימים",
+          "expected_result": "נתונים קיימים במערכת רישוי בניה",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "נתונים קיימים במערכת רישוי בניה"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-09T14:29:43.930653",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "תחנת רישוי הנדסי",
+        "נתונים קיימים במערכת רישוי בניה"
+      ],
+      "source_transitions": [
+        "להעמיק בנתונים הקיימים"
+      ]
+    },
+    {
+      "id": "436bb888-a426-4bff-8232-4f1c4e182224",
+      "chapter_id": "ac2c1189-57b8-4dd5-bc19-46c2fd3d50b2",
+      "scenario_id": "76c51e56-a7a7-464b-8e63-86965a9ec3d2",
+      "title": "[E2E] תהליך מקצה לקצה: פתיחת בקשה להיתר שימוש חורג עד הפקת היתר",
+      "preconditions": [
+        "נתונים קיימים במערכת רישוי בניה"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "תחנת רישוי הנדסי",
+          "expected_result": "נתונים קיימים במערכת רישוי בניה",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "להעמיק בנתונים הקיימים",
+          "expected_result": "נתונים קיימים במערכת רישוי בניה",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "נתונים קיימים במערכת רישוי בניה"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-09T14:29:46.958718",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "תחנת רישוי הנדסי",
+        "נתונים קיימים במערכת רישוי בניה"
+      ],
+      "source_transitions": [
+        "להעמיק בנתונים הקיימים"
+      ]
+    }
+  ],
+  "metadata": {
+    "exported_at": "2026-03-09T14:30:48.825285",
+    "total_count": 5,
+    "format": "json",
+    "version": "1.0"
+  }
+}

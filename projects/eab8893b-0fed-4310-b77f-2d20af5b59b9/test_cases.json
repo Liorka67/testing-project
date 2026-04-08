@@ -1,0 +1,1353 @@
+{
+  "1400abc7-6228-4448-9f2e-503d906738ca": [
+    {
+      "id": "a862ed41-54c6-4be7-b088-1d1112f215d1",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "1400abc7-6228-4448-9f2e-503d906738ca",
+      "source_document_id": "",
+      "title": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05e0\u05ea\u05d9\u05d1 \u05d0\u05d5\u05e4\u05d8\u05d9\u05de\u05dc\u05d9 - \u05e4\u05e2\u05d5\u05dc\u05d4 \u05ea\u05e7\u05d9\u05e0\u05d4",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "**Test ID:** WS-SCR2-OPT-001",
+          "expected_result": "System processes the action and updates its state accordingly: **Test ID:** WS-SCR2-OPT-001",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "**Feature:** Weekly Work Schedule Management",
+          "expected_result": "System processes the action and updates its state accordingly: **Feature:** Weekly Work Schedule Management",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "**Scenario:** Create, edit, and publish a weekly work schedule with valid data",
+          "expected_result": "System processes the action and updates its state accordingly: **Scenario:** Create, edit, and publish a weekly work schedu",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "---",
+          "expected_result": "System processes the action and updates its state accordingly: ---",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Navigate to Screen 2 and select a target week from the week picker",
+          "expected_result": "Week selection is highlighted in blue and the schedule grid displays all seven days (Sunday through Saturday) with empty shift slots",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Click the \"Add Shift\" button above the schedule",
+          "expected_result": "A new shift creation form appears with fields for Shift Type (Department/Cross-Department), Start Time, End Time, and assigned Inspector name",
+          "notes": null
+        },
+        {
+          "step_number": 7,
+          "action": "Select \"Department Shift\" from the Shift Type dropdown, set Start Time to 08:00, End Time to 16:00, and assign Inspector \"David Cohen\"",
+          "expected_result": "Form displays all entered values and the \"Save Shift\" button becomes enabled (changes from gray to blue)",
+          "notes": null
+        },
+        {
+          "step_number": 8,
+          "action": "Click \"Save Shift\"",
+          "expected_result": "New shift row appears in the schedule grid showing \"David Cohen - 08:00 to 16:00 - Department\" and shift counter increments from 0 to 1",
+          "notes": null
+        },
+        {
+          "step_number": 9,
+          "action": "Copy the completed schedule from the previous week by clicking \"Copy from Previous Week\" button",
+          "expected_result": "All shifts from the prior week populate the current week's grid and a confirmation message \"Schedule copied: 5 shifts added\" displays at the top",
+          "notes": null
+        },
+        {
+          "step_number": 10,
+          "action": "Edit one existing shift by clicking the pencil icon next to \"Sarah Levi's\" shift",
+          "expected_result": "Shift edit form opens with pre-filled values; change End Time from 14:00 to 17:00 and click \"Update Shift\"",
+          "notes": null
+        },
+        {
+          "step_number": 11,
+          "action": "Click the \"Publish Schedule\" button",
+          "expected_result": "System displays approval dialog stating \"This schedule will be sent to all inspectors. Requires manager approval.\" with \"Confirm\" and \"Cancel\" options; after confirmation, status badge changes to \"Pending Approval\" (orange) and notification \"Schedule submitted for approval\" appears",
+          "notes": null
+        },
+        {
+          "step_number": 12,
+          "action": "Wait for manager approval confirmation",
+          "expected_result": "Status badge changes from \"Pending Approval\" to \"Published\" (green) and all inspectors receive notification with schedule details in their dashboard queue",
+          "notes": null
+        },
+        {
+          "step_number": 13,
+          "action": "---",
+          "expected_result": "System processes the action and updates its state accordingly: ---",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:20.031229",
+      "version": 1,
+      "metadata": {
+        "plain_text": "# Test Case: Screen 2 - Weekly Work Schedule - Optimal Path - Normal Operation\n\n**Test ID:** WS-SCR2-OPT-001  \n**Feature:** Weekly Work Schedule Management  \n**Scenario:** Create, edit, and publish a weekly work schedule with valid data\n\n---\n\nStep 1: Navigate to Screen 2 and select a target week from the week picker -> Week selection is highlighted in blue and the schedule grid displays all seven days (Sunday through Saturday) with empty shift slots\n\nStep 2: Click the \"Add Shift\" button above the schedule -> A new shift creation form appears with fields for Shift Type (Department/Cross-Department), Start Time, End Time, and assigned Inspector name\n\nStep 3: Select \"Department Shift\" from the Shift Type dropdown, set Start Time to 08:00, End Time to 16:00, and assign Inspector \"David Cohen\" -> Form displays all entered values and the \"Save Shift\" button becomes enabled (changes from gray to blue)\n\nStep 4: Click \"Save Shift\" -> New shift row appears in the schedule grid showing \"David Cohen - 08:00 to 16:00 - Department\" and shift counter increments from 0 to 1\n\nStep 5: Copy the completed schedule from the previous week by clicking \"Copy from Previous Week\" button -> All shifts from the prior week populate the current week's grid and a confirmation message \"Schedule copied: 5 shifts added\" displays at the top\n\nStep 6: Edit one existing shift by clicking the pencil icon next to \"Sarah Levi's\" shift -> Shift edit form opens with pre-filled values; change End Time from 14:00 to 17:00 and click \"Update Shift\"\n\nStep 7: Click the \"Publish Schedule\" button -> System displays approval dialog stating \"This schedule will be sent to all inspectors. Requires manager approval.\" with \"Confirm\" and \"Cancel\" options; after confirmation, status badge changes to \"Pending Approval\" (orange) and notification \"Schedule submitted for approval\" appears\n\nStep 8: Wait for manager approval confirmation -> Status badge changes from \"Pending Approval\" to \"Published\" (green) and all inspectors receive notification with schedule details in their dashboard queue\n\n---",
+        "mode": "emergency",
+        "source": "plain_text",
+        "language": "auto",
+        "validated": true
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "64e11d61-87ee-429b-95c0-226bdc70e082": [
+    {
+      "id": "1a14d36f-5b88-4167-a5cb-11ac7d34ebf3",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "64e11d61-87ee-429b-95c0-226bdc70e082",
+      "source_document_id": "",
+      "title": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05db\u05dc\u05dc \u05e2\u05e1\u05e7\u05d9 - \u05de\u05e1\u05e4\u05e8 \u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d7\u05dc\u05d9\u05dd",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "**Objective:** Verify that the weekly work schedule screen enforces all business rules and constraints when creating, editing, and publishing schedules for inspectors.",
+          "expected_result": "System displays current state; values match the expected data",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "---",
+          "expected_result": "System processes the action and updates its state accordingly: ---",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Navigate to the weekly work schedule screen and attempt to create a new schedule for the current week without assigning any shifts",
+          "expected_result": "System displays error message \"At least one shift must be assigned before saving\" and prevents schedule creation.",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Create a new weekly schedule and add a department-specific shift (Agafi) for Monday, then add an all-department shift (Kol Agafi) for the same day at overlapping times",
+          "expected_result": "System displays validation error \"Overlapping shifts detected: Department-specific and all-department shifts cannot be scheduled simultaneously\" and blocks the save action.",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Create a schedule with three shifts assigned across the week, then attempt to publish it without manager approval",
+          "expected_result": "System displays message \"Schedule cannot be published without manager approval\" and the Publish button remains disabled with status showing \"Pending Approval\".",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Request manager approval for the schedule, receive approval confirmation, then click Publish",
+          "expected_result": "System changes schedule status to \"Published\", displays confirmation banner \"Schedule published successfully to inspectors\", and the schedule becomes read-only for further edits.",
+          "notes": null
+        },
+        {
+          "step_number": 7,
+          "action": "Copy a schedule from the previous week, modify one shift from department-specific to all-department type, then save the changes",
+          "expected_result": "System saves the modified schedule with status \"Draft\", displays the shift type change in the schedule grid, and maintains all other copied shifts unchanged.",
+          "notes": null
+        },
+        {
+          "step_number": 8,
+          "action": "In an existing draft schedule, attempt to delete a shift that is the only shift assigned for a specific inspector",
+          "expected_result": "System displays warning \"Cannot delete: This is the only assigned shift for this inspector. Assign an alternative shift first\" and prevents deletion.",
+          "notes": null
+        },
+        {
+          "step_number": 9,
+          "action": "Filter the schedule to display only all-department shifts (Kol Agafi), verify the filtered view shows 4 shifts, then remove the filter",
+          "expected_result": "System displays only shifts matching the filter criteria in the grid, and clicking \"Clear Filter\" returns the view to show all 7 assigned shifts in the schedule.",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:25.876612",
+      "version": 1,
+      "metadata": {
+        "plain_text": "# Test Case: Weekly Work Schedule Management - Business Rules and Constraints\n\n**Objective:** Verify that the weekly work schedule screen enforces all business rules and constraints when creating, editing, and publishing schedules for inspectors.\n\n---\n\nStep 1: Navigate to the weekly work schedule screen and attempt to create a new schedule for the current week without assigning any shifts -> System displays error message \"At least one shift must be assigned before saving\" and prevents schedule creation.\n\nStep 2: Create a new weekly schedule and add a department-specific shift (Agafi) for Monday, then add an all-department shift (Kol Agafi) for the same day at overlapping times -> System displays validation error \"Overlapping shifts detected: Department-specific and all-department shifts cannot be scheduled simultaneously\" and blocks the save action.\n\nStep 3: Create a schedule with three shifts assigned across the week, then attempt to publish it without manager approval -> System displays message \"Schedule cannot be published without manager approval\" and the Publish button remains disabled with status showing \"Pending Approval\".\n\nStep 4: Request manager approval for the schedule, receive approval confirmation, then click Publish -> System changes schedule status to \"Published\", displays confirmation banner \"Schedule published successfully to inspectors\", and the schedule becomes read-only for further edits.\n\nStep 5: Copy a schedule from the previous week, modify one shift from department-specific to all-department type, then save the changes -> System saves the modified schedule with status \"Draft\", displays the shift type change in the schedule grid, and maintains all other copied shifts unchanged.\n\nStep 6: In an existing draft schedule, attempt to delete a shift that is the only shift assigned for a specific inspector -> System displays warning \"Cannot delete: This is the only assigned shift for this inspector. Assign an alternative shift first\" and prevents deletion.\n\nStep 7: Filter the schedule to display only all-department shifts (Kol Agafi), verify the filtered view shows 4 shifts, then remove the filter -> System displays only shifts matching the filter criteria in the grid, and clicking \"Clear Filter\" returns the view to show all 7 assigned shifts in the schedule.",
+        "mode": "emergency",
+        "source": "plain_text",
+        "language": "auto",
+        "validated": true
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "866aee1f-3e9d-4c5b-b44c-edf360b14e68": [
+    {
+      "id": "0fc3c416-96fc-440e-9b40-c38d6dea9b36",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "866aee1f-3e9d-4c5b-b44c-edf360b14e68",
+      "source_document_id": "",
+      "title": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e9\u05dc\u05d9\u05dc\u05d9 - \u05e7\u05dc\u05d8 \u05dc\u05d0 \u05ea\u05e7\u05d9\u05df \u05e0\u05d3\u05d7\u05d4",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Test Case: Screen 2 - Weekly Work Schedule - Negative Case - Invalid Input Rejected",
+          "expected_result": "Field value is accepted and displayed; required fields are marked as valid",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Objective: Verify that the system rejects invalid input when creating or editing a weekly work schedule and displays appropriate error messages.",
+          "expected_result": "Field value is accepted and displayed; required fields are marked as valid",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Navigate to the Weekly Work Schedule screen and click \"Create New Schedule\" button",
+          "expected_result": "Screen displays empty schedule form with date field showing current week and all shift fields empty and ready for input.",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Attempt to add a shift by entering a negative number in the \"Number of Supervisors\" field and click \"Add Shift\"",
+          "expected_result": "System displays error message \"Number of supervisors must be a positive integer\" next to the field and shift is not added to the schedule.",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Try to save the schedule with no shifts assigned and click \"Save Schedule\"",
+          "expected_result": "System displays validation error \"At least one shift must be assigned for the week\" and schedule remains in unsaved state.",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Select a shift type and enter a date that is outside the selected week range, then click \"Confirm\"",
+          "expected_result": "System displays error message \"Shift date must fall within the selected week\" and shift is not added to the schedule.",
+          "notes": null
+        },
+        {
+          "step_number": 7,
+          "action": "Attempt to publish the schedule without manager approval by clicking \"Publish\" button",
+          "expected_result": "System displays blocking message \"Schedule cannot be published without manager approval\" and status remains \"Draft\" instead of changing to \"Published\".",
+          "notes": null
+        },
+        {
+          "step_number": 8,
+          "action": "Enter special characters or invalid text in the \"Shift Notes\" field (e.g., \"<script>alert('test')</script>\") and click \"Save\"",
+          "expected_result": "System sanitizes the input, removes invalid characters, and displays message \"Special characters not allowed in notes field\" with field cleared.",
+          "notes": null
+        },
+        {
+          "step_number": 9,
+          "action": "Try to delete a shift that is already assigned to supervisors by clicking the delete icon",
+          "expected_result": "System displays confirmation dialog \"This shift is assigned to 2 supervisors. Deleting will unassign them. Continue?\" and shift remains visible until user confirms the action.",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:30.870315",
+      "version": 1,
+      "metadata": {
+        "plain_text": "Test Case: Screen 2 - Weekly Work Schedule - Negative Case - Invalid Input Rejected\n\nObjective: Verify that the system rejects invalid input when creating or editing a weekly work schedule and displays appropriate error messages.\n\nStep 1: Navigate to the Weekly Work Schedule screen and click \"Create New Schedule\" button -> Screen displays empty schedule form with date field showing current week and all shift fields empty and ready for input.\n\nStep 2: Attempt to add a shift by entering a negative number in the \"Number of Supervisors\" field and click \"Add Shift\" -> System displays error message \"Number of supervisors must be a positive integer\" next to the field and shift is not added to the schedule.\n\nStep 3: Try to save the schedule with no shifts assigned and click \"Save Schedule\" -> System displays validation error \"At least one shift must be assigned for the week\" and schedule remains in unsaved state.\n\nStep 4: Select a shift type and enter a date that is outside the selected week range, then click \"Confirm\" -> System displays error message \"Shift date must fall within the selected week\" and shift is not added to the schedule.\n\nStep 5: Attempt to publish the schedule without manager approval by clicking \"Publish\" button -> System displays blocking message \"Schedule cannot be published without manager approval\" and status remains \"Draft\" instead of changing to \"Published\".\n\nStep 6: Enter special characters or invalid text in the \"Shift Notes\" field (e.g., \"<script>alert('test')</script>\") and click \"Save\" -> System sanitizes the input, removes invalid characters, and displays message \"Special characters not allowed in notes field\" with field cleared.\n\nStep 7: Try to delete a shift that is already assigned to supervisors by clicking the delete icon -> System displays confirmation dialog \"This shift is assigned to 2 supervisors. Deleting will unassign them. Continue?\" and shift remains visible until user confirms the action.",
+        "mode": "emergency",
+        "source": "plain_text",
+        "language": "auto",
+        "validated": true
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "2d918132-f694-4eb7-89e8-da842c388a5c": [
+    {
+      "id": "3a43cd7f-7e9b-4fea-abdc-48211f3398ac",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "2d918132-f694-4eb7-89e8-da842c388a5c",
+      "source_document_id": "",
+      "title": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05de\u05e7\u05e8\u05d4 \u05e7\u05e6\u05d4 - \u05ea\u05e0\u05d0\u05d9 \u05d2\u05d1\u05d5\u05dc\u05d9",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Verify that the weekly work schedule arrangement system properly handles boundary conditions and edge cases when creating, editing, and publishing schedules for inspectors under constraints and busine",
+          "expected_result": "System displays current state; values match the expected data",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "---",
+          "expected_result": "System processes the action and updates its state accordingly: ---",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Navigate to the weekly work schedule screen and attempt to create a new schedule for a week with zero available inspectors",
+          "expected_result": "System displays error message \"Cannot create schedule: No inspectors available for selected week\" and the Create button remains disabled until at least one inspector is assigned.",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Create a new schedule for the current week and add a shift starting at 23:59 with a 2-hour duration",
+          "expected_result": "System displays validation error \"Shift end time 01:59 exceeds day boundary; consider splitting across days\" and prevents saving until shift is adjusted.",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Add a shift type \"Department-specific\" and immediately attempt to assign the same inspector to an overlapping \"All-departments\" shift in the same time slot",
+          "expected_result": "System blocks the second assignment and displays \"Inspector conflict: Already assigned to overlapping shift at this time\" with the conflicting shift highlighted in red.",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Copy a schedule from the previous week that contains 15 shifts and paste it into the current week, then modify 3 shifts and attempt to save without publishing",
+          "expected_result": "System saves the modified schedule with status \"Draft\" and displays confirmation \"Schedule saved as draft with 15 shifts (3 modified)\" at the top of the page.",
+          "notes": null
+        },
+        {
+          "step_number": 7,
+          "action": "With a draft schedule containing shifts, click the Publish button without department manager approval",
+          "expected_result": "System displays blocking message \"Cannot publish: Awaiting department manager approval (ID: DM-2024-001)\" and the Publish button changes to gray (disabled state).",
+          "notes": null
+        },
+        {
+          "step_number": 8,
+          "action": "Attempt to delete the only shift assigned to a specific inspector from a published schedule",
+          "expected_result": "System displays warning dialog \"This is the last shift for Inspector ID: INS-456. Deleting will leave them unassigned. Proceed?\" with Cancel and Confirm buttons; upon confirmation, shift is removed and schedule status changes to \"Modified - Pending Re-approval\".",
+          "notes": null
+        },
+        {
+          "step_number": 9,
+          "action": "Filter the schedule by \"Department-specific\" shift type when zero shifts of that type exist in the current week",
+          "expected_result": "System displays empty grid",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:37.777530",
+      "version": 1,
+      "metadata": {
+        "plain_text": "# Test Case: Screen 2 - Weekly Work Schedule Arrangement - Edge Case - Boundary Conditions\n\n## Objective\nVerify that the weekly work schedule arrangement system properly handles boundary conditions and edge cases when creating, editing, and publishing schedules for inspectors under constraints and business rules.\n\n---\n\nStep 1: Navigate to the weekly work schedule screen and attempt to create a new schedule for a week with zero available inspectors -> System displays error message \"Cannot create schedule: No inspectors available for selected week\" and the Create button remains disabled until at least one inspector is assigned.\n\nStep 2: Create a new schedule for the current week and add a shift starting at 23:59 with a 2-hour duration -> System displays validation error \"Shift end time 01:59 exceeds day boundary; consider splitting across days\" and prevents saving until shift is adjusted.\n\nStep 3: Add a shift type \"Department-specific\" and immediately attempt to assign the same inspector to an overlapping \"All-departments\" shift in the same time slot -> System blocks the second assignment and displays \"Inspector conflict: Already assigned to overlapping shift at this time\" with the conflicting shift highlighted in red.\n\nStep 4: Copy a schedule from the previous week that contains 15 shifts and paste it into the current week, then modify 3 shifts and attempt to save without publishing -> System saves the modified schedule with status \"Draft\" and displays confirmation \"Schedule saved as draft with 15 shifts (3 modified)\" at the top of the page.\n\nStep 5: With a draft schedule containing shifts, click the Publish button without department manager approval -> System displays blocking message \"Cannot publish: Awaiting department manager approval (ID: DM-2024-001)\" and the Publish button changes to gray (disabled state).\n\nStep 6: Attempt to delete the only shift assigned to a specific inspector from a published schedule -> System displays warning dialog \"This is the last shift for Inspector ID: INS-456. Deleting will leave them unassigned. Proceed?\" with Cancel and Confirm buttons; upon confirmation, shift is removed and schedule status changes to \"Modified - Pending Re-approval\".\n\nStep 7: Filter the schedule by \"Department-specific\" shift type when zero shifts of that type exist in the current week -> System displays empty grid",
+        "mode": "emergency",
+        "source": "plain_text",
+        "language": "auto",
+        "validated": true
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "a213e95f-63fb-44dd-8f22-bf31aed21257": [
+    {
+      "id": "3a94500f-a08c-4c27-88cb-38a26362bcd8",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "a213e95f-63fb-44dd-8f22-bf31aed21257",
+      "source_document_id": "",
+      "title": "\u05de\u05e1\u05da 2: \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e9\u05d1\u05d5\u05e2\u05d9 - \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05e6\u05d9\u05d4 - \u05d6\u05e8\u05d9\u05de\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e8\u05d1-\u05e9\u05dc\u05d1\u05d9\u05ea",
+      "preconditions": [
+        "System is accessible"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "**Objective:** Verify that a district manager can create, edit, and publish a weekly work schedule for supervisors while maintaining business rules and constraints.",
+          "expected_result": "System displays current state; values match the expected data",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "---",
+          "expected_result": "System processes the action and updates its state accordingly: ---",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Navigate to the Weekly Work Schedule screen and select a future week",
+          "expected_result": "Screen displays selected week with date range in header, empty schedule grid with columns for each day, and \"Create New Schedule\" button is enabled",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "Click \"Create New Schedule\" button for the selected week",
+          "expected_result": "System generates new schedule record with status \"Draft\", displays empty shift assignment table with rows for each supervisor, and \"Save\" and \"Publish\" buttons appear at bottom",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "Add a shift by clicking the dedicated \"Add Shift\" button above the schedule",
+          "expected_result": "New shift row is inserted into the table showing shift type dropdown (Department/Cross-Department), supervisor name field, time range fields, and delete icon; system does not save changes yet",
+          "notes": null
+        },
+        {
+          "step_number": 6,
+          "action": "Select shift type \"Department\", assign supervisor name, set time range 08:00-16:00, and click Save",
+          "expected_result": "System validates entries, stores shift data in Draft schedule, displays success message \"Shift added successfully\", and schedule grid updates to show the new shift row with all entered values",
+          "notes": null
+        },
+        {
+          "step_number": 7,
+          "action": "Attempt to publish the schedule by clicking \"Publish\" button",
+          "expected_result": "System displays validation error message \"Schedule cannot be published without manager approval\" and Publish button remains disabled; status remains \"Draft\"",
+          "notes": null
+        },
+        {
+          "step_number": 8,
+          "action": "Request manager approval by clicking \"Submit for Approval\"",
+          "expected_result": "System changes schedule status to \"Pending Approval\", displays notification \"Schedule submitted to manager for review\", and Send to Supervisors button becomes disabled until approval is granted",
+          "notes": null
+        },
+        {
+          "step_number": 9,
+          "action": "After manager approves (simulated by status change to \"Approved\"), click \"Publish to Supervisors\"",
+          "expected_result": "System changes status to \"Published\", displays confirmation message \"Schedule published to 3 supervisors\", and supervisors receive notification with schedule details including week dates and their assigned shifts",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "All steps execute successfully"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.305269",
+      "version": 1,
+      "metadata": {
+        "plain_text": "# Test Case: Weekly Work Schedule Integration - Multi-Step Workflow\n\n**Objective:** Verify that a district manager can create, edit, and publish a weekly work schedule for supervisors while maintaining business rules and constraints.\n\n---\n\nStep 1: Navigate to the Weekly Work Schedule screen and select a future week -> Screen displays selected week with date range in header, empty schedule grid with columns for each day, and \"Create New Schedule\" button is enabled\n\nStep 2: Click \"Create New Schedule\" button for the selected week -> System generates new schedule record with status \"Draft\", displays empty shift assignment table with rows for each supervisor, and \"Save\" and \"Publish\" buttons appear at bottom\n\nStep 3: Add a shift by clicking the dedicated \"Add Shift\" button above the schedule -> New shift row is inserted into the table showing shift type dropdown (Department/Cross-Department), supervisor name field, time range fields, and delete icon; system does not save changes yet\n\nStep 4: Select shift type \"Department\", assign supervisor name, set time range 08:00-16:00, and click Save -> System validates entries, stores shift data in Draft schedule, displays success message \"Shift added successfully\", and schedule grid updates to show the new shift row with all entered values\n\nStep 5: Attempt to publish the schedule by clicking \"Publish\" button -> System displays validation error message \"Schedule cannot be published without manager approval\" and Publish button remains disabled; status remains \"Draft\"\n\nStep 6: Request manager approval by clicking \"Submit for Approval\" -> System changes schedule status to \"Pending Approval\", displays notification \"Schedule submitted to manager for review\", and Send to Supervisors button becomes disabled until approval is granted\n\nStep 7: After manager approves (simulated by status change to \"Approved\"), click \"Publish to Supervisors\" -> System changes status to \"Published\", displays confirmation message \"Schedule published to 3 supervisors\", and supervisors receive notification with schedule details including week dates and their assigned shifts",
+        "mode": "emergency",
+        "source": "plain_text",
+        "language": "auto",
+        "validated": true
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ],
+  "": [
+    {
+      "id": "9248d13f-43b8-4d70-9207-24a58ffc0fde",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 6",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 6 feature",
+          "expected_result": "System displays the Test Scenario 6 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 6",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 6 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.305269",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "93f18f1d-9913-48f7-ba56-31f8e99f6e54",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 7",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 7 feature",
+          "expected_result": "System displays the Test Scenario 7 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 7",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 7 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.305269",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "9660cab9-7185-4ce4-be54-2263e7a124ee",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 8",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 8 feature",
+          "expected_result": "System displays the Test Scenario 8 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 8",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 8 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.305269",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "86468b1c-df70-4dd6-9eb3-1574b338d322",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 9",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 9 feature",
+          "expected_result": "System displays the Test Scenario 9 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 9",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 9 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.305269",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "7eb7c232-b80f-470a-b3c7-05ec76aafba1",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 10",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 10 feature",
+          "expected_result": "System displays the Test Scenario 10 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 10",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 10 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.305269",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "3e45fb52-5e7c-4a6f-8689-02c0cf1bb2a7",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 11",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 11 feature",
+          "expected_result": "System displays the Test Scenario 11 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 11",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 11 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.305269",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "572c7b91-c893-4cb4-867c-5ba50e7cdf7e",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 12",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 12 feature",
+          "expected_result": "System displays the Test Scenario 12 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 12",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 12 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.305269",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "3fc1a64d-396c-4c11-83f3-106c5b8f77af",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 13",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 13 feature",
+          "expected_result": "System displays the Test Scenario 13 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 13",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 13 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.310443",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "ddecbb10-101e-4414-a5cd-e6d5b15cda2d",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 14",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 14 feature",
+          "expected_result": "System displays the Test Scenario 14 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 14",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 14 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.310443",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "d7c933dc-0224-4633-8c63-e816723bb227",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 15",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 15 feature",
+          "expected_result": "System displays the Test Scenario 15 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 15",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 15 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.310443",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "b6b8b507-4eb5-41ad-8b65-ade6db310f0b",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 16",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 16 feature",
+          "expected_result": "System displays the Test Scenario 16 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 16",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 16 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.310443",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "86a4c0fa-d367-433c-b6f6-a4e55e5b1e5e",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 17",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 17 feature",
+          "expected_result": "System displays the Test Scenario 17 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 17",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 17 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.311698",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "9372801a-8d12-4a15-8da4-659af63f8528",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 18",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 18 feature",
+          "expected_result": "System displays the Test Scenario 18 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 18",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 18 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.311698",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "61efd1ea-c10d-433d-9d62-8a5eff980445",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 19",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 19 feature",
+          "expected_result": "System displays the Test Scenario 19 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 19",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 19 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.311698",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "90ab1798-bbd0-4d1f-9561-3fcdbfa88a6a",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 20",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 20 feature",
+          "expected_result": "System displays the Test Scenario 20 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 20",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 20 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.312710",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "c6e96299-bec7-4e5b-b6d5-a68247258feb",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 21",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 21 feature",
+          "expected_result": "System displays the Test Scenario 21 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 21",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 21 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.312710",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "3c8bd3ad-bfe5-404e-9e45-ec916c57830f",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 22",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 22 feature",
+          "expected_result": "System displays the Test Scenario 22 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 22",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 22 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.312710",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "a3f834b1-0d5f-47e2-a1c3-e1148fcf4b3b",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 23",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 23 feature",
+          "expected_result": "System displays the Test Scenario 23 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 23",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 23 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.312710",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "88b79c98-b080-4aec-b4f9-52d3bc2d88a2",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 24",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 24 feature",
+          "expected_result": "System displays the Test Scenario 24 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 24",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 24 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.313706",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    },
+    {
+      "id": "006f5e7c-2040-4f86-b8d7-0e42c5176348",
+      "chapter_id": "2988c5bf-37c3-4219-8e89-02bd48f3cb60",
+      "scenario_id": "",
+      "source_document_id": "",
+      "title": "Test Scenario 25",
+      "preconditions": [
+        "System is available"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "Open the Test Scenario 25 feature",
+          "expected_result": "System displays the Test Scenario 25 interface with all controls enabled",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "Perform the primary action for Test Scenario 25",
+          "expected_result": "System processes the input, updates internal state, and shows a response message",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "Confirm the final outcome",
+          "expected_result": "System displays the result of the operation with current status and any assigned identifiers",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "Test Scenario 25 operation completes; system state reflects the change"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-04-05T08:39:44.313706",
+      "version": 1,
+      "metadata": {
+        "mode": "emergency",
+        "type": "minimal_fallback",
+        "language": "auto"
+      },
+      "source_nodes": [],
+      "source_transitions": []
+    }
+  ]
+}

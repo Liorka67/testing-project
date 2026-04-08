@@ -1,0 +1,529 @@
+{
+  "82b1276c-6f39-43a8-879a-fbe09f129c35": [
+    {
+      "id": "44d5f4a4-4dd6-48bd-8188-bdd22ddbca9f",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05d9\u05e6\u05d9\u05e8\u05ea \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05d7\u05d3\u05e9 \u05dc\u05e9\u05d1\u05d5\u05e2 \u05d4\u05d1\u05d0",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "cf16588e-5f88-4f36-a522-5cf29c450837",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05d4\u05e2\u05ea\u05e7\u05ea \u05e1\u05d9\u05d3\u05d5\u05e8 \u05de\u05e9\u05d1\u05d5\u05e2 \u05e7\u05d5\u05d3\u05dd \u05db\u05d1\u05e1\u05d9\u05e1 \u05dc\u05e9\u05d9\u05e0\u05d5\u05d9\u05d9\u05dd",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "ad0b4ec6-2909-4865-81a4-cd549d15a5aa",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05e4\u05e8\u05e1\u05d5\u05dd \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05dc\u05d0\u05d7\u05e8 \u05d0\u05d9\u05e9\u05d5\u05e8 \u05de\u05e0\u05d4\u05dc",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "b324d3e3-7bc7-48a6-8abb-943e3b43034f",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05e9\u05de\u05d9\u05e8\u05ea \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05dc\u05dc\u05d0 \u05e4\u05e8\u05e1\u05d5\u05dd",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "a9c62524-c99a-48f1-9a79-2dc4cce0271c",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05d4\u05d5\u05e1\u05e4\u05ea \u05de\u05e9\u05de\u05e8\u05ea \u05d7\u05d3\u05e9\u05d4 \u05d1\u05d0\u05de\u05e6\u05e2\u05d5\u05ea \u05e4\u05d5\u05e4\u05d0\u05e4",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "1b3354e5-4652-4df9-ba2a-699f0f099a19",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05de\u05d7\u05d9\u05e7\u05ea \u05de\u05e9\u05de\u05e8\u05ea \u05e7\u05d9\u05d9\u05de\u05ea \u05de\u05d4\u05e1\u05d9\u05d3\u05d5\u05e8",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "2d2eb54b-d04f-4c76-864d-5c261996f9d7",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05d4\u05d7\u05dc\u05e4\u05ea \u05e1\u05d5\u05d2 \u05de\u05e9\u05de\u05e8\u05ea \u05de\u05ea\u05d5\u05da \u05d4\u05e1\u05d9\u05d3\u05d5\u05e8",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "f8d3eda4-f090-4cf4-869c-0440c62f85c8",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05e9\u05d9\u05d1\u05d5\u05e5 \u05e4\u05e7\u05d7 \u05dc\u05de\u05e9\u05de\u05e8\u05ea \u05d3\u05e8\u05da DDL",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "371a03fa-14f8-4fba-a0d0-a858a6d0071a",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05e1\u05d9\u05e0\u05d5\u05df \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05dc\u05e4\u05d9 \u05e1\u05d5\u05d2 \u05d0\u05d2\u05e4\u05d9\u05d5\u05ea",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "2a4fdffc-d149-4c5c-964e-f740804b85fd",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05e1\u05d9\u05e0\u05d5\u05df \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05dc\u05e4\u05d9 \u05e1\u05d5\u05d2 \u05db\u05dc\u05dc \u05d0\u05d2\u05e4\u05d9\u05d5\u05ea",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "197971cb-3a82-42c0-8356-3fc0cd16c7b4",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05de\u05e2\u05d1\u05e8 \u05d1\u05d9\u05df \u05e9\u05d1\u05d5\u05e2\u05d5\u05ea \u05e7\u05d3\u05d9\u05de\u05d4 \u05d5\u05d0\u05d7\u05d5\u05e8\u05d4",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "4d36fda6-f881-4193-8fd2-8bf821b69a13",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05d4\u05e6\u05d2\u05ea \u05d0\u05d9\u05e0\u05d3\u05d9\u05e7\u05e6\u05d9\u05d4 \u05dc\u05d7\u05e8\u05d9\u05d2\u05d4 \u05de\u05de\u05e1\u05e4\u05e8 \u05de\u05e7\u05e1\u05d9\u05de\u05dc\u05d9 \u05e9\u05dc \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05dc\u05d9\u05dc\u05d4 \u05d1\u05e9\u05d1\u05d5\u05e2",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "69e464e3-f165-4315-ad9f-c6567cd13625",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05d1\u05d3\u05d9\u05e7\u05ea \u05de\u05d2\u05d1\u05dc\u05ea \u05de\u05e1\u05e4\u05e8 \u05e9\u05e2\u05d5\u05ea \u05de\u05d9\u05e0\u05d9\u05de\u05dc\u05d9 \u05e9\u05dc \u05d4\u05e4\u05e1\u05e7\u05d4 \u05d1\u05d9\u05df \u05de\u05e9\u05de\u05e8\u05d5\u05ea",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "490aab5b-a128-41fb-87df-3cff16fd6e48",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05d1\u05d3\u05d9\u05e7\u05ea \u05de\u05d2\u05d1\u05dc\u05ea \u05de\u05e1\u05e4\u05e8 \u05de\u05e7\u05e1\u05d9\u05de\u05dc\u05d9 \u05e9\u05dc \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05e2\u05dd \u05e9\u05e2\u05d5\u05ea \u05e0\u05d5\u05e1\u05e4\u05d5\u05ea \u05d1\u05e9\u05d1\u05d5\u05e2",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "3e4dfee4-17db-4930-ad35-c3394ebd6ebb",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05d1\u05d3\u05d9\u05e7\u05ea \u05de\u05d2\u05d1\u05dc\u05ea \u05de\u05e1\u05e4\u05e8 \u05de\u05e7\u05e1\u05d9\u05de\u05dc\u05d9 \u05e9\u05dc \u05e9\u05e2\u05d5\u05ea \u05db\u05d5\u05e0\u05e0\u05d5\u05ea \u05d1\u05e9\u05d1\u05d5\u05e2",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "d31492e2-ab20-4b30-9dab-112e21beea4e",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05d1\u05d3\u05d9\u05e7\u05ea \u05de\u05d2\u05d1\u05dc\u05ea \u05de\u05e1\u05e4\u05e8 \u05de\u05e7\u05e1\u05d9\u05de\u05dc\u05d9 \u05e9\u05dc \u05d3\u05d7\u05d9\u05d5\u05ea \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05d1\u05e1\u05d9\u05d3\u05d5\u05e8 \u05e9\u05d1\u05d5\u05e2\u05d9",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "bba8a661-9253-48ba-8897-f4b62b7290f8",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05d1\u05d3\u05d9\u05e7\u05ea \u05de\u05d2\u05d1\u05dc\u05ea \u05de\u05e1\u05e4\u05e8 \u05de\u05e7\u05e1\u05d9\u05de\u05dc\u05d9 \u05e9\u05dc \u05d3\u05d7\u05d9\u05d5\u05ea \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05d1\u05d7\u05d9\u05e9\u05d5\u05d1 \u05e9\u05e0\u05ea\u05d9",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "44622124-49cc-4e5c-bbc6-7e378ec132c4",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05d1\u05d3\u05d9\u05e7\u05ea \u05de\u05d2\u05d1\u05dc\u05ea \u05e9\u05e2\u05d5\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05de\u05e7\u05e1\u05d9\u05de\u05dc\u05d9 \u05d1\u05e8\u05e6\u05e3 \u05d1\u05e9\u05d2\u05e8\u05d4",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "d001880e-4062-47eb-8277-15e39869bd08",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05d1\u05d3\u05d9\u05e7\u05ea \u05de\u05d2\u05d1\u05dc\u05ea \u05e9\u05e2\u05d5\u05ea \u05e2\u05d1\u05d5\u05d3\u05d4 \u05de\u05e7\u05e1\u05d9\u05de\u05dc\u05d9 \u05d1\u05e8\u05e6\u05e3 \u05d1\u05d7\u05d9\u05e8\u05d5\u05dd",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "2c0d4278-42a7-40b6-9c3e-08b72e6ba5cb",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05e0\u05d9\u05e1\u05d9\u05d5\u05df \u05e4\u05e8\u05e1\u05d5\u05dd \u05e1\u05d9\u05d3\u05d5\u05e8 \u05dc\u05dc\u05d0 \u05d0\u05d9\u05e9\u05d5\u05e8 \u05de\u05e0\u05d4\u05dc",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "4037e1b1-3a40-43d0-b33d-e5423a6fae75",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05e9\u05d9\u05d1\u05d5\u05e5 \u05e4\u05e7\u05d7 \u05dc\u05de\u05e9\u05de\u05e8\u05ea \u05e2\u05dd \u05d7\u05e8\u05d9\u05d2\u05d4 \u05d1\u05e9\u05e2\u05d5\u05ea \u05e0\u05d5\u05e1\u05e4\u05d5\u05ea \u05d5\u05d4\u05e6\u05d2\u05ea \u05d0\u05d9\u05e0\u05d3\u05d9\u05e7\u05e6\u05d9\u05d4",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "adfcdaad-0fb9-489b-a05c-f12f6a6bbd40",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05d4\u05e6\u05d2\u05ea \u05d9\u05de\u05d9\u05dd \u05de\u05d9\u05d5\u05d7\u05d3\u05d9\u05dd \u05d1\u05dc\u05d5\u05d7 \u05d4\u05e9\u05e0\u05d4 \u05d4\u05d9\u05d4\u05d5\u05d3\u05d9 \u05d1\u05db\u05d5\u05ea\u05e8\u05ea \u05d4\u05d9\u05d5\u05dd",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "84a91ecc-c944-4151-b4bb-44d350d2027f",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05d4\u05e6\u05d2\u05ea \u05d9\u05de\u05d9\u05dd \u05de\u05d9\u05d5\u05d7\u05d3\u05d9\u05dd \u05d1\u05dc\u05d5\u05d7 \u05d4\u05e9\u05e0\u05d4 \u05d4\u05de\u05d5\u05e1\u05dc\u05de\u05d9 \u05d1\u05db\u05d5\u05ea\u05e8\u05ea \u05d4\u05d9\u05d5\u05dd",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "d82d21db-32e9-42ed-9a2c-7060e37b8606",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05d1\u05d3\u05d9\u05e7\u05ea \u05ea\u05e4\u05e7\u05d9\u05d3 \u05de\u05e0\u05d4\u05dc \u05de\u05e9\u05de\u05e8\u05ea \u05d7\u05d9\u05d9\u05d1 \u05dc\u05d4\u05d9\u05d5\u05ea \u05de\u05d0\u05d5\u05d9\u05e9 \u05d1\u05db\u05dc \u05de\u05e9\u05de\u05e8\u05ea",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    },
+    {
+      "id": "27c92f01-0029-478e-83a5-deb6342941e3",
+      "chapter_id": "82b1276c-6f39-43a8-879a-fbe09f129c35",
+      "source_document_id": "818f9f2d-681d-4952-8db6-8483cae8a1a7",
+      "name": "\u05d4\u05e6\u05d2\u05ea \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05d1\u05e2\u05de\u05d5\u05d3\u05d4 \u05e9\u05de\u05d0\u05dc\u05d9\u05ea \u05dc\u05e4\u05d9 \u05e1\u05d3\u05e8 \u05e9\u05e2\u05d5\u05ea \u05de\u05d4\u05de\u05d5\u05e7\u05d3\u05de\u05ea \u05dc\u05de\u05d0\u05d5\u05d7\u05e8\u05ea",
+      "description": null,
+      "created_at": "2026-03-26T14:17:35.010818",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "comprehensive"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with comprehensive type"
+    }
+  ]
+}

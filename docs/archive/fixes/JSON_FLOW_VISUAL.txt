@@ -1,0 +1,144 @@
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                  JSON OUTPUT FLOW - STRICT ENFORCEMENT                         ║
+║                                                                                ║
+║                    BEFORE → AFTER COMPARISON                                   ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+BEFORE: Silent Fallback (BROKEN)
+  AI Response (JSON)
+       ↓
+  [{"title": "...", "steps": [...]}]
+       ↓
+  JSON Parse → json.loads()
+       ↓
+  SUCCESS?              FAILURE?
+     ↓                     ↓
+  Parse data       logger.warning("failed") ← SILENT!
+     ↓             parsed = [] ← FALLBACK!
+  TestCase         Plain text displayed ← WRONG!
+     ↓
+  UI: "Action: ..."
+      "Expected: ..."
+
+AFTER: Strict Enforcement (FIXED)
+  AI Response
+       ↓
+  [1] Log RAW Response ← 🔴 Logged with size and content
+       ↓
+  [2] Detect Type ← 🔴 Is JSON? Is plain text?
+       ↓
+  [3] Parse JSON ← 🔴 Strict mode, no fallback
+     ├─ SUCCESS → continue
+     └─ FAILURE → 🔴 [CRITICAL FAILURE] RAISE EXCEPTION
+       ↓
+  [4] Log Structure ← 🔴 Show keys, types
+       ↓
+  [5] Extract Data ← 🔴 Raise on any error
+       ↓
+  TestCase Objects
+       ↓
+  UI: {step.action} and {step.expected_result} ✓
+
+═════════════════════════════════════════════════════════════════════════════════
+
+5-STAGE DEBUG FLOW
+
+[1] RAW RESPONSE       Log exact response from AI (first 500 chars)
+    │
+    ├─ Response type detection
+    │  ├─ Is JSON array? ← Check first char [
+    │  ├─ Is JSON object? ← Check first char {
+    │  └─ Is plain text? ← Check if neither [ nor {
+
+[2] TYPE DETECTION     Identify response format
+    │
+    └─ If plain text: Log warning (AI not following JSON format)
+
+[3] JSON PARSING       Attempt json.loads() in strict mode
+    │
+    ├─ SUCCESS → Proceed to stage 4
+    └─ FAILURE → 🔴 [CRITICAL FAILURE] RAISE EXCEPTION
+               Show error line/col, sample of response
+
+[4] STRUCTURE LOG      If JSON parse succeeded, log structure
+    │
+    ├─ Type (list/dict)
+    ├─ Keys
+    ├─ Element count
+    └─ First element preview
+
+[5] DATA EXTRACTION    Convert JSON to TestCase/TestScenario objects
+    │
+    ├─ Success → Return objects to UI
+    └─ Failure → 🔴 [CRITICAL FAILURE] RAISE EXCEPTION
+               Show what extraction failed
+
+═════════════════════════════════════════════════════════════════════════════════
+
+SUCCESS INDICATORS (What you want to see)
+
+Is JSON array: True              ✓ AI returning JSON format
+Is plain text: False             ✓ AI NOT returning plain text
+JSON parse SUCCESS               ✓ JSON is valid
+Successfully parsed test case    ✓ Data extraction completed
+
+═════════════════════════════════════════════════════════════════════════════════
+
+FAILURE INDICATORS (What means something is wrong)
+
+Is plain text: True              ✗ AI returning plain text, not JSON
+JSON parse FAILED                ✗ JSON is malformed
+NO FALLBACK ALLOWED              ✓ System working correctly (preventing fallback)
+CRITICAL FAILURE                 ✓ Exception raised (not silent failure)
+
+═════════════════════════════════════════════════════════════════════════════════
+
+VERIFICATION STEPS
+
+1. Run diagnostic:
+   python test_json_flow.py
+   Expected: All tests pass
+
+2. Generate test cases normally
+
+3. Check logs for:
+   🔴 [DEBUG JSON FLOW] - Debug system active
+   Is JSON array: True - AI returning JSON
+   ✅ JSON parse SUCCESS - JSON is valid
+
+4. Check UI:
+   Should show step.action and step.expected_result
+   NOT: "Action: ..." and "Expected: ..."
+
+5. If errors appear:
+   Look for 🔴 [CRITICAL FAILURE] in logs
+   Shows exact location of JSON parsing failure
+
+═════════════════════════════════════════════════════════════════════════════════
+
+FILES CREATED/MODIFIED
+
+NEW:
+  app/generation/debug_json_flow.py     Debug monitor
+  test_json_flow.py                      Diagnostic tests
+  DEBUG_JSON_FLOW.md                     Full guide
+  IMPLEMENTATION_SUMMARY.md              What changed
+  QUICKSTART_JSON_DEBUG.md               Quick guide
+  JSON_FLOW_VISUAL.txt                   This file
+
+MODIFIED:
+  test_case_generator.py                 Added debug + strict parsing
+  scenario_generator.py                  Added debug + strict parsing
+
+═════════════════════════════════════════════════════════════════════════════════
+
+STATUS: ✅ JSON FLOW STRICT ENFORCEMENT DEPLOYED
+
+System now GUARANTEES:
+  ✓ JSON output OR exception raised
+  ✓ No silent fallback to plain text
+  ✓ Full debug trail from AI to UI
+  ✓ Clear error messages on failures
+  ✓ Automatic diagnostic tools
+
+═════════════════════════════════════════════════════════════════════════════════

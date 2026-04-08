@@ -1,0 +1,529 @@
+{
+  "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d": [
+    {
+      "id": "67ca75c3-1ac7-472e-840a-2be1af6468c6",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05de\u05e0\u05d4\u05dc \u05e0\u05e4\u05d4 \u05d9\u05d5\u05e6\u05e8 \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05d7\u05d3\u05e9 \u05dc\u05e9\u05d1\u05d5\u05e2 \u05d4\u05d1\u05d0 \u05d1\u05d4\u05e6\u05dc\u05d7\u05d4",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "251411c3-806c-4ab5-81af-175bd9b1c4fe",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05de\u05e0\u05d4\u05dc \u05e0\u05e4\u05d4 \u05de\u05e2\u05ea\u05d9\u05e7 \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05de\u05e9\u05d1\u05d5\u05e2 \u05e7\u05d5\u05d3\u05dd \u05db\u05d1\u05e1\u05d9\u05e1 \u05dc\u05e9\u05d1\u05d5\u05e2 \u05d4\u05e0\u05d5\u05db\u05d7\u05d9",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "34d2ca94-710f-4b0d-96ad-ae841e1fc696",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05de\u05e0\u05d4\u05dc \u05e0\u05e4\u05d4 \u05e9\u05d5\u05de\u05e8 \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05e7\u05d9\u05d9\u05dd \u05dc\u05d0\u05d7\u05e8 \u05e2\u05e8\u05d9\u05db\u05d4",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "520e16fb-14a1-4b06-b3da-22cfd36e6b9c",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05de\u05e0\u05d4\u05dc \u05e0\u05e4\u05d4 \u05de\u05e4\u05e8\u05e1\u05dd \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05dc\u05e4\u05e7\u05d7\u05d9\u05dd \u05dc\u05d0\u05d7\u05e8 \u05d0\u05d9\u05e9\u05d5\u05e8",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "934caf4f-5b52-4447-82cf-e155a02a71aa",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05de\u05e0\u05d4\u05dc \u05e0\u05e4\u05d4 \u05de\u05d5\u05e1\u05d9\u05e3 \u05de\u05e9\u05de\u05e8\u05ea \u05d7\u05d3\u05e9\u05d4 \u05d1\u05d0\u05de\u05e6\u05e2\u05d5\u05ea \u05db\u05e4\u05ea\u05d5\u05e8 \u05d4\u05d5\u05e1\u05e3 \u05de\u05e9\u05de\u05e8\u05ea",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "2a0fa057-31c5-4840-84a7-c3f9315ccb0f",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05e4\u05d5\u05e4\u05d0\u05e4 \u05d4\u05d5\u05e1\u05e4\u05ea \u05de\u05e9\u05de\u05e8\u05ea \u05e0\u05e4\u05ea\u05d7 \u05e2\u05dd \u05e8\u05e9\u05d9\u05de\u05ea \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05ea\u05e7\u05e4\u05d5\u05ea \u05dc\u05e9\u05d1\u05d5\u05e2 \u05d4\u05e0\u05d1\u05d7\u05e8",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "d7d2e805-018a-4b39-8a6b-63b7a9ac6aa0",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05de\u05e0\u05d4\u05dc \u05e0\u05e4\u05d4 \u05d1\u05d5\u05d7\u05e8 \u05e9\u05dd \u05de\u05e9\u05de\u05e8\u05ea \u05de\u05ea\u05d5\u05da Drop Down List \u05d1\u05e4\u05d5\u05e4\u05d0\u05e4 \u05d5\u05de\u05d5\u05e1\u05d9\u05e3 \u05d0\u05d5\u05ea\u05d4 \u05dc\u05e1\u05d9\u05d3\u05d5\u05e8",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "1eeaff4d-f24d-4c93-bc74-178bc8fe075e",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05de\u05e0\u05d4\u05dc \u05e0\u05e4\u05d4 \u05de\u05d5\u05d7\u05e7 \u05de\u05e9\u05de\u05e8\u05ea \u05e7\u05d9\u05d9\u05de\u05ea \u05de\u05d4\u05e1\u05d9\u05d3\u05d5\u05e8 \u05d1\u05d0\u05de\u05e6\u05e2\u05d5\u05ea \u05d0\u05d9\u05d9\u05e7\u05d5\u05df \u05d4\u05de\u05d7\u05d9\u05e7\u05d4",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "0da5159d-ab78-43d2-8d34-16f1682fbbef",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05de\u05e0\u05d4\u05dc \u05e0\u05e4\u05d4 \u05de\u05d7\u05dc\u05d9\u05e3 \u05e1\u05d5\u05d2 \u05de\u05e9\u05de\u05e8\u05ea \u05e7\u05d9\u05d9\u05de\u05ea \u05d1\u05d0\u05de\u05e6\u05e2\u05d5\u05ea \u05d0\u05d9\u05d9\u05e7\u05d5\u05df \u05d4\u05d4\u05d7\u05dc\u05e4\u05d4",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "f6d5bd88-c53a-4dc2-b7b9-7df40eb8f6f1",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05e9\u05d9\u05d1\u05d5\u05e5 \u05e4\u05e7\u05d7 \u05dc\u05de\u05e9\u05de\u05e8\u05ea \u05de\u05ea\u05d5\u05da Drop Down List \u05e2\u05dd \u05e8\u05e9\u05d9\u05de\u05ea \u05e4\u05e7\u05d7\u05d9 \u05d4\u05d0\u05d2\u05e3",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "a2913281-96b1-40d0-930d-d30dff70c22a",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05d4\u05e6\u05d2\u05ea \u05de\u05e1\u05e4\u05e8 \u05e9\u05e2\u05d5\u05ea \u05e0\u05d5\u05e1\u05e4\u05d5\u05ea \u05e9\u05d1\u05d5\u05e6\u05e2\u05d5 \u05d4\u05d7\u05d5\u05d3\u05e9 \u05dc\u05d9\u05d3 \u05e9\u05dd \u05db\u05dc \u05e4\u05e7\u05d7 \u05d1-DDL",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "b98888ba-70e1-4ec4-aeed-0eb9a8043835",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05d4\u05e6\u05d2\u05ea \u05d0\u05d9\u05d9\u05e7\u05d5\u05e0\u05d9 \u05e8\u05d9\u05e9\u05d9\u05d5\u05df \u05e0\u05d4\u05d9\u05d2\u05d4 \u05d5\u05e8\u05d9\u05e9\u05d9\u05d5\u05df \u05d0\u05d5\u05e4\u05e0\u05d5\u05e2 \u05dc\u05d9\u05d3 \u05e9\u05dd \u05d4\u05e4\u05e7\u05d7 \u05d1-DDL",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "1e8f8df7-8a42-4126-8bfb-546bafa99fe3",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05d0\u05d9\u05e0\u05d3\u05d9\u05e7\u05e6\u05d9\u05d4 \u05de\u05d5\u05e6\u05d2\u05ea \u05d1\u05e2\u05ea \u05e9\u05d9\u05d1\u05d5\u05e5 \u05e4\u05e7\u05d7 \u05e9\u05e2\u05d5\u05de\u05d3 \u05d1\u05d0\u05d9\u05dc\u05d5\u05e6\u05d9 \u05e9\u05e2\u05d5\u05ea \u05e0\u05d5\u05e1\u05e4\u05d5\u05ea",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "201cefe2-0658-42c3-ba0c-4a9359e84985",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05e1\u05d9\u05e0\u05d5\u05df \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05dc\u05e4\u05d9 \u05e1\u05d5\u05d2 \u05de\u05e9\u05de\u05e8\u05ea \u05d0\u05d2\u05e4\u05d9\u05d5\u05ea",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "c2d956e7-0818-4a1e-873b-1440999f463d",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05e1\u05d9\u05e0\u05d5\u05df \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05dc\u05e4\u05d9 \u05e1\u05d5\u05d2 \u05de\u05e9\u05de\u05e8\u05ea \u05db\u05dc\u05dc \u05d0\u05d2\u05e4\u05d9\u05d5\u05ea",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "5c5c54b4-f472-4f86-bfcc-04c1e8ce5f78",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05de\u05e2\u05d1\u05e8 \u05d1\u05d9\u05df \u05e9\u05d1\u05d5\u05e2\u05d5\u05ea \u05e7\u05d3\u05d9\u05de\u05d4 \u05d5\u05d0\u05d7\u05d5\u05e8\u05d4 \u05d1\u05dc\u05d5\u05d7 \u05d4\u05e9\u05d1\u05d5\u05e2\u05d9",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "43044963-20dd-42d1-9ecd-59e52f1f38ce",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05dc\u05d5\u05d7 \u05e9\u05d1\u05d5\u05e2\u05d9 \u05de\u05e6\u05d9\u05d2 \u05d9\u05de\u05d9\u05dd \u05d5\u05e9\u05e2\u05d5\u05ea \u05e2\u05dd \u05e9\u05d9\u05d1\u05d5\u05e5 \u05e4\u05e7\u05d7\u05d9\u05dd \u05dc\u05db\u05dc \u05de\u05e9\u05de\u05e8\u05ea",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "93acf017-6243-494c-b9f0-48c0ca8ae882",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05db\u05d5\u05ea\u05e8\u05ea \u05d4\u05d9\u05d5\u05dd \u05de\u05e6\u05d9\u05d2\u05d4 \u05d0\u05d9\u05e0\u05d3\u05d9\u05e7\u05e6\u05d9\u05d4 \u05dc\u05d7\u05d2 \u05d9\u05d4\u05d5\u05d3\u05d9 \u05d1\u05dc\u05d5\u05d7 \u05d4\u05e9\u05e0\u05d4",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "b784ea7c-0d1e-49a2-bbca-2e7bf6203fe7",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05db\u05d5\u05ea\u05e8\u05ea \u05d4\u05d9\u05d5\u05dd \u05de\u05e6\u05d9\u05d2\u05d4 \u05d0\u05d9\u05e0\u05d3\u05d9\u05e7\u05e6\u05d9\u05d4 \u05dc\u05d9\u05d5\u05dd \u05de\u05d9\u05d5\u05d7\u05d3 \u05d1\u05dc\u05d5\u05d7 \u05d4\u05e9\u05e0\u05d4 \u05d4\u05de\u05d5\u05e1\u05dc\u05de\u05d9",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "f4607279-eefb-493c-9bb3-d0e6f19521fb",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05db\u05d5\u05ea\u05e8\u05ea \u05d4\u05d9\u05d5\u05dd \u05de\u05e6\u05d9\u05d2\u05d4 \u05d0\u05d9\u05e0\u05d3\u05d9\u05e7\u05e6\u05d9\u05d4 \u05dc\u05d9\u05de\u05d9 \u05e9\u05d9\u05e9\u05d9 \u05d5\u05e9\u05d1\u05ea",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "7e00c91c-4846-4d00-9db8-916a2e56cf9b",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05e2\u05de\u05d5\u05d3\u05d4 \u05e9\u05de\u05d0\u05dc\u05d9\u05ea \u05de\u05e6\u05d9\u05d2\u05d4 \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05e8\u05d2\u05d9\u05dc\u05d5\u05ea \u05dc\u05e4\u05e0\u05d9 \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05db\u05d5\u05e0\u05e0\u05d5\u05ea",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "6cf36e80-911d-429a-9778-36e558249743",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05e2\u05de\u05d5\u05d3\u05d4 \u05e9\u05de\u05d0\u05dc\u05d9\u05ea \u05de\u05e6\u05d9\u05d2\u05d4 \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05de\u05e1\u05d5\u05d3\u05e8\u05d5\u05ea \u05dc\u05e4\u05d9 \u05e9\u05e2\u05d5\u05ea \u05de\u05d4\u05de\u05d5\u05e7\u05d3\u05de\u05ea \u05dc\u05de\u05d0\u05d5\u05d7\u05e8\u05ea",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "a067cbe5-d168-49b3-8caa-3fbcdc9bdcc1",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05e8\u05e9\u05d9\u05de\u05ea \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05d1\u05e2\u05de\u05d5\u05d3\u05d4 \u05d4\u05e9\u05de\u05d0\u05dc\u05d9\u05ea \u05de\u05e6\u05d9\u05d2\u05d4 \u05e8\u05e7 \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05d1\u05ea\u05d5\u05e7\u05e3 \u05dc\u05e4\u05d9 \u05d8\u05d5\u05d5\u05d7 \u05ea\u05d0\u05e8\u05d9\u05db\u05d9\u05dd",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "bf00ada5-4c4a-4481-a14a-3e06d6d830d2",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05e1\u05d9\u05e0\u05d5\u05df \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e2\u05d1\u05d5\u05d3\u05d4 \u05dc\u05e4\u05d9 \u05de\u05e6\u05d1 \u05e9\u05d2\u05e8\u05d4 \u05d5\u05d7\u05d9\u05e8\u05d5\u05dd",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    },
+    {
+      "id": "f2a789f2-8b83-40ae-a70a-3100aac92c93",
+      "chapter_id": "7b4c8a43-7fc4-4a56-8519-f1b2bee0618d",
+      "source_document_id": "f96b8340-8dd5-40a1-b14e-e614b691eb53",
+      "name": "\u05de\u05e0\u05d4\u05dc \u05e0\u05e4\u05d4 \u05e2\u05d5\u05e8\u05da \u05e1\u05d9\u05d3\u05d5\u05e8 \u05e7\u05d9\u05d9\u05dd \u05d5\u05de\u05e9\u05d1\u05e5 \u05e4\u05e7\u05d7\u05d9\u05dd \u05ea\u05d5\u05da \u05e9\u05de\u05d9\u05e8\u05d4 \u05e2\u05dc \u05db\u05dc \u05d4\u05d0\u05d9\u05dc\u05d5\u05e6\u05d9\u05dd \u05d4\u05e2\u05e1\u05e7\u05d9\u05d9\u05dd",
+      "description": null,
+      "created_at": "2026-03-26T14:02:07.608079",
+      "metadata": {
+        "generation_method": "multi_pass_functional",
+        "test_type": "functional"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 16.0,
+      "impact_score": 4.0,
+      "likelihood_score": 4.0,
+      "rationale": "Generated in functional pass"
+    }
+  ]
+}

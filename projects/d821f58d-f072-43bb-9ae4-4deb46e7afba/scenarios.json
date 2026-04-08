@@ -1,0 +1,109 @@
+{
+  "9d67c34e-4056-460f-9514-2412ed3c952b": [
+    {
+      "id": "68c42d61-8c54-4b3f-a622-4aa2333d5349",
+      "chapter_id": "9d67c34e-4056-460f-9514-2412ed3c952b",
+      "source_document_id": "f84760d9-3b98-4ecc-be0f-627c8c536198",
+      "name": "Happy Path - Create and Publish Weekly Schedule with Valid Constraints",
+      "description": null,
+      "created_at": "2026-03-29T13:15:16.103611",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "HIGH",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with optimized type"
+    },
+    {
+      "id": "6d4f9f7f-26b0-4ae7-a995-47b44ad2e7ba",
+      "chapter_id": "9d67c34e-4056-460f-9514-2412ed3c952b",
+      "source_document_id": "f84760d9-3b98-4ecc-be0f-627c8c536198",
+      "name": "Edge Case - Maximum Allowed Night Shifts and Consecutive Work Hours at Boundary",
+      "description": null,
+      "created_at": "2026-03-29T13:15:16.103611",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with optimized type"
+    },
+    {
+      "id": "6ef071b0-02d0-4aff-af17-5897447fa0e2",
+      "chapter_id": "9d67c34e-4056-460f-9514-2412ed3c952b",
+      "source_document_id": "f84760d9-3b98-4ecc-be0f-627c8c536198",
+      "name": "Negative - Publish Schedule Violating Business Rules (Exceeds Max Night Shifts)",
+      "description": null,
+      "created_at": "2026-03-29T13:15:16.103611",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "MEDIUM",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with optimized type"
+    },
+    {
+      "id": "14b5a758-3817-46e6-b3e5-7ca05351466b",
+      "chapter_id": "9d67c34e-4056-460f-9514-2412ed3c952b",
+      "source_document_id": "f84760d9-3b98-4ecc-be0f-627c8c536198",
+      "name": "Edge Case - Copy Previous Week Schedule with Special Calendar Days (Jewish/Muslim Holidays)",
+      "description": null,
+      "created_at": "2026-03-29T13:15:16.103611",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with optimized type"
+    },
+    {
+      "id": "26510927-e561-425d-ad1e-336b864e132b",
+      "chapter_id": "9d67c34e-4056-460f-9514-2412ed3c952b",
+      "source_document_id": "f84760d9-3b98-4ecc-be0f-627c8c536198",
+      "name": "Negative - Delete Shift When Shift Manager Role is Unassigned (Mandatory Role Violation)",
+      "description": null,
+      "created_at": "2026-03-29T13:15:16.103611",
+      "metadata": {
+        "generation_method": "comprehensive_generation",
+        "test_type": "optimized"
+      },
+      "source_nodes": [],
+      "source_transitions": [],
+      "flow_type": null,
+      "is_end_to_end": false,
+      "priority": "LOW",
+      "risk_score": 9.0,
+      "impact_score": 3.0,
+      "likelihood_score": 3.0,
+      "rationale": "Generated scenario with optimized type"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "test_cases": [
+    {
+      "id": "4d4a1db5-b634-47a6-bad1-7d498ebec81f",
+      "chapter_id": "c5099b6c-bc25-49f2-b32a-84f435427438",
+      "scenario_id": "adf3e401-343b-4bff-851e-c265f50a96d0",
+      "title": "בדיקת עבר פיננסי",
+      "preconditions": [
+        "המשתמש מזוהה במערכת ומורשה לבדוק עבר פיננסי",
+        "קיימת גישה למידע הפיננסי הרלוונטי במערכת"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "המשתמש נכנס למסך בדיקת עבר פיננסי במערכת",
+          "expected_result": "המערכת מציגה את פרטי העבר הפיננסי של המשתמש",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "המשתמש בודק את הפרטים המוצגים על המסך",
+          "expected_result": "המערכת מאמתת את הנתונים ומציגה הודעה על תקינות המידע",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "המשתמש לוחץ על כפתור סיום לבדיקה",
+          "expected_result": "המערכת מסכמת את בדיקת העבר הפיננסי ומציגה הודעת סיום עם סטטוס הבדיקה",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "בדיקת העבר הפיננסי הושלמה בהצלחה עם סיכום המידע המוצג למשתמש"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-11T13:27:05.520693",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "בדיקת עבר פיננסי"
+      ],
+      "source_transitions": []
+    },
+    {
+      "id": "ff8e05ec-553f-4d66-a361-f10e1fb617be",
+      "chapter_id": "c5099b6c-bc25-49f2-b32a-84f435427438",
+      "scenario_id": "6f27177d-5359-4e2a-b945-b213e0acb8c2",
+      "title": "בדיקת שמאות לנכס",
+      "preconditions": [
+        "המערכת זמינה לבדוק שמאות לנכס",
+        "המשתמש מזוהה במערכת וכולל את כל ההרשאות הנדרשות"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "המשתמש פונה למסלול בדיקת שמאות לנכס במערכת",
+          "expected_result": "המסך של בדיקת שמאות מוצג עם כל השדות הנדרשים",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "המשתמש ממלא את פרטי הנכס הנדרשים (כתובת, סוג נכס, בעלים)",
+          "expected_result": "המערכת מאמתת את הנתונים ומציגה הודעת אישור על מידע תקין",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "המשתמש לוחץ על כפתור 'שלח בקשה לבדיקה'",
+          "expected_result": "הבקשה נרשמת במערכת עם סטטוס 'ממתינה לבדיקה'",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "המערכת מעדכנת את סטטוס הבקשה לאחר בדיקת השמאות",
+          "expected_result": "הבקשה מעודכנת לסטטוס 'הושלמה' עם תוצאות הבדיקה",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "בקשת השמאות לנכס הושלמה בהצלחה עם תוצאות ברורות ודיווח למשתמש"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-11T13:27:13.628279",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "בדיקת שמאות לנכס"
+      ],
+      "source_transitions": []
+    },
+    {
+      "id": "5a4eddc1-6d4e-4fbb-bd67-bf525bf88bc3",
+      "chapter_id": "c5099b6c-bc25-49f2-b32a-84f435427438",
+      "scenario_id": "23fd7857-2a86-4e89-84a8-2a9e83baadd8",
+      "title": "קביעת מסלול",
+      "preconditions": [
+        "המשתמש מורשה לבצע קביעת מסלול במערכת",
+        "קיימת גישה למסלול קביעת מסלול",
+        "המידע הנדרש לקביעת המסלול זמין במערכת"
+      ],
+      "test_steps": [
+        {
+          "step_number": 1,
+          "action": "המשתמש נכנס למסלול קביעת מסלול במערכת",
+          "expected_result": "המערכת מציגה את המסך הראשי של קביעת מסלול עם כל השדות הנדרשים",
+          "notes": null
+        },
+        {
+          "step_number": 2,
+          "action": "המשתמש ממלא את פרטי המסלול (פרטי יעד, תאריך התחלה, תאריך סיום)",
+          "expected_result": "המערכת מאמתת את הנתונים ומסמנת שדות חובה כתקינים",
+          "notes": null
+        },
+        {
+          "step_number": 3,
+          "action": "המשתמש לוחץ על כפתור 'שמור'",
+          "expected_result": "המערכת שומרת את קביעת המסלול ומציגה הודעת אישור",
+          "notes": null
+        },
+        {
+          "step_number": 4,
+          "action": "המשתמש בודק את היסטוריית המסלולים במערכת",
+          "expected_result": "המערכת מציגה את קביעת המסלול שנשמרה עם כל הפרטים הנדרשים",
+          "notes": null
+        },
+        {
+          "step_number": 5,
+          "action": "המשתמש לוחץ על כפתור 'שלח למסלול'",
+          "expected_result": "המסלול נשלח למערכת לניהול והמשך טיפול",
+          "notes": null
+        }
+      ],
+      "expected_results": [
+        "קביעת המסלול נשמרת במערכת ומועברת להמשך טיפול עם סטטוס מתאים"
+      ],
+      "postconditions": null,
+      "priority": null,
+      "tags": [],
+      "created_at": "2026-03-11T13:27:22.118505",
+      "version": 1,
+      "metadata": {},
+      "source_nodes": [
+        "קביעת מסלול"
+      ],
+      "source_transitions": []
+    }
+  ],
+  "metadata": {
+    "exported_at": "2026-03-11T13:28:04.005329",
+    "total_count": 3,
+    "format": "json",
+    "version": "1.0"
+  }
+}

@@ -1,0 +1,456 @@
+"""
+Scenario generation for test cases.
+"""
+import json
+import logging
+import re
+from typing import List, Optional, Literal, Dict, Any
+from app.core.models import Chapter, TestScenario, SystemModel, Risk, RiskMap
+from app.generation.ai_connector import AIServiceConnector
+from app.knowledge.indexer import KnowledgeIndexer
+from app.generation.priority_analyzer import PriorityAnalyzer
+from app.generation.chapter_analyzer import ChapterAnalyzer
+from app.generation.coverage_analyzer import CoverageAnalyzer
+
+logger = logging.getLogger(__name__)
+
+LanguageMode = Literal["auto", "hebrew", "english"]
+GenerationMode = Literal["business_only", "integration_only", "mixed"]
+
+
+class ScenarioGenerator:
+    """
+    Generates test scenario names from chapter content.
+    
+    Uses AI service with knowledge context to generate relevant scenario names.
+    """
+    
+    def __init__(
+        self,
+        ai_connector: AIServiceConnector,
+        knowledge_indexer: Optional[KnowledgeIndexer] = None,
+        min_scenarios: int = 5,
+        language_mode: LanguageMode = "auto",
+        generation_mode: GenerationMode = "business_only"
+    ):
+        """
+        Initialize ScenarioGenerator.
+
+        Args:
+            ai_connector: AI service connector for generation.
+            knowledge_indexer: Optional knowledge indexer for context.
+            min_scenarios: Minimum number of scenarios to generate.
+            language_mode: Language mode - "auto", "hebrew", or "english".
+            generation_mode: Generation mode - "business_only" (default), "integration_only", or "mixed".
+        """
+        self.ai_connector = ai_connector
+        self.knowledge_indexer = knowledge_indexer
+        self.min_scenarios = min_scenarios
+        self.language_mode = language_mode
+        self.generation_mode = generation_mode
+
+        # Initialize intelligent analyzers
+        self.priority_analyzer = PriorityAnalyzer()
+        self.chapter_analyzer = ChapterAnalyzer()
+        self.coverage_analyzer = CoverageAnalyzer()
+
+        logger.info(
+            f"ScenarioGenerator initialized with min_scenarios={min_scenarios}, "
+            f"language_mode={language_mode}, generation_mode={generation_mode}"
+        )
+    
+    def generate_scenarios(
+        self,
+        chapter: Chapter,
+        num_scenarios: Optional[int] = None,
+        language_mode: Optional[LanguageMode] = None
+    ) -> List[TestScenario]:
+        """
+        CRITICAL PERFORMANCE: Generate scenarios with EXACTLY ONE API call.
+
+        NO flow extraction, NO node classification, NO multi-pass generation.
+        Single optimized API call with summarized content and fixed max_tokens.
+
+        Args:
+            chapter: Chapter to generate scenarios for.
+            num_scenarios: Number of scenarios to generate. If None, uses min_scenarios.
+            language_mode: Override language mode for this generation.
+
+        Returns:
+            List of TestScenario objects.
+
+        Raises:
+            ValueError: If chapter content is empty.
+        """
+        logger.warning("=" * 80)
+        logger.warning("GENERATE_SCENARIOS CALLED - OPTIMIZED SINGLE API CALL")
+        logger.warning("=" * 80)
+
+        if not chapter.content or not chapter.content.strip():
+            logger.error("Chapter content is empty")
+            raise ValueError("Chapter content cannot be empty")
+
+        count = num_scenarios or self.min_scenarios
+        lang_mode = language_mode or self.language_mode
+
+        # Detect language if in auto mode
+        detected_language = self._detect_language(chapter.content, lang_mode)
+
+        logger.warning(f"Generating {count} scenarios for chapter: {chapter.name}")
+
+        # ===== OPTIMIZED: SINGLE API CALL ONLY =====
+
+        # Step 1: Prepare content (limit to 2000 chars max)
+        content_to_send = self._prepare_content(chapter.content)
+        logger.info(f"Content prepared: {len(content_to_send)} chars (original: {len(chapter.content)} chars)")
+
+        # Step 2: Calculate max_tokens based on scenario count
+        # Rough estimate: ~150 chars per scenario in JSON format
+        base_tokens = 500
+        per_scenario_tokens = 30
+        max_tokens = base_tokens + (count * per_scenario_tokens)
+        logger.info(f"Max tokens set to {max_tokens} for {count} scenarios")
+
+        # Step 3: Single API call for generation
+        try:
+            system_prompt = f"""You are a senior QA architect. Generate exactly {count} diverse test scenarios.
+
+CRITICAL: Response MUST be ONLY a valid JSON array, NO markdown, NO text, NO explanations.
+
+Format: [{{"name": "scenario name", "type": "functional|edge|negative", "priority": "HIGH|MEDIUM|LOW"}}]
+
+Scenarios must cover:
+- Happy path operations
+- Edge cases and boundary conditions
+- Error handling and negative scenarios"""
+
+            prompt = f"""Generate {count} test scenarios for this document:
+
+{content_to_send}
+
+Return ONLY a JSON array. No other text."""
+
+            logger.warning("🚀 SINGLE API CALL - GENERATING SCENARIOS")
+            response = self.ai_connector.generate_completion(
+                prompt,
+                system_prompt=system_prompt,
+                max_tokens=max_tokens
+            )
+            logger.warning(f"API CALL COUNT: {self.ai_connector._api_call_count}")
+
+            # Parse and return scenarios
+            scenarios = self._parse_and_create_scenarios(response, chapter, "optimized")
+
+            logger.warning("=" * 80)
+            logger.warning(f"REQUESTED: {count} scenarios")
+            logger.warning(f"RECEIVED: {len(scenarios)} scenarios")
+
+            if not scenarios:
+                logger.error("No scenarios generated, falling back to template")
+                scenarios = self._create_fallback_scenarios(chapter, count)
+            elif len(scenarios) < count:
+                # CRITICAL: Guarantee exact count - generate missing scenarios
+                missing = count - len(scenarios)
+                logger.warning(f"⚠️ DEFICIT: Generated {len(scenarios)}, need {missing} more")
+
+                fallback = self._create_fallback_scenarios(chapter, missing)
+                scenarios.extend(fallback)
+                logger.warning(f"Added {missing} fallback scenarios")
+
+            logger.warning(f"FINAL: {len(scenarios)} scenarios")
+            logger.warning("=" * 80)
+
+            return scenarios
+
+        except Exception as e:
+            logger.error(f"Generation failed: {e}")
+            logger.error("Creating fallback scenarios...")
+            return self._create_fallback_scenarios(chapter, count)
+    
+    def export_node_classification(
+        self,
+        chapter: Chapter,
+        output_path: str = "node_classification_review.json"
+    ) -> Optional[str]:
+        """
+        Export node classification for review before generation.
+        
+        This allows reviewing the extracted and classified nodes to verify
+        that business nodes are correctly identified before generating scenarios.
+        
+        Args:
+            chapter: Chapter with classified nodes in metadata.
+            output_path: Path to save classification review file.
+        
+        Returns:
+            Path to exported file, or None if no classification available.
+        """
+        if 'node_classification' not in chapter.metadata:
+            logger.warning("No node classification found in chapter metadata")
+            return None
+        
+        classification_data = chapter.metadata['node_classification']
+        
+        # Build review data
+        review_data = {
+            'chapter_id': chapter.id,
+            'chapter_name': chapter.name,
+            'classification_summary': classification_data.get('summary', {}),
+            'classified_nodes': classification_data.get('classified_nodes', []),
+            'review_instructions': {
+                'business_nodes': 'These nodes WILL be used for scenario generation',
+                'technical_nodes': 'These nodes will be EXCLUDED in business_only mode',
+                'noise_nodes': 'These nodes will be EXCLUDED in business_only mode',
+                'how_to_fix': 'If classification is incorrect, update the source document to be more explicit about business vs technical content'
+            }
+        }
+        
+        # Save to file
+        try:
+            import json
+            with open(output_path, 'w', encoding='utf-8') as f:
+                json.dump(review_data, f, ensure_ascii=False, indent=2)
+            logger.info(f"Node classification exported to: {output_path}")
+            return output_path
+        except Exception as e:
+            logger.error(f"Failed to export node classification: {e}")
+            return None
+    
+    def _detect_language(self, text: str, language_mode: LanguageMode) -> str:
+        """
+        Detect language from text or use specified mode.
+
+        Args:
+            text: Text to analyze.
+            language_mode: Language mode setting.
+
+        Returns:
+            "hebrew" or "english"
+        """
+        if language_mode == "hebrew":
+            return "hebrew"
+        elif language_mode == "english":
+            return "english"
+
+        # Auto mode: detect from text
+        # Check for Hebrew characters (Unicode range)
+        hebrew_pattern = re.compile(r'[\u0590-\u05FF]')
+        hebrew_chars = len(hebrew_pattern.findall(text))
+
+        # Simple heuristic: if more than 10 Hebrew characters, assume Hebrew
+        if hebrew_chars > 10:
+            logger.debug(f"Detected Hebrew language ({hebrew_chars} Hebrew chars)")
+            return "hebrew"
+        else:
+            logger.error("Detected English language (default)")
+            return "english"
+
+    def _prepare_content(self, content: str, max_chars: int = 2000) -> str:
+        """
+        CRITICAL PERFORMANCE: Prepare content for API call.
+
+        Limits content to max_chars. If longer, keeps first 80% and last 20%.
+
+        Args:
+            content: Full chapter content.
+            max_chars: Maximum characters to send (default 2000).
+
+        Returns:
+            Prepared content (limited to max_chars).
+        """
+        if len(content) <= max_chars:
+            return content.strip()
+
+        # Keep first 80% and last 20% for context
+        cutoff_point = int(max_chars * 0.8)
+        remaining = max_chars - cutoff_point
+
+        beginning = content[:cutoff_point]
+        ending = content[-remaining:]
+
+        prepared = f"{beginning}\n...[CONTENT TRUNCATED]...\n{ending}"
+        return prepared.strip()
+
+    def _create_fallback_scenarios(self, chapter: Chapter, count: int) -> List[TestScenario]:
+        """
+        Create minimal fallback scenarios based on chapter name.
+
+        Args:
+            chapter: Chapter to generate scenarios for.
+            count: Number of scenarios to generate.
+
+        Returns:
+            List of fallback TestScenario objects.
+        """
+        scenarios = []
+        base_name = chapter.name.replace("Chapter ", "").replace("Chapter", "").strip()
+
+        # Define base scenario templates
+        scenario_templates = [
+            ("Happy Path", "functional", "HIGH"),
+            ("Edge Case", "edge", "MEDIUM"),
+            ("Error Handling", "negative", "HIGH"),
+            ("Data Validation", "validation", "MEDIUM"),
+            ("User Workflow", "functional", "MEDIUM"),
+        ]
+
+        for i in range(count):
+            if i < len(scenario_templates):
+                suffix, scenario_type, priority = scenario_templates[i]
+            else:
+                suffix = f"Test {i + 1}"
+                scenario_type = "functional"
+                priority = "MEDIUM"
+
+            scenario = TestScenario(
+                name=f"{base_name} - {suffix}",
+                priority=priority,
+                description=f"Fallback scenario {i + 1} for {base_name}",
+                flow_type=scenario_type
+            )
+            scenarios.append(scenario)
+
+        logger.warning(f"Created {len(scenarios)} fallback scenarios")
+        return scenarios
+
+    def _filter_business_only(self, scenarios: List[TestScenario]) -> List[TestScenario]:
+        """
+        Filter scenarios to keep only business-focused scenarios.
+        
+        Rejects scenarios that mainly describe:
+        - Updates between systems
+        - Interface management
+        - Synchronization
+        - Generic platform interaction
+        - System-centric naming (starting with "the system", "the platform", etc.)
+        - Vague analytical descriptions
+        
+        Unless they are explicitly the business goal.
+        
+        Args:
+            scenarios: List of scenarios to filter.
+        
+        Returns:
+            Filtered list containing only business-focused scenarios.
+        """
+        # Technical/integration keywords that indicate non-business scenarios
+        technical_keywords = [
+            # System integration patterns
+            'system integration', 'platform integration', 'integration between',
+            'updates between', 'update between', 'synchronization between', 'sync between',
+            'interface management', 'interface between', 'interface synchronization',
+            'data synchronization', 'data sync', 'system synchronization', 'system sync',
+            
+            # Generic system patterns
+            'generic workflow', 'generic process', 'generic system',
+            'platform workflow', 'platform process', 'platform management',
+            'system workflow', 'system process', 'system management',
+            
+            # Technical linkage patterns
+            'linkage between', 'connection between', 'communication between',
+            'exchange between', 'transfer between', 'handoff between systems',
+            
+            # Infrastructure patterns
+            'infrastructure', 'middleware', 'api integration', 'service integration',
+            'database synchronization', 'database sync', 'data exchange',
+            
+            # Hebrew technical patterns
+            'שקוף נתונים', 'סנכרון בין מערכות', 'עדכונים בין מערכות',
+            'ניהול ממשקים', 'עדכון טכני', 'אינטגרציה בין',
+        ]
+        
+        # System-centric naming patterns (forbidden in business_only mode)
+        system_centric_patterns = [
+            'the system ', 'the platform ', 'the module ', 'the application ',
+            'system validates', 'system processes', 'system handles', 'system manages',
+            'platform validates', 'platform processes', 'platform handles', 'platform manages',
+            # Hebrew system-centric patterns
+            'המערכת מטפלת', 'המערכת מעבדת', 'המערכת מנהלת', 'המערכת בודקת',
+            'הפלטפורמה מטפלת', 'הפלטפורמה מעבדת',
+        ]
+        
+        # Vague/analytical patterns (forbidden in business_only mode)
+        vague_patterns = [
+            'understanding which', 'describing the', 'managing interfaces',
+            'workflow handling', 'data exists', 'process overview',
+            'system architecture', 'platform architecture',
+            # Hebrew vague patterns
+            'להבין איזה', 'תרחיש שמתאר', 'ניהול ממשקים',
+            'חשוב שהמערכת', 'אילו עדכונים', 'תהליך כללי',
+        ]
+        
+        filtered_scenarios = []
+        rejected_count = 0
+        
+        for scenario in scenarios:
+            scenario_name_lower = scenario.name.lower()
+            
+            # Check if scenario name contains technical keywords
+            is_technical = any(keyword in scenario_name_lower for keyword in technical_keywords)
+            
+            # Check if scenario name uses system-centric patterns
+            is_system_centric = any(pattern in scenario_name_lower for pattern in system_centric_patterns)
+            
+            # Check if scenario name is vague/analytical
+            is_vague = any(pattern in scenario_name_lower for pattern in vague_patterns)
+            
+            if is_technical:
+                logger.debug(f"Rejected technical scenario: {scenario.name}")
+                rejected_count += 1
+            elif is_system_centric:
+                logger.debug(f"Rejected system-centric scenario: {scenario.name}")
+                rejected_count += 1
+            elif is_vague:
+                logger.debug(f"Rejected vague/analytical scenario: {scenario.name}")
+                rejected_count += 1
+            else:
+                filtered_scenarios.append(scenario)
+        
+        if rejected_count > 0:
+            logger.info(f"Filtered out {rejected_count} non-business scenarios in business_only mode")
+        
+        return filtered_scenarios
+    
+    def _filter_integration_only(self, scenarios: List[TestScenario]) -> List[TestScenario]:
+        """
+        Filter scenarios to keep only integration/technical scenarios.
+        
+        Keeps scenarios that describe:
+        - Updates between systems
+        - Interface management
+        - Synchronization
+        - Platform interaction
+        
+        Args:
+            scenarios: List of scenarios to filter.
+        
+        Returns:
+            Filtered list containing only integration/technical scenarios.
+        """
+        # Technical/integration keywords that indicate integration scenarios
+        technical_keywords = [
+            'system integration', 'platform integration', 'integration between',
+            'updates between', 'update between', 'synchronization between', 'sync between',
+            'interface management', 'interface between', 'interface synchronization',
+            'data synchronization', 'data sync', 'system synchronization', 'system sync',
+            'generic workflow', 'platform workflow', 'system workflow',
+            'linkage between', 'connection between', 'communication between',
+            'exchange between', 'transfer between', 'handoff between systems',
+            'infrastructure', 'middleware', 'api integration', 'service integration',
+        ]
+        
+        filtered_scenarios = []
+        
+        for scenario in scenarios:
+            scenario_name_lower = scenario.name.lower()
+            
+            # Check if scenario name contains technical keywords
+            is_technical = any(keyword in scenario_name_lower for keyword in technical_keywords)
+            
+            if is_technical:
+                filtered_scenarios.append(scenario)
+        
+        logger.info(f"Kept {len(filtered_scenarios)} integration/technical scenarios in integration_only mode")
+        
+        return filtered_scenarios
+
