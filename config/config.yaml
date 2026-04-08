@@ -44,7 +44,7 @@ integrations:
     enabled: true
     url: "https://liorsworkspace-38575521.atlassian.net"
     username: "lior.katz67@gmail.com"
-    password: "ATATT3xFfGF0gUM59RWrWXqJDODtdsuiEwYsjekhFxor2u-xcAJOSeLvk-m4Hu_ZAa6YdTaFFkAJ73SFftJQOZW8U85y10C7e2K96_iG4RpoE8vw-6uKBr9F4nCMr_C7eUNyp0Hen_Ss2Qzq6SEXn3X92JfjhI1sfT8vxI36eTPQNmI5YL4NvLE=6A898290"
+    password: "your_secret_token_here"
     project_key: "TEST"
     additional_params:
       issue_type_test: "Test"
