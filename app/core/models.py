@@ -303,6 +303,7 @@ class TestCase:
     scenario_id: str = ""
     source_document_id: str = ""  # Document ID for traceability and isolation
     title: str = ""
+    description: str = ""  # One sentence explaining what this test validates
     preconditions: List[str] = field(default_factory=list)
     test_steps: List[TestStep] = field(default_factory=list)
     expected_results: List[str] = field(default_factory=list)
@@ -324,6 +325,7 @@ class TestCase:
             'scenario_id': self.scenario_id,
             'source_document_id': self.source_document_id,
             'title': self.title,
+            'description': self.description,
             'preconditions': self.preconditions,
             'test_steps': [step.to_dict() for step in self.test_steps],
             'expected_results': self.expected_results,

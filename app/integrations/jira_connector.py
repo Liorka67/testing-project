@@ -135,13 +135,12 @@ class JiraConnector(BaseConnector):
                 'project': {'key': self.config.project_key},
                 'summary': scenario.name,
                 'description': scenario.description or f"Generated test scenario: {scenario.name}",
-                'issuetype': {'name': 'Test'},
+                'issuetype': {'name': getattr(self.config, 'issue_type', 'Task')},
                 'labels': [
                     'matrix-generated',
                     'test-scenario',
                     f'chapter-{scenario.chapter_id[:8]}' if scenario.chapter_id else 'no-chapter'
-                ],
-                'customfield_10000': scenario.id  # Store internal ID for traceability
+                ]
             }
         }
     
@@ -181,14 +180,12 @@ class JiraConnector(BaseConnector):
                 'project': {'key': self.config.project_key},
                 'summary': test_case.title,
                 'description': '\n'.join(description_parts),
-                'issuetype': {'name': 'Test'},
+                'issuetype': {'name': getattr(self.config, 'issue_type', 'Task')},
                 'labels': [
                     'matrix-generated',
                     'test-case',
                     f'scenario-{test_case.scenario_id[:8]}' if test_case.scenario_id else 'no-scenario'
-                ],
-                'customfield_10000': test_case.id,  # Store internal ID
-                'customfield_10001': test_case.scenario_id  # Link to scenario
+                ]
             }
         }
     
@@ -196,8 +193,7 @@ class JiraConnector(BaseConnector):
         """
         Export test scenarios to Jira as Test issues.
         
-        For MVP: Validates connection and prepares payload mapping.
-        Full implementation would create actual Jira issues.
+        Creates actual Jira issues via the REST API for each scenario.
         """
         try:
             # Validate connection first
@@ -209,7 +205,6 @@ class JiraConnector(BaseConnector):
                     failed_count=len(scenarios)
                 )
             
-            # For MVP: Prepare payloads without actual export
             exported_count = 0
             failed_count = 0
             external_ids = []
@@ -218,10 +213,29 @@ class JiraConnector(BaseConnector):
             for scenario in scenarios:
                 try:
                     payload = self.map_test_scenario(scenario)
-                    # MVP: Simulate successful export
-                    external_ids.append(f"JIRA-TEST-{scenario.id[:8]}")
-                    exported_count += 1
-                    logger.info(f"Prepared Jira payload for scenario: {scenario.name}")
+                    auth = HTTPBasicAuth(self.config.username, self.config.password)
+                    create_url = f"{self.config.url.rstrip('/')}/rest/api/2/issue"
+                    response = requests.post(
+                        create_url,
+                        json=payload,
+                        auth=auth,
+                        headers={"Content-Type": "application/json"},
+                        timeout=30
+                    )
+                    if response.status_code in (200, 201):
+                        issue_key = response.json().get('key', f"JIRA-TEST-{scenario.id[:8]}")
+                        external_ids.append(issue_key)
+                        exported_count += 1
+                        logger.info(f"Created Jira issue {issue_key} for scenario: {scenario.name}")
+                    else:
+                        failed_count += 1
+                        try:
+                            response_json = response.json()
+                            error_msg = response_json.get('errorMessages', []) or list(response_json.get('errors', {}).values()) or [response.text]
+                        except Exception:
+                            error_msg = [response.text]
+                        errors.append(f"Scenario '{scenario.name}': {error_msg}")
+                        logger.error(f"Failed to create Jira issue: {response.status_code} - {response.text}")
                     
                 except Exception as e:
                     failed_count += 1
@@ -230,7 +244,7 @@ class JiraConnector(BaseConnector):
             
             return ExportResult(
                 success=exported_count > 0,
-                message=f"Prepared {exported_count} scenarios for Jira export",
+                message=f"Exported {exported_count} scenarios to Jira",
                 exported_count=exported_count,
                 failed_count=failed_count,
                 external_ids=external_ids,
@@ -249,8 +263,7 @@ class JiraConnector(BaseConnector):
         """
         Export test cases to Jira as Test issues.
         
-        For MVP: Validates connection and prepares payload mapping.
-        Full implementation would create actual Jira issues.
+        Creates actual Jira issues via the REST API for each test case.
         """
         try:
             # Validate connection first
@@ -262,7 +275,6 @@ class JiraConnector(BaseConnector):
                     failed_count=len(test_cases)
                 )
             
-            # For MVP: Prepare payloads without actual export
             exported_count = 0
             failed_count = 0
             external_ids = []
@@ -271,10 +283,29 @@ class JiraConnector(BaseConnector):
             for test_case in test_cases:
                 try:
                     payload = self.map_test_case(test_case)
-                    # MVP: Simulate successful export
-                    external_ids.append(f"JIRA-TC-{test_case.id[:8]}")
-                    exported_count += 1
-                    logger.info(f"Prepared Jira payload for test case: {test_case.title}")
+                    auth = HTTPBasicAuth(self.config.username, self.config.password)
+                    create_url = f"{self.config.url.rstrip('/')}/rest/api/2/issue"
+                    response = requests.post(
+                        create_url,
+                        json=payload,
+                        auth=auth,
+                        headers={"Content-Type": "application/json"},
+                        timeout=30
+                    )
+                    if response.status_code in (200, 201):
+                        issue_key = response.json().get('key', f"JIRA-TC-{test_case.id[:8]}")
+                        external_ids.append(issue_key)
+                        exported_count += 1
+                        logger.info(f"Created Jira issue {issue_key} for test case: {test_case.title}")
+                    else:
+                        failed_count += 1
+                        try:
+                            response_json = response.json()
+                            error_msg = response_json.get('errorMessages', []) or list(response_json.get('errors', {}).values()) or [response.text]
+                        except Exception:
+                            error_msg = [response.text]
+                        errors.append(f"Test case '{test_case.title}': {error_msg}")
+                        logger.error(f"Failed to create Jira issue: {response.status_code} - {response.text}")
                     
                 except Exception as e:
                     failed_count += 1
@@ -283,7 +314,7 @@ class JiraConnector(BaseConnector):
             
             return ExportResult(
                 success=exported_count > 0,
-                message=f"Prepared {exported_count} test cases for Jira export",
+                message=f"Exported {exported_count} test cases to Jira",
                 exported_count=exported_count,
                 failed_count=failed_count,
                 external_ids=external_ids,

@@ -81,18 +81,22 @@ class ScenarioGenerator:
         self,
         chapter: Chapter,
         num_scenarios: Optional[int] = None,
-        language_mode: Optional[LanguageMode] = None
+        language_mode: Optional[LanguageMode] = None,
+        test_types: Optional[List[str]] = None,
+        images: Optional[List[str]] = None
     ) -> List[TestScenario]:
         """
-        CRITICAL PERFORMANCE: Generate scenarios with EXACTLY ONE API call.
+        Generate scenarios with one API call per test type.
 
-        NO flow extraction, NO node classification, NO multi-pass generation.
-        Single optimized API call with summarized content and fixed max_tokens.
+        If multiple test types are selected, generates num_scenarios for EACH type
+        separately, resulting in num_scenarios × len(test_types) total scenarios.
 
         Args:
             chapter: Chapter to generate scenarios for.
-            num_scenarios: Number of scenarios to generate. If None, uses min_scenarios.
+            num_scenarios: Number of scenarios per test type. If None, uses min_scenarios.
             language_mode: Override language mode for this generation.
+            test_types: List of test type keys to generate (e.g. ['functional', 'permissions', 'ui']).
+            images: Optional list of base64-encoded images from the document.
 
         Returns:
             List of TestScenario objects.
@@ -101,7 +105,7 @@ class ScenarioGenerator:
             ValueError: If chapter content is empty.
         """
         logger.warning("=" * 80)
-        logger.warning("GENERATE_SCENARIOS CALLED - OPTIMIZED SINGLE API CALL")
+        logger.warning("GENERATE_SCENARIOS CALLED")
         logger.warning("=" * 80)
 
         if not chapter.content or not chapter.content.strip():
@@ -115,94 +119,129 @@ class ScenarioGenerator:
         detected_language = self._detect_language(chapter.content, lang_mode)
         lang_code = "he" if detected_language == "hebrew" else "en"
 
-        logger.warning(f"Generating {count} scenarios for chapter: {chapter.name}")
+        # Normalize test_types
+        if not test_types:
+            test_types = ['functional']
 
-        # ===== OPTIMIZED: SINGLE API CALL ONLY =====
+        total_expected = count * len(test_types)
+        logger.warning(f"Generating {count} scenarios × {len(test_types)} types = {total_expected} total for chapter: {chapter.name}")
+        if images:
+            logger.info(f"📷 {len(images)} document images available for multimodal generation")
 
-        # Step 1: Prepare content (limit to 2000 chars max)
+        # Prepare content once (shared across all type calls)
         content_to_send = self._prepare_content(chapter.content)
         logger.info(f"Content prepared: {len(content_to_send)} chars (original: {len(chapter.content)} chars)")
 
-        # Step 2: Calculate max_tokens based on scenario count
-        # Rough estimate: ~150 chars per scenario in JSON format
-        base_tokens = 500
-        per_scenario_tokens = 30
-        max_tokens = base_tokens + (count * per_scenario_tokens)
-        logger.info(f"Max tokens set to {max_tokens} for {count} scenarios")
+        # Generate scenarios for each test type separately
+        all_scenarios = []
 
-        # Step 3: Single API call for generation with SENIOR QA approach
+        for test_type in test_types:
+            logger.warning(f"🔄 Generating {count} scenarios for type: {test_type}")
+
+            type_scenarios = self._generate_for_single_type(
+                chapter=chapter,
+                count=count,
+                content_to_send=content_to_send,
+                lang_code=lang_code,
+                detected_language=detected_language,
+                test_type=test_type,
+                images=images
+            )
+
+            # Tag each scenario with its test_type
+            for scenario in type_scenarios:
+                scenario.metadata['test_type'] = test_type
+
+            all_scenarios.extend(type_scenarios)
+            logger.warning(f"✅ Type '{test_type}': generated {len(type_scenarios)} scenarios")
+
+        logger.warning("=" * 80)
+        logger.warning(f"TOTAL GENERATED: {len(all_scenarios)} scenarios (expected {total_expected})")
+        logger.warning("=" * 80)
+
+        return all_scenarios
+
+    def _generate_for_single_type(
+        self,
+        chapter: Chapter,
+        count: int,
+        content_to_send: str,
+        lang_code: str,
+        detected_language: str,
+        test_type: str,
+        images: Optional[List[str]] = None
+    ) -> List[TestScenario]:
+        """
+        Generate scenarios for a single test type via one API call.
+
+        Args:
+            chapter: Chapter to generate scenarios for.
+            count: Number of scenarios to generate.
+            content_to_send: Prepared chapter content.
+            lang_code: Language code ('he' or 'en').
+            detected_language: Detected language string.
+            test_type: Single test type key.
+            images: Optional list of base64-encoded images from the document.
+
+        Returns:
+            List of TestScenario objects for this type.
+        """
+        # Calculate max_tokens for this batch
+        base_tokens = 1500
+        per_scenario_tokens = 300
+        max_tokens = max(3000, base_tokens + (count * per_scenario_tokens))
+
         try:
-            # CRITICAL FIX: Use language-specific FULL PROMPT STRUCTURE
-            # When language == Hebrew, ENTIRE prompt is Hebrew (not just instructions)
-            # When language == English, ENTIRE prompt is English
-            # This ensures LLM thinks in that language, not translates
+            # Build prompt for this specific test type
             if lang_code == "he":
-                logger.warning("🔤 [HEBREW MODE] Using FULL Hebrew prompt structure")
-                system_prompt, prompt = build_hebrew_scenario_prompt(count, content_to_send)
+                system_prompt, prompt = build_hebrew_scenario_prompt(count, content_to_send, test_types=[test_type])
             else:
-                logger.warning("🔤 [ENGLISH MODE] Using FULL English prompt structure")
-                system_prompt, prompt = build_english_scenario_prompt(count, content_to_send)
+                system_prompt, prompt = build_english_scenario_prompt(count, content_to_send, test_types=[test_type])
 
-            logger.warning("🚀 SINGLE API CALL - GENERATING SCENARIOS")
+            # Log the prompt
+            logger.warning(f"📋 [TYPE: {test_type}] Prompt length: system={len(system_prompt)}, user={len(prompt)}")
+            logger.warning(f"📋 [TYPE: {test_type}] max_tokens={max_tokens}")
+
+            # API call (with images if available)
             response = self.ai_connector.generate_completion(
                 prompt,
                 system_prompt=system_prompt,
-                max_tokens=max_tokens
+                max_tokens=max_tokens,
+                images=images
             )
             logger.warning(f"API CALL COUNT: {self.ai_connector._api_call_count}")
 
-            # DEBUG: Verify JSON output and log at all stages
+            # Verify JSON
             try:
-                parsed_json, is_valid = verify_json_output(response, "scenario_generation")
-                logger.warning(f"🔴 [DEBUG] JSON verification result: is_valid={is_valid}")
+                parsed_json, is_valid = verify_json_output(response, f"scenario_generation_{test_type}")
+                logger.warning(f"🔴 [DEBUG] JSON verification for {test_type}: is_valid={is_valid}")
             except ValueError as json_error:
-                logger.error(f"🔴 [CRITICAL] JSON validation failed: {json_error}")
+                logger.error(f"🔴 [CRITICAL] JSON validation failed for {test_type}: {json_error}")
                 raise
 
-            # Parse and return scenarios
+            # Parse scenarios
             scenarios = self._parse_and_create_scenarios(response, chapter, "optimized")
 
-            # AUTO-FIX language for Hebrew mode (guarantee 100% Hebrew output)
-            if detected_language == "hebrew":
-                logger.warning("🔧 [AUTO-FIX] Applying language healing to ensure 100% Hebrew output...")
+            # AUTO-FIX language for Hebrew mode
+            if detected_language == "hebrew" and scenarios:
                 scenarios, healing_summary = heal_scenario_list(scenarios, self.ai_connector, lang_code)
-                logger.warning(f"🔧 [AUTO-FIX] Healing complete: {healing_summary['healed_count']} scenarios fixed")
+                if healing_summary['healed_count'] > 0:
+                    logger.warning(f"🔧 [AUTO-FIX] Healed {healing_summary['healed_count']} scenarios for type {test_type}")
 
-                # CRITICAL: Verify no mixed language output
-                contamination_check = sum(
-                    1 for s in scenarios
-                    if detect_english_words(f"{s.name} {s.description}", language="he")[0]
-                )
-                if contamination_check > 0:
-                    logger.error(f"⚠️ [CRITICAL] {contamination_check} scenarios still have English contamination!")
-                else:
-                    logger.warning("✅ [SUCCESS] All scenarios are 100% Hebrew - guaranteed!")
-
-            logger.warning("=" * 80)
-            logger.warning(f"REQUESTED: {count} scenarios")
-            logger.warning(f"RECEIVED: {len(scenarios)} scenarios")
-
+            # Ensure we have the requested count
             if not scenarios:
-                logger.error("No scenarios generated, falling back to template")
+                logger.error(f"No scenarios generated for type {test_type}, using fallback")
                 scenarios = self._create_fallback_scenarios(chapter, count, lang_code)
             elif len(scenarios) < count:
-                # CRITICAL: Guarantee exact count - generate missing scenarios
                 missing = count - len(scenarios)
-                logger.warning(f"⚠️ DEFICIT: Generated {len(scenarios)}, need {missing} more")
-
+                logger.warning(f"⚠️ Type {test_type}: got {len(scenarios)}, need {missing} more")
                 fallback = self._create_fallback_scenarios(chapter, missing, lang_code)
                 scenarios.extend(fallback)
-                logger.warning(f"Added {missing} fallback scenarios")
 
-            logger.warning(f"FINAL: {len(scenarios)} scenarios")
-            logger.warning("=" * 80)
-
-            return scenarios
+            return scenarios[:count]  # Trim to exact count
 
         except Exception as e:
-            logger.error(f"Generation failed: {e}")
-            logger.error("Creating fallback scenarios...")
-            lang_code = "he" if self._detect_language(chapter.content, self.language_mode) == "hebrew" else "en"
+            logger.error(f"Generation failed for type {test_type}: {e}")
             return self._create_fallback_scenarios(chapter, count, lang_code)
     
     def export_node_classification(
@@ -283,30 +322,53 @@ class ScenarioGenerator:
             logger.error("Detected English language (default)")
             return "english"
 
-    def _prepare_content(self, content: str, max_chars: int = 2000) -> str:
+    def _prepare_content(self, content: str, max_chars: int = 6000) -> str:
         """
-        CRITICAL PERFORMANCE: Prepare content for API call.
+        Prepare chapter content for the AI prompt.
 
-        Limits content to max_chars. If longer, keeps first 80% and last 20%.
+        Extracts the most meaningful parts of the document:
+        - If content fits within max_chars, use it all.
+        - If longer, extract three sections: beginning (intro/structure),
+          middle (core requirements), and end (business rules/edge cases).
 
         Args:
             content: Full chapter content.
-            max_chars: Maximum characters to send (default 2000).
+            max_chars: Maximum characters to send (default 6000).
 
         Returns:
-            Prepared content (limited to max_chars).
+            Prepared content string.
         """
         if len(content) <= max_chars:
+            logger.info(f"📄 [CONTENT] Sending full content: {len(content)} chars")
             return content.strip()
 
-        # Keep first 80% and last 20% for context
-        cutoff_point = int(max_chars * 0.8)
-        remaining = max_chars - cutoff_point
+        # Extract three meaningful sections: beginning + middle + end
+        section_size = max_chars // 3  # ~2000 chars each
 
-        beginning = content[:cutoff_point]
-        ending = content[-remaining:]
+        # Beginning: document intro, structure, definitions
+        beginning = content[:section_size]
 
-        prepared = f"{beginning}\n...[CONTENT TRUNCATED]...\n{ending}"
+        # Middle: core requirements and flows
+        mid_start = (len(content) - section_size) // 2
+        middle = content[mid_start:mid_start + section_size]
+
+        # End: business rules, edge cases, constraints
+        ending = content[-section_size:]
+
+        prepared = (
+            f"{beginning}\n"
+            f"...[CONTENT SECTION BREAK - MIDDLE SECTION]...\n"
+            f"{middle}\n"
+            f"...[CONTENT SECTION BREAK - FINAL SECTION]...\n"
+            f"{ending}"
+        )
+
+        final_length = len(prepared)
+        logger.info(
+            f"📄 [CONTENT] Document too long ({len(content)} chars). "
+            f"Extracted 3 sections of ~{section_size} chars each. "
+            f"Sending {final_length} chars to AI."
+        )
         return prepared.strip()
 
     def _create_fallback_scenarios(self, chapter: Chapter, count: int, lang_code: str = "en") -> List[TestScenario]:

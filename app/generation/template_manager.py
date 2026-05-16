@@ -33,11 +33,19 @@ TASK: Write exactly ONE detailed test case for the scenario above.
 MANDATORY OUTPUT FORMAT - Return ONLY this JSON, nothing else:
 [{{
   "title": "concise test case title (5-12 words)",
+  "description": "one sentence explaining what this test validates and why it's important",
+  "preconditions": ["מסך התחלה: [screen name]", "prerequisite 2", "prerequisite 3"],
   "steps": [{{
     "action": "precise user or system action (10-25 words)",
     "expected": "specific verifiable system response with state change (15-35 words)"
   }}]
 }}]
+
+PRECONDITIONS RULES:
+- First precondition MUST be "מסך התחלה: [name of the screen where the test starts]"
+- Include required user role/permissions (e.g. "משתמש מחובר כמנהל נפה")
+- Include required system state (e.g. "קיים סידור עבודה לשבוע", "קיימות הגדרות במסך הגדרות אגפיות")
+- Include required test data (e.g. "קיים פקח עם מכסת שעות נוספות מלאה")
 
 SENIOR QA STANDARDS - each test case MUST:
 1. Have 4-8 steps that tell a complete business story

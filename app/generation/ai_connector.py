@@ -147,7 +147,8 @@ class AIServiceConnector:
         prompt: str,
         temperature: Optional[float] = None,
         max_tokens: Optional[int] = None,
-        system_prompt: Optional[str] = None
+        system_prompt: Optional[str] = None,
+        images: Optional[List[str]] = None
     ) -> str:
         """
         Generate completion from Anthropic Claude with retry logic.
@@ -157,6 +158,7 @@ class AIServiceConnector:
             temperature: Override default temperature.
             max_tokens: Override default max tokens.
             system_prompt: Optional system prompt (defaults to generic QA expert).
+            images: Optional list of base64-encoded images for multimodal requests.
 
         Returns:
             Generated completion text.
@@ -171,7 +173,13 @@ class AIServiceConnector:
         temp = temperature if temperature is not None else self.temperature
         tokens = max_tokens if max_tokens is not None else self.max_tokens
 
-        logger.info(f"Generating completion: temp={temp}, max_tokens={tokens}")
+        # Limit images to max 3 to control token usage
+        images_to_send = images[:3] if images else None
+
+        if images_to_send:
+            logger.info(f"Generating multimodal completion: temp={temp}, max_tokens={tokens}, images={len(images_to_send)}")
+        else:
+            logger.info(f"Generating completion: temp={temp}, max_tokens={tokens}")
 
         last_error = None
 
@@ -179,8 +187,11 @@ class AIServiceConnector:
             try:
                 logger.debug(f"Attempt {attempt + 1}/{self.retry_attempts + 1}")
 
-                # Call Anthropic API
-                response = self._call_api(prompt, temp, tokens, system_prompt)
+                # Call Anthropic API (multimodal if images provided)
+                if images_to_send:
+                    response = self._call_api_multimodal(prompt, images_to_send, temp, tokens, system_prompt)
+                else:
+                    response = self._call_api(prompt, temp, tokens, system_prompt)
 
                 logger.info("Completion generated successfully")
                 return response

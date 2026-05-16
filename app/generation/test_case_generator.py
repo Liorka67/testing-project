@@ -233,6 +233,16 @@ class TestCaseGenerator:
                     )
         
         logger.info(f"Generated test case: {test_case.title}")
+        
+        # Copy test_type from scenario metadata to test case metadata
+        if hasattr(scenario, 'metadata') and isinstance(scenario.metadata, dict):
+            test_type = scenario.metadata.get('test_type')
+            if test_type:
+                if not hasattr(test_case, 'metadata') or test_case.metadata is None:
+                    test_case.metadata = {}
+                test_case.metadata['test_type'] = test_type
+                logger.debug(f"Tagged test case with test_type='{test_type}' from scenario")
+        
         return test_case
     
     def generate_batch(
@@ -462,6 +472,12 @@ class TestCaseGenerator:
     def _build_language_instruction(self, language: str) -> str:
         if language == "hebrew":
             return """LANGUAGE REQUIREMENT - CRITICAL: Every single word in your JSON output MUST be in Hebrew. This includes: title, all action fields, all expected fields. Do NOT use any English words except for technical terms that have no Hebrew equivalent (like API, ID). Do NOT use the term DDL - replace it with רשימה נפתחת.
+
+PRECONDITIONS REQUIREMENT - CRITICAL:
+תנאי קדם חייבים לכלול:
+- 'מסך התחלה: XXX' - המסך שממנו מתחילה הבדיקה (תמיד כתנאי ראשון)
+- נתוני בדיקה נדרשים: משתמש עם הרשאות X, רשומה קיימת עם ערכים Y, הגדרות מערכת Z
+- דוגמה: "מסך התחלה: מסך סידור עבודה שבועי", "משתמש מחובר כמנהל נפה", "קיימות הגדרות במסך הגדרות אגפיות", "קיים סידור לשבוע"
 
 HEBREW QUALITY EXAMPLES:
 action: "מנהל נפה פותח את מסך סידור העבודה השבועי ובוחר את השבוע הרצוי מהרשימה"
@@ -1435,6 +1451,18 @@ FORBIDDEN in expected results: "Action completed", "Operation successful", "Proc
         if not title:
             raise ValueError("Test case title is missing or empty")
 
+        # Extract description (optional)
+        description = test_case_data.get('description', '').strip()
+
+        # Extract preconditions (optional)
+        preconditions_data = test_case_data.get('preconditions', [])
+        if isinstance(preconditions_data, list):
+            preconditions = [str(p).strip() for p in preconditions_data if p and str(p).strip()]
+        elif isinstance(preconditions_data, str):
+            preconditions = [preconditions_data.strip()] if preconditions_data.strip() else []
+        else:
+            preconditions = []
+
         # Extract steps (required)
         steps_data = test_case_data.get('steps', [])
         if not isinstance(steps_data, list):
@@ -1472,7 +1500,8 @@ FORBIDDEN in expected results: "Action completed", "Operation successful", "Proc
             chapter_id=chapter_id,
             scenario_id=scenario_id,
             title=title,
-            preconditions=[],
+            description=description,
+            preconditions=preconditions,
             test_steps=test_steps,
             expected_results=[],
             source_nodes=[],

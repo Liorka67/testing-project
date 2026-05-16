@@ -258,7 +258,9 @@ def main():
                 logger.warning(f"Failed to restore from persistence during phase transition: {e}")
 
     # Route to appropriate phase
-    if st.session_state.current_phase == 1:
+    if st.session_state.current_phase == 1 and not st.session_state.chapters and not st.session_state.parsed_document and not st.session_state.get('show_upload', False):
+        display_home_page()
+    elif st.session_state.current_phase == 1:
         phase1_document_upload()
     elif st.session_state.current_phase == 2:
         phase2_scenario_generation()
@@ -266,6 +268,68 @@ def main():
         phase3_test_case_generation()
     elif st.session_state.current_phase == 4:
         phase4_project_coverage()
+
+
+def display_home_page():
+    """Display professional Hebrew landing page when no project is loaded."""
+    # Header
+    st.markdown("# 🤖 מערכת יצירת תסריטי בדיקות AI")
+    st.markdown("### בודק בכיר AI-Powered - מהמסמך לתסריט בלחיצה אחת")
+    st.divider()
+
+    # Three phases cards
+    st.markdown("## 🔄 שלושת שלבי העבודה")
+    col1, col2, col3 = st.columns(3)
+    with col1:
+        st.info("**📄 שלב 1 - העלאת מסמך**\n\nהעלה מסמך דרישות (Word/PDF). המערכת מחלקת אוטומטית לפרקים ומנתחת את התוכן כולל תמונות ו-screenshots.")
+    with col2:
+        st.info("**🎯 שלב 2 - יצירת תרחישים**\n\nבחר סוג בדיקות ושפה. המערכת מייצרת תרחישים עם דירוג סיכון (RISK) והמלצה לכמות תסריטים.")
+    with col3:
+        st.info("**✅ שלב 3 - יצירת תסריטים**\n\nהמערכת מייצרת תסריטי בדיקה ברמת Senior QA עם Pre-conditions, שלבים מפורטים ותוצאות צפויות.")
+
+    st.divider()
+
+    # Test types card
+    st.markdown("## 🧪 סוגי בדיקות נתמכים")
+    cols = st.columns(3)
+    test_types_info = [
+        ("⚙️", "בדיקות פונקציונליות", "בדיקת לוגיקה עסקית, תהליכים ו-validations"),
+        ("👥", "בדיקות משתמשים והרשאות", "בדיקת הרשאות לפי תפקיד וגישה למסכים"),
+        ("🖥️", "בדיקות UI", "בדיקת ממשק, כפתורים, טפסים ומשוב חזותי"),
+        ("♿", "בדיקות נגישות", "בדיקת WCAG, ניווט מקלדת וקוראי מסך"),
+        ("⚡", "בדיקות עומסים", "בדיקת ביצועים, משתמשים במקביל וגבולות מערכת"),
+        ("🔄", "בדיקות End2End", "תהליכים מקצה לקצה על פני מסכים מרובים"),
+    ]
+    for i, (icon, title, desc) in enumerate(test_types_info):
+        with cols[i % 3]:
+            st.success(f"**{icon} {title}**\n\n{desc}")
+
+    st.divider()
+
+    # Export and integrations
+    st.markdown("## 📤 ייצוא ואינטגרציות")
+    col1, col2 = st.columns(2)
+    with col1:
+        st.warning("**📊 ייצוא קבצים**\n\n- Excel מעוצב לפי סוגי בדיקות\n- CSV לעיבוד נתונים\n- JSON לאינטגרציות\n- מחולק אוטומטית לפי סוג בדיקה")
+    with col2:
+        st.warning("**🔗 אינטגרציות**\n\n- Jira - יצירת Issues אוטומטית\n- TFS/Azure DevOps\n- ייצוא ישיר לכלי ניהול בדיקות")
+
+    st.divider()
+
+    # Coverage and Senior QA
+    col1, col2 = st.columns(2)
+    with col1:
+        st.error("**📈 ניתוח Coverage**\n\nהמערכת מחשבת כיסוי בדיקות לפי פרקים ומציגה המלצות לפערים. Dashboard מרכזי מציג סטטוס כלל הפרויקט.")
+    with col2:
+        st.error("**🎓 רמת Senior QA**\n\nהמערכת מנוחה לחשוב כבודק בכיר:\n- בדיקות גבולות ומקרי קצה\n- ניתוח אילוצים עסקיים\n- Pre-conditions עם Test Data מפורט\n- מסך התחלה בכל תסריט")
+
+    st.divider()
+    st.markdown("### 🚀 התחל עכשיו - העלה מסמך דרישות בסרגל הצד")
+
+    # Upload button to transition to Phase 1
+    if st.button("📄 העלה מסמך דרישות", type="primary"):
+        st.session_state.show_upload = True
+        st.rerun()
 
 
 def _restore_project_from_persistence():
@@ -686,6 +750,29 @@ def phase2_scenario_generation():
             help="Output language for scenarios"
         )
     
+    # Test type multi-select
+    st.markdown("**סוגי בדיקות**")
+    test_type_options = {
+        "בדיקות פונקציונליות": "functional",
+        "בדיקות משתמשים והרשאות": "permissions",
+        "בדיקות UI": "ui",
+        "בדיקות נגישות": "accessibility",
+        "בדיקות עומסים": "load",
+        "בדיקות End2End": "e2e"
+    }
+    selected_types = st.multiselect(
+        "בחר סוגי בדיקות",
+        options=list(test_type_options.keys()),
+        default=["בדיקות פונקציונליות"]
+    )
+    st.session_state.selected_test_types = [test_type_options[t] for t in selected_types]
+
+    # Show expected total scenarios
+    num_types = len(st.session_state.selected_test_types)
+    if num_types > 1:
+        total_expected = num_scenarios * num_types
+        st.info(f"💡 יוצר {total_expected} תסריטים ({num_scenarios} לכל סוג בדיקה × {num_types} סוגים)")
+
     if st.button("🚀 Generate Scenarios", type="primary"):
         try:
             # Check AI consent
@@ -790,9 +877,16 @@ def phase2_scenario_generation():
                 status_text.text("Analyzing document structure...")
                 logger.info(f"Starting scenario generation for chapter: {selected_chapter.name}")
 
+                # Get images from parsed document for multimodal generation
+                doc_images = []
+                if hasattr(st.session_state.get('parsed_document'), 'images'):
+                    doc_images = st.session_state.parsed_document.images or []
+
                 scenarios = scenario_gen.generate_scenarios(
                     selected_chapter,
-                    num_scenarios=num_scenarios
+                    num_scenarios=num_scenarios,
+                    test_types=st.session_state.get('selected_test_types', ['functional']),
+                    images=doc_images
                 )
 
                 progress_bar.progress(90)
@@ -1079,7 +1173,8 @@ def phase2_scenario_generation():
 
                                 scenarios = scenario_gen.generate_scenarios(
                                     chapter,
-                                    num_scenarios=num_scenarios
+                                    num_scenarios=num_scenarios,
+                                    images=st.session_state.parsed_document.images if hasattr(st.session_state.get('parsed_document'), 'images') else []
                                 )
 
                                 # Set document traceability
@@ -1260,54 +1355,90 @@ def display_scenario_editor(chapter: Chapter, scenarios: List[TestScenario]):
         scenario_coverage = scenario_coverage_analyzer.analyze_coverage(scenarios, chapter)
 
         st.markdown("---")
+        st.markdown("---")
         st.markdown("### 📋 Test Coverage by Type")
-
+        
+        # FIXED: Use new category-based structure instead of old flow/validation/edge structure
+        # Count scenarios by category
+        category_counts = {}
+        for scenario in scenarios:
+            category = scenario.category or "FUNCTIONAL"
+            if category not in category_counts:
+                category_counts[category] = 0
+            category_counts[category] += 1
+        
+        total = len(scenarios)
+        
+        # Map categories to coverage display
         coverage_col1, coverage_col2, coverage_col3 = st.columns(3)
-
+        
         with coverage_col1:
             st.subheader("🔄 Flows Covered")
-            flows_coverage = scenario_coverage["overall_coverage"]["flows_percent"]
-            st.metric("Coverage", f"{flows_coverage:.0f}%")
-
-            flow_details = scenario_coverage["flows_coverage"]
-            for flow_type in ["happy_path", "alternative", "error_handling"]:
-                info = flow_details.get(flow_type, {})
-                if info.get("covered"):
-                    st.write(f"✅ {flow_type.title()}: {info.get('count', 0)} scenarios")
-                else:
-                    st.write(f"❌ {flow_type.title()}: Not covered")
-
+            # FUNCTIONAL = Happy Path
+            happy_count = category_counts.get("FUNCTIONAL", 0)
+            happy_percent = (happy_count / total * 100) if total > 0 else 0
+            st.metric("Coverage", f"{happy_percent:.0f}%")
+            
+            if happy_count > 0:
+                st.write(f"✅ Happy Path: {happy_count} scenarios")
+            else:
+                st.write(f"❌ Happy Path: Not covered")
+            
+            # NEGATIVE = Error Handling
+            error_count = category_counts.get("NEGATIVE", 0)
+            if error_count > 0:
+                st.write(f"✅ Error Handling: {error_count} scenarios")
+            else:
+                st.write(f"❌ Error Handling: Not covered")
+        
         with coverage_col2:
             st.subheader("✔️ Validations Covered")
-            validations_coverage = scenario_coverage["overall_coverage"]["validations_percent"]
-            st.metric("Coverage", f"{validations_coverage:.0f}%")
-
-            val_details = scenario_coverage["validations_coverage"]
-            for val_type in ["field_validation", "business_rules"]:
-                info = val_details.get(val_type, {})
-                if info.get("covered"):
-                    st.write(f"✅ {val_type.title()}: {info.get('count', 0)} scenarios")
-                else:
-                    st.write(f"❌ {val_type.title()}: Not covered")
-
+            # BUSINESS_RULE = Business Rules Validation
+            business_count = category_counts.get("BUSINESS_RULE", 0)
+            business_percent = (business_count / total * 100) if total > 0 else 0
+            st.metric("Coverage", f"{business_percent:.0f}%")
+            
+            if business_count > 0:
+                st.write(f"✅ Business Rules: {business_count} scenarios")
+            else:
+                st.write(f"❌ Business Rules: Not covered")
+        
         with coverage_col3:
             st.subheader("🎯 Edge Cases Covered")
-            edge_coverage = scenario_coverage["overall_coverage"]["edge_cases_percent"]
-            st.metric("Coverage", f"{edge_coverage:.0f}%")
-
-            edge_details = scenario_coverage["edge_cases_coverage"]
-            for edge_type in ["boundary", "rare_cases"]:
-                info = edge_details.get(edge_type, {})
-                if info.get("covered"):
-                    st.write(f"✅ {edge_type.title()}: {info.get('count', 0)} scenarios")
-                else:
-                    st.write(f"❌ {edge_type.title()}: Not covered")
-
-        # Overall coverage score
+            # EDGE_CASE = Boundary Conditions
+            edge_count = category_counts.get("EDGE_CASE", 0)
+            edge_percent = (edge_count / total * 100) if total > 0 else 0
+            st.metric("Coverage", f"{edge_percent:.0f}%")
+            
+            if edge_count > 0:
+                st.write(f"✅ Edge Cases: {edge_count} scenarios")
+            else:
+                st.write(f"❌ Edge Cases: Not covered")
+        
+        # Overall coverage score - count covered categories
+        covered_categories = sum(1 for count in category_counts.values() if count > 0)
+        total_categories = 4  # FUNCTIONAL, BUSINESS_RULE, NEGATIVE, EDGE_CASE
+        overall_score = (covered_categories / total_categories) * 100
+        
         st.markdown("---")
-        overall_score = scenario_coverage["coverage_score"]
         score_color = "🟢" if overall_score >= 75 else "🟡" if overall_score >= 50 else "🔴"
         st.markdown(f"### {score_color} Overall Coverage Score: {overall_score:.0f}%")
+        
+        # Show missing categories
+        missing_categories = []
+        if category_counts.get("FUNCTIONAL", 0) == 0:
+            missing_categories.append("Happy Path / Functional Scenarios")
+        if category_counts.get("BUSINESS_RULE", 0) == 0:
+            missing_categories.append("Business Rule Validation Scenarios")
+        if category_counts.get("NEGATIVE", 0) == 0:
+            missing_categories.append("Error Handling / Negative Scenarios")
+        if category_counts.get("EDGE_CASE", 0) == 0:
+            missing_categories.append("Edge Case / Boundary Scenarios")
+        
+        if missing_categories:
+            with st.expander("⚠️ Missing Coverage Areas"):
+                for missing in missing_categories:
+                    st.write(f"• {missing}")
 
         if scenario_coverage["missing_areas"]:
             with st.expander("⚠️ Missing Coverage Areas"):
@@ -1686,174 +1817,196 @@ def display_test_cases(chapter: Chapter, scenarios: List[TestScenario], language
             # Translation MUST be applied RIGHT HERE, RIGHT NOW
             # EVERY test case MUST be fully translated before rendering
             if language_mode == "hebrew" and test_cases:
-                try:
-                    ai_connector = AIServiceConnector(config=st.session_state.config)
-                    translator = EnglishToHebrewTranslator(ai_connector)
+                # Check if content is already Hebrew - skip translation if so
+                import re as _re
+                sample_text = ' '.join(
+                    tc.title + ' ' + ' '.join(s.action for s in tc.test_steps)
+                    for tc in test_cases[:3]  # Sample first 3 test cases
+                )
+                hebrew_chars = len(_re.findall(r'[\u0590-\u05FF]', sample_text))
+                total_chars = len(sample_text.replace(' ', ''))
 
-                    translated_test_cases = []
+                if total_chars > 0 and hebrew_chars / total_chars > 0.3:
+                    logger.info(f"✅ Content is already Hebrew ({hebrew_chars}/{total_chars} = {hebrew_chars/total_chars:.0%}) - skipping translation")
+                else:
+                    try:
+                        ai_connector = AIServiceConnector(config=st.session_state.config)
+                        translator = EnglishToHebrewTranslator(ai_connector)
 
-                    for tc_index, tc in enumerate(test_cases):
+                        translated_test_cases = []
+
+                        for tc_index, tc in enumerate(test_cases):
+                            logger.warning(f"\n{'='*80}")
+                            logger.warning(f"[UI-TRANSLATION] Processing test case {tc_index + 1}/{len(test_cases)}: {tc.title[:50]}")
+                            logger.warning(f"{'='*80}")
+
+                            # ===== PASS 1: Initial translation =====
+                            translated_tc, success, details = translator.translate_test_case(tc, ai_connector)
+
+                            if not success:
+                                logger.warning(f"⚠️ [UI-TRANSLATION] PASS 1 FAILED: {details}")
+                                logger.warning(f"[UI-TRANSLATION] Using original test case as fallback")
+                                translated_tc = tc
+                            else:
+                                logger.warning(f"✅ [UI-TRANSLATION] PASS 1 SUCCESS")
+
+                            # ===== PASS 2: Validation + re-translation if needed =====
+                            is_valid, english_words = translator.validate_hebrew_output(translated_tc)
+
+                            if not is_valid:
+                                logger.warning(f"⚠️ [UI-TRANSLATION] VALIDATION FAILED: Found {len(english_words)} English words")
+                                logger.warning(f"[UI-TRANSLATION] English words detected: {english_words[:5]}")
+                                logger.warning(f"[UI-TRANSLATION] Starting PASS 2: Re-translating problematic fields...")
+
+                                # Re-translate each field individually that contains English
+                                re_translate_needed = False
+
+                                # Check title
+                                if translator._detect_english_words(translated_tc.title):
+                                    logger.warning(f"[UI-TRANSLATION] PASS 2: Re-translating title (had English)")
+                                    new_title = translator._translate_text(
+                                        translated_tc.title,
+                                        ai_connector,
+                                        context="title (re-translation)"
+                                    )
+                                    if new_title:
+                                        translated_tc.title = new_title
+                                        re_translate_needed = True
+
+                                # Check each step
+                                for step_idx, step in enumerate(translated_tc.test_steps):
+                                    # Check action
+                                    if translator._detect_english_words(step.action):
+                                        logger.warning(f"[UI-TRANSLATION] PASS 2: Re-translating step {step_idx + 1} action (had English)")
+                                        new_action = translator._translate_text(
+                                            step.action,
+                                            ai_connector,
+                                            context=f"step {step_idx + 1} action (re-translation)"
+                                        )
+                                        if new_action:
+                                            step.action = new_action
+                                            re_translate_needed = True
+
+                                    # Check expected_result
+                                    if translator._detect_english_words(step.expected_result):
+                                        logger.warning(f"[UI-TRANSLATION] PASS 2: Re-translating step {step_idx + 1} expected (had English)")
+                                        new_expected = translator._translate_text(
+                                            step.expected_result,
+                                            ai_connector,
+                                            context=f"step {step_idx + 1} expected (re-translation)"
+                                        )
+                                        if new_expected:
+                                            step.expected_result = new_expected
+                                            re_translate_needed = True
+
+                                if re_translate_needed:
+                                    logger.warning(f"[UI-TRANSLATION] PASS 2: Re-translation complete")
+                                    # Validate again
+                                    is_valid, english_words = translator.validate_hebrew_output(translated_tc)
+                                    if is_valid:
+                                        logger.warning(f"✅ [UI-TRANSLATION] PASS 2 SUCCESS: All fields now Hebrew")
+                                    else:
+                                        logger.warning(f"⚠️ [UI-TRANSLATION] PASS 2: Still has English: {english_words[:3]}")
+                            else:
+                                logger.warning(f"✅ [UI-TRANSLATION] VALIDATION PASSED: Test case is fully Hebrew")
+
+                            translated_test_cases.append(translated_tc)
+
+                            logger.warning(f"[UI-TRANSLATION] Test case {tc_index + 1} ready for display")
+                            logger.warning(f"[UI-TRANSLATION] Title: {translated_tc.title[:50]}")
+                            if translated_tc.test_steps:
+                                logger.warning(f"[UI-TRANSLATION] Step 1 action: {translated_tc.test_steps[0].action[:50]}")
+                            logger.warning(f"{'='*80}\n")
+
+                        # Update session state with translated test cases
+                        test_cases = translated_test_cases
+                        st.session_state.test_cases[scenario.id] = translated_test_cases
+
+                        # CRITICAL: Log completion
                         logger.warning(f"\n{'='*80}")
-                        logger.warning(f"[UI-TRANSLATION] Processing test case {tc_index + 1}/{len(test_cases)}: {tc.title[:50]}")
-                        logger.warning(f"{'='*80}")
-
-                        # ===== PASS 1: Initial translation =====
-                        translated_tc, success, details = translator.translate_test_case(tc, ai_connector)
-
-                        if not success:
-                            logger.warning(f"⚠️ [UI-TRANSLATION] PASS 1 FAILED: {details}")
-                            logger.warning(f"[UI-TRANSLATION] Using original test case as fallback")
-                            translated_tc = tc
-                        else:
-                            logger.warning(f"✅ [UI-TRANSLATION] PASS 1 SUCCESS")
-
-                        # ===== PASS 2: Validation + re-translation if needed =====
-                        is_valid, english_words = translator.validate_hebrew_output(translated_tc)
-
-                        if not is_valid:
-                            logger.warning(f"⚠️ [UI-TRANSLATION] VALIDATION FAILED: Found {len(english_words)} English words")
-                            logger.warning(f"[UI-TRANSLATION] English words detected: {english_words[:5]}")
-                            logger.warning(f"[UI-TRANSLATION] Starting PASS 2: Re-translating problematic fields...")
-
-                            # Re-translate each field individually that contains English
-                            re_translate_needed = False
-
-                            # Check title
-                            if translator._detect_english_words(translated_tc.title):
-                                logger.warning(f"[UI-TRANSLATION] PASS 2: Re-translating title (had English)")
-                                new_title = translator._translate_text(
-                                    translated_tc.title,
-                                    ai_connector,
-                                    context="title (re-translation)"
-                                )
-                                if new_title:
-                                    translated_tc.title = new_title
-                                    re_translate_needed = True
-
-                            # Check each step
-                            for step_idx, step in enumerate(translated_tc.test_steps):
-                                # Check action
-                                if translator._detect_english_words(step.action):
-                                    logger.warning(f"[UI-TRANSLATION] PASS 2: Re-translating step {step_idx + 1} action (had English)")
-                                    new_action = translator._translate_text(
-                                        step.action,
-                                        ai_connector,
-                                        context=f"step {step_idx + 1} action (re-translation)"
-                                    )
-                                    if new_action:
-                                        step.action = new_action
-                                        re_translate_needed = True
-
-                                # Check expected_result
-                                if translator._detect_english_words(step.expected_result):
-                                    logger.warning(f"[UI-TRANSLATION] PASS 2: Re-translating step {step_idx + 1} expected (had English)")
-                                    new_expected = translator._translate_text(
-                                        step.expected_result,
-                                        ai_connector,
-                                        context=f"step {step_idx + 1} expected (re-translation)"
-                                    )
-                                    if new_expected:
-                                        step.expected_result = new_expected
-                                        re_translate_needed = True
-
-                            if re_translate_needed:
-                                logger.warning(f"[UI-TRANSLATION] PASS 2: Re-translation complete")
-                                # Validate again
-                                is_valid, english_words = translator.validate_hebrew_output(translated_tc)
-                                if is_valid:
-                                    logger.warning(f"✅ [UI-TRANSLATION] PASS 2 SUCCESS: All fields now Hebrew")
-                                else:
-                                    logger.warning(f"⚠️ [UI-TRANSLATION] PASS 2: Still has English: {english_words[:3]}")
-                        else:
-                            logger.warning(f"✅ [UI-TRANSLATION] VALIDATION PASSED: Test case is fully Hebrew")
-
-                        translated_test_cases.append(translated_tc)
-
-                        logger.warning(f"[UI-TRANSLATION] Test case {tc_index + 1} ready for display")
-                        logger.warning(f"[UI-TRANSLATION] Title: {translated_tc.title[:50]}")
-                        if translated_tc.test_steps:
-                            logger.warning(f"[UI-TRANSLATION] Step 1 action: {translated_tc.test_steps[0].action[:50]}")
+                        logger.warning(f"🔒 TRANSLATION APPLIED TO ALL FIELDS - 100% HEBREW OUTPUT ENFORCED")
+                        logger.warning(f"✅ All {len(test_cases)} test cases translated and validated")
                         logger.warning(f"{'='*80}\n")
 
-                    # Update session state with translated test cases
-                    test_cases = translated_test_cases
-                    st.session_state.test_cases[scenario.id] = translated_test_cases
-
-                    # CRITICAL: Log completion
-                    logger.warning(f"\n{'='*80}")
-                    logger.warning(f"🔒 TRANSLATION APPLIED TO ALL FIELDS - 100% HEBREW OUTPUT ENFORCED")
-                    logger.warning(f"✅ All {len(test_cases)} test cases translated and validated")
-                    logger.warning(f"{'='*80}\n")
-
-                except Exception as e:
-                    logger.error(f"❌ [UI-TRANSLATION] CRITICAL ERROR: {e}")
-                    import traceback
-                    logger.error(traceback.format_exc())
-                    # Continue with original test cases if translation fails
-                    pass
+                    except Exception as e:
+                        logger.error(f"❌ [UI-TRANSLATION] CRITICAL ERROR: {e}")
+                        import traceback
+                        logger.error(traceback.format_exc())
+                        # Continue with original test cases if translation fails
+                        pass
 
             with st.expander(f"📋 {scenario.name} ({len(test_cases)} test case(s))", expanded=True):
                 for tc_idx, test_case in enumerate(test_cases):
                     # ===== FINAL VALIDATION: Before rendering =====
                     # Check for any remaining English right before display
                     if language_mode == "hebrew":
-                        try:
-                            ai_connector = AIServiceConnector(config=st.session_state.config)
-                            translator = EnglishToHebrewTranslator(ai_connector)
+                        # Skip if content is already Hebrew
+                        import re as _re
+                        _tc_text = test_case.title + ' ' + ' '.join(s.action for s in test_case.test_steps)
+                        _heb_chars = len(_re.findall(r'[\u0590-\u05FF]', _tc_text))
+                        _total_chars = len(_tc_text.replace(' ', ''))
+                        _is_already_hebrew = _total_chars > 0 and _heb_chars / _total_chars > 0.3
 
-                            is_valid, english_words = translator.validate_hebrew_output(test_case)
-                            if not is_valid:
-                                logger.warning(f"⚠️ [UI-FINAL-CHECK] Found English words before display: {english_words[:3]}")
-                                logger.warning(f"[UI-FINAL-CHECK] Re-translating before display...")
+                        if _is_already_hebrew:
+                            pass  # Already Hebrew, no translation needed
+                        else:
+                            try:
+                                ai_connector = AIServiceConnector(config=st.session_state.config)
+                                translator = EnglishToHebrewTranslator(ai_connector)
 
-                                # Quick re-translate for fields with English
-                                if translator._detect_english_words(test_case.title):
-                                    new_title = translator._translate_text(
-                                        test_case.title,
-                                        ai_connector,
-                                        context="final title translation"
-                                    )
-                                    if new_title:
-                                        test_case.title = new_title
+                                is_valid, english_words = translator.validate_hebrew_output(test_case)
+                                if not is_valid:
+                                    logger.warning(f"⚠️ [UI-FINAL-CHECK] Found English words before display: {english_words[:3]}")
+                                    logger.warning(f"[UI-FINAL-CHECK] Re-translating before display...")
 
-                                for step in test_case.test_steps:
-                                    if translator._detect_english_words(step.action):
-                                        new_action = translator._translate_text(
-                                            step.action,
+                                    # Quick re-translate for fields with English
+                                    if translator._detect_english_words(test_case.title):
+                                        new_title = translator._translate_text(
+                                            test_case.title,
                                             ai_connector,
-                                            context="final step action translation"
+                                            context="final title translation"
                                         )
-                                        if new_action:
-                                            step.action = new_action
+                                        if new_title:
+                                            test_case.title = new_title
 
-                                    if translator._detect_english_words(step.expected_result):
-                                        new_expected = translator._translate_text(
-                                            step.expected_result,
-                                            ai_connector,
-                                            context="final step expected translation"
-                                        )
-                                        if new_expected:
-                                            step.expected_result = new_expected
+                                    for step in test_case.test_steps:
+                                        if translator._detect_english_words(step.action):
+                                            new_action = translator._translate_text(
+                                                step.action,
+                                                ai_connector,
+                                                context="final step action translation"
+                                            )
+                                            if new_action:
+                                                step.action = new_action
 
-                                logger.warning(f"[UI-FINAL-CHECK] Test case re-translated before display")
-                        except Exception as e:
-                            logger.warning(f"⚠️ [UI-FINAL-CHECK] Error during final validation: {e}")
+                                        if translator._detect_english_words(step.expected_result):
+                                            new_expected = translator._translate_text(
+                                                step.expected_result,
+                                                ai_connector,
+                                                context="final step expected translation"
+                                            )
+                                            if new_expected:
+                                                step.expected_result = new_expected
+
+                                    logger.warning(f"[UI-FINAL-CHECK] Test case re-translated before display")
+                            except Exception as e:
+                                logger.warning(f"⚠️ [UI-FINAL-CHECK] Error during final validation: {e}")
 
                     # ===== RENDER: Now safe to display =====
                     st.markdown(f"### {test_case.title}")
 
                     # Preconditions
                     if test_case.preconditions:
-                        st.markdown("**Preconditions:**")
+                        st.markdown("**תנאי קדם:**")
                         for precond in test_case.preconditions:
                             st.markdown(f"- {precond}")
 
                     # Test steps
-                    st.markdown("**Test Steps:**")
+                    st.markdown("**שלבי בדיקה:**")
                     for i, step in enumerate(test_case.test_steps):
                         step_num = getattr(step, 'step_number', i + 1)
-                        st.markdown(f"{step_num}. **Action:** {step.action}")
-                        st.markdown(f"   **Expected:** {step.expected_result}")
+                        st.markdown(f"{step_num}. **פעולה:** {step.action}")
+                        st.markdown(f"   **תוצאה צפויה:** {step.expected_result}")
                     
                     # Expected results
                     if test_case.expected_results:
@@ -1939,45 +2092,8 @@ def display_export_ui():
         st.warning("⚠️ No test cases to export")
         return
 
-    # ===== CRITICAL: Force translation BEFORE export =====
-    # Detect language mode from configuration
-    language_mode = st.session_state.config.test_generation.get('language_mode', 'auto')
-    if language_mode == 'auto':
-        # Auto-detect from parsed document if available
-        if st.session_state.parsed_document and st.session_state.parsed_document.content:
-            content_sample = st.session_state.parsed_document.content[:500].lower()
-            language_mode = "hebrew" if any(hebrew_indicator in content_sample for hebrew_indicator in ['שמ', 'ממש', 'אנ', 'היא']) else "english"
-
-    if language_mode == "hebrew" and all_test_cases:
-        try:
-            ai_connector = AIServiceConnector(config=st.session_state.config)
-            translator = EnglishToHebrewTranslator(ai_connector)
-
-            # Translate ALL test cases before export
-            translated_test_cases = []
-            for tc in all_test_cases:
-                translated_tc, success, details = translator.translate_test_case(tc, ai_connector)
-
-                if success:
-                    # Validation check
-                    is_valid, english_words = translator.validate_hebrew_output(translated_tc)
-                    if not is_valid:
-                        logger.warning(f"⚠️ [EXPORT] English words still in test case: {english_words[:3]}")
-
-                    translated_test_cases.append(translated_tc)
-                    logger.debug(f"[EXPORT] Translated test case: {translated_tc.title}")
-                else:
-                    logger.warning(f"⚠️ [EXPORT] Translation failed: {details}")
-                    # Fallback to original
-                    translated_test_cases.append(tc)
-
-            # Use translated test cases for export
-            all_test_cases = translated_test_cases
-
-        except Exception as e:
-            logger.error(f"❌ [EXPORT] Error forcing translation: {e}")
-            # Continue with original test cases if translation fails
-            pass
+    # Test cases are already generated in the target language (Hebrew/English)
+    # at generation time - no translation needed at export time.
 
     st.markdown(f"**Total test cases:** {len(all_test_cases)}")
 
@@ -2133,6 +2249,11 @@ def phase4_project_coverage():
             df = pd.DataFrame(all_test_cases_list)
         else:
             df = None
+        
+        # FIX: בדוק אם df הוא None לפני שימוש
+        if df is None:
+            st.info("📝 No test cases generated yet. Generate scenarios and test cases to see analytics.")
+            return
 
         # Coverage Metrics
         col1, col2, col3, col4 = st.columns(4)
@@ -2550,8 +2671,9 @@ def display_file_export_ui(all_test_cases: List[TestCase]):
     
     # Export format selection
     export_format = st.radio(
-        "Export Format",
-        options=["JSON", "CSV"],
+        "פורמט ייצוא",
+        options=["Excel", "CSV", "JSON"],
+        index=0,
         horizontal=True
     )
     
@@ -2567,27 +2689,51 @@ def display_file_export_ui(all_test_cases: List[TestCase]):
     # Export button
     if st.button("📥 Download Export", type="primary"):
         try:
-            if export_format == "JSON":
+            if export_format == "Excel":
+                from io import BytesIO
+                from datetime import datetime as _dt
+                # Determine chapter name from session state
+                chapter_name = ""
+                if st.session_state.get('selected_chapter'):
+                    chapter_name = st.session_state.selected_chapter.name
+                
+                excel_bytes = st.session_state.export_engine.export_test_cases_excel_bytes(
+                    all_test_cases,
+                    chapter_name=chapter_name
+                )
+                st.success("✅ Excel file ready for download")
+                st.download_button(
+                    label="⬇️ הורד Excel",
+                    data=excel_bytes,
+                    file_name=f"test_cases_{_dt.now().strftime('%Y%m%d_%H%M%S')}.xlsx",
+                    mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+                )
+            elif export_format == "JSON":
                 export_path = st.session_state.export_engine.export_test_cases_json(
                     all_test_cases,
                     include_metadata=include_metadata
                 )
+                st.success(f"✅ Exported to: {export_path}")
+                with open(export_path, 'rb') as f:
+                    st.download_button(
+                        label="⬇️ Download JSON",
+                        data=f.read(),
+                        file_name=os.path.basename(export_path),
+                        mime="application/json"
+                    )
             else:  # CSV
                 export_path = st.session_state.export_engine.export_test_cases_csv(
                     all_test_cases,
                     include_steps=include_steps
                 )
-            
-            st.success(f"✅ Exported to: {export_path}")
-            
-            # Provide download link
-            with open(export_path, 'rb') as f:
-                st.download_button(
-                    label=f"⬇️ Download {export_format}",
-                    data=f.read(),
-                    file_name=os.path.basename(export_path),
-                    mime="application/json" if export_format == "JSON" else "text/csv"
-                )
+                st.success(f"✅ Exported to: {export_path}")
+                with open(export_path, 'rb') as f:
+                    st.download_button(
+                        label="⬇️ Download CSV",
+                        data=f.read(),
+                        file_name=os.path.basename(export_path),
+                        mime="text/csv"
+                    )
         
         except Exception as e:
             st.error(f"❌ Error exporting: {e}")

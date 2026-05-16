@@ -250,13 +250,14 @@ def get_language_instruction(language: str) -> str:
         return "LANGUAGE: Use the appropriate language for the context. Generate professional, clear test scenarios."
 
 
-def build_hebrew_scenario_prompt(count: int, content: str) -> tuple[str, str]:
+def build_hebrew_scenario_prompt(count: int, content: str, test_types: Optional[list] = None) -> tuple[str, str]:
     """
     Build STRICT JSON-ONLY Hebrew prompt for scenario generation.
 
     Args:
         count: Number of scenarios to generate
         content: Chapter content
+        test_types: Optional list of test type keys to focus on
 
     Returns:
         Tuple of (system_prompt, user_prompt) both in Hebrew
@@ -285,10 +286,89 @@ CRITICAL: החזר ONLY JSON תקף. ללא טקסט, ללא markdown, ללא ה
 - אין תיוגים כמו "Action:" או "Expected:"
 - בחזור רק JSON."""
 
-    user_prompt = f"""תוכן:
+    # Build test type focused instructions or default distribution
+    test_type_instructions_he = {
+        "functional": "צור תסריטי בדיקה פונקציונליים המכסים לוגיקה עסקית, אימותים וזרימות עבודה",
+        "permissions": "צור תסריטי בדיקת הרשאות ובקרת גישה מבוססת תפקידים - בדוק מה כל תפקיד יכול ולא יכול לעשות",
+        "ui": "צור תסריטי בדיקות UI בלבד. כל תסריט חייב לבדוק דבר אחד מהרשימה הבאה: - תצוגת שדות: האם שדות מופיעים/נעלמים בהתאם למצב - כפתורים: האם כפתורים פעילים/מנוטרלים במצבים שונים - הודעות שגיאה/הצלחה: האם מוצגות בצורה נכונה ובמקום הנכון - ניווט בין טאבים: האם מעבר בין טאבים שומר/מאפס נתונים - ולידציה חזותית: סימון שדות חובה, הדגשת שגיאות - תצוגה רספונסיבית: האם המסך מתאים לגדלים שונים. אסור לבדוק לוגיקה עסקית - רק את ממשק המשתמש עצמו.",
+        "accessibility": "צור תסריטי בדיקת נגישות לפי הנחיות WCAG - קוראי מסך, ניווט מקלדת, ניגודיות",
+        "load": "צור תסריטי בדיקת עומסים וביצועים המכסים מגבלות מערכת, משתמשים בו-זמניים וזמני תגובה תחת לחץ",
+        "e2e": "צור תסריטי בדיקה מקצה לקצה המכסים זרימות עסקיות מלאות מתחילה ועד סוף על פני מסכים מרובים"
+    }
+
+    if test_types and test_types != ['functional']:
+        # Build focused test type section that REPLACES the default distribution
+        type_section = "\n\nהנחיות קריטיות - סוגי בדיקות נדרשים:\n"
+        type_section += f"חובה: כל {count} התסריטים חייבים להיות מהסוגים הבאים בלבד:\n\n"
+        per_type_count = max(1, count // len(test_types))
+        for i, t in enumerate(test_types):
+            if t in test_type_instructions_he:
+                type_count = per_type_count if i < len(test_types) - 1 else count - per_type_count * (len(test_types) - 1)
+                type_section += f"- {test_type_instructions_he[t]} ({type_count} תסריטים)\n"
+        type_section += "\nאסור לייצר תסריטים מסוגים אחרים. רק הסוגים שצוינו למעלה.\n"
+
+        user_prompt = f"""תוכן:
 {content}
 
 צור {count} תסריטי בדיקה.
+{type_section}
+כללים:
+- כל title: שם תסריט בעברית (3-10 מילים)
+- כל action: פעולה עסקית בעברית (6-20 מילים)
+- כל expected: התנהגות מערכת ספציפית בעברית (10-25 מילים)
+
+דוגמה תסריט:
+title: "משתמש מחובר שולח בקשה"
+steps:
+- action: "משתמש מחובר לוחץ על כפתור שלח בקשה"
+  expected: "המערכת שומרת את הבקשה וסטטוס משתנה ל'ממתינה לאישור'"
+
+בחזור רק JSON. אין טקסט אחר."""
+    else:
+        # Default distribution (functional or no test types specified)
+        # Calculate scenario type distribution
+        happy_path_count = int(count * 0.3)
+        business_rule_count = int(count * 0.3)
+        negative_count = int(count * 0.2)
+        edge_case_count = count - happy_path_count - business_rule_count - negative_count
+
+        user_prompt = f"""תוכן:
+{content}
+
+צור {count} תסריטי בדיקה.
+
+הנחיות קריטיות לסוגי תרחישים:
+חובה לייצר מגוון של סוגי תרחישים:
+
+1. תרחישי HAPPY PATH ({happy_path_count} תרחישים - 30%):
+- קלט תקין, זרימה מוצלחת
+- דוגמה: "משתמש שולח בקשה תקינה ומקבל אישור"
+- עדיפות: בינונית
+- ציון סיכון: 9.0
+
+2. תרחישי כללים עסקיים ({business_rule_count} תרחישים - 30%):
+- בדיקת אילוצים עסקיים ואימותים
+- דוגמה: "המערכת מאמתת שכמה כללים עסקיים חלים"
+- עדיפות: גבוהה
+- ציון סיכון: 18.0
+
+3. תרחישים שליליים ({negative_count} תרחישים - 20%):
+- קלט לא תקין, טיפול בשגיאות
+- דוגמה: "משתמש שולח נתונים לא תקינים והמערכת דוחה בקשה"
+- עדיפות: גבוהה
+- ציון סיכון: 20.0
+
+4. תרחישי מקרי קצה ({edge_case_count} תרחישים - 20%):
+- תנאי גבול, מקרים נדירים
+- דוגמה: "משתמש שולח בקשה בגבול המערכת"
+- עדיפות: בינונית
+- ציון סיכון: 12.0
+
+כללי זיהוי סוג תרחיש:
+- HAPPY_PATH: מכיל מילים כמו "תקין", "הצלחה", "השלמה", "אישור"
+- BUSINESS_RULE: מכיל מילים כמו "כלל", "אימות", "אילוץ", "עסקי"
+- NEGATIVE: מכיל מילים כמו "לא תקין", "שגיאה", "דחייה", "כישלון", "הפרה"
+- EDGE_CASE: מכיל מילים כמו "גבול", "מגבלה", "קצה", "פינה", "קיצוני"
 
 כללים:
 - כל title: שם תסריט בעברית (3-10 מילים)
@@ -306,13 +386,14 @@ steps:
     return system_prompt, user_prompt
 
 
-def build_english_scenario_prompt(count: int, content: str) -> tuple[str, str]:
+def build_english_scenario_prompt(count: int, content: str, test_types: Optional[list] = None) -> tuple[str, str]:
     """
     Build STRICT JSON-ONLY English prompt for scenario generation.
 
     Args:
         count: Number of scenarios to generate
         content: Chapter content
+        test_types: Optional list of test type keys to focus on
 
     Returns:
         Tuple of (system_prompt, user_prompt) both in English
@@ -341,10 +422,89 @@ Rules:
 - No field labels like "Action:" or "Expected:"
 - Return ONLY JSON."""
 
-    user_prompt = f"""Content:
+    # Build test type focused instructions or default distribution
+    test_type_instructions_en = {
+        "functional": "Generate functional test scenarios covering business logic, validations, and workflows",
+        "permissions": "Generate user permission and role-based access control scenarios - test what each role can and cannot do",
+        "ui": "Generate UI test scenarios covering interface elements, navigation, buttons, forms, and visual feedback",
+        "accessibility": "Generate accessibility test scenarios following WCAG guidelines - screen readers, keyboard navigation, contrast",
+        "load": "Generate load and performance test scenarios covering system limits, concurrent users, and response times under stress",
+        "e2e": "Generate end-to-end test scenarios covering complete business flows from start to finish across multiple screens"
+    }
+
+    if test_types and test_types != ['functional']:
+        # Build focused test type section that REPLACES the default distribution
+        type_section = "\n\nCRITICAL TEST TYPE REQUIREMENTS:\n"
+        type_section += f"ALL {count} scenarios MUST be of the following types ONLY:\n\n"
+        per_type_count = max(1, count // len(test_types))
+        for i, t in enumerate(test_types):
+            if t in test_type_instructions_en:
+                type_count = per_type_count if i < len(test_types) - 1 else count - per_type_count * (len(test_types) - 1)
+                type_section += f"- {test_type_instructions_en[t]} ({type_count} scenarios)\n"
+        type_section += "\nDO NOT generate scenarios of any other type. ONLY the types listed above.\n"
+
+        user_prompt = f"""Content:
 {content}
 
 Generate {count} test scenarios.
+{type_section}
+Rules:
+- Each title: test scenario name (3-10 words)
+- Each action: business action (6-20 words)
+- Each expected: specific system behavior (10-25 words)
+
+Example scenario:
+title: "User submits valid request"
+steps:
+- action: "User clicks submit button with valid data"
+  expected: "System saves request and status changes to 'Pending Approval'"
+
+Return ONLY JSON. No other text."""
+    else:
+        # Default distribution (functional or no test types specified)
+        # Calculate scenario type distribution
+        happy_path_count = int(count * 0.3)
+        business_rule_count = int(count * 0.3)
+        negative_count = int(count * 0.2)
+        edge_case_count = count - happy_path_count - business_rule_count - negative_count
+
+        user_prompt = f"""Content:
+{content}
+
+Generate {count} test scenarios.
+
+CRITICAL SCENARIO TYPE GUIDANCE:
+You MUST generate a diverse mix of scenario types:
+
+1. HAPPY PATH SCENARIOS ({happy_path_count} scenarios - 30%):
+- Valid input, successful flow
+- Example: "User submits valid request and receives confirmation"
+- Priority: MEDIUM
+- Risk Score: 9.0
+
+2. BUSINESS RULE SCENARIOS ({business_rule_count} scenarios - 30%):
+- Test business constraints and validations
+- Example: "System validates multiple business rules apply"
+- Priority: HIGH
+- Risk Score: 18.0
+
+3. NEGATIVE SCENARIOS ({negative_count} scenarios - 20%):
+- Invalid input, error handling
+- Example: "User submits invalid data and system rejects request"
+- Priority: HIGH
+- Risk Score: 20.0
+
+4. EDGE CASE SCENARIOS ({edge_case_count} scenarios - 20%):
+- Boundary conditions, rare cases
+- Example: "User submits request at system limit boundary"
+- Priority: MEDIUM
+- Risk Score: 12.0
+
+SCENARIO TYPE IDENTIFICATION RULES:
+- HAPPY_PATH: Contains words like "valid", "success", "complete", "confirm"
+- BUSINESS_RULE: Contains words like "rule", "validate", "constraint", "business"
+- NEGATIVE: Contains words like "invalid", "error", "reject", "fail", "violation"
+- EDGE_CASE: Contains words like "boundary", "limit", "edge", "corner", "extreme"
 
 Rules:
 - Each title: test scenario name (3-10 words)

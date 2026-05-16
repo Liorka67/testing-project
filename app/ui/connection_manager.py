@@ -1,6 +1,8 @@
 """
 Connection management UI component for integration providers.
 """
+import json
+import os
 import streamlit as st
 import logging
 from typing import Dict, Any, Optional
@@ -10,6 +12,8 @@ from app.integrations.integration_manager import IntegrationManager
 
 logger = logging.getLogger(__name__)
 
+JIRA_CONFIG_PATH = "config/jira_config.json"
+
 
 class ConnectionManager:
     """UI component for managing integration connections."""
@@ -17,6 +21,8 @@ class ConnectionManager:
     def __init__(self, config: Config):
         self.config = config
         self.integration_manager = IntegrationManager(config)
+        # Auto-load saved Jira config on initialization
+        self._load_jira_config_from_file()
     
     def display_connection_setup(self) -> bool:
         """
@@ -186,12 +192,11 @@ class ConnectionManager:
         return False
     
     def _update_jira_config(self, url: str, username: str, password: str, project_key: str, issue_type: str):
-        """Update Jira configuration in session state."""
+        """Update Jira configuration in session state and persist to file."""
         if 'integrations' not in st.session_state.config.data:
             st.session_state.config.data['integrations'] = {}
         
-        st.session_state.config.data['integrations']['enabled'] = True
-        st.session_state.config.data['integrations']['jira'] = {
+        jira_config = {
             'enabled': True,
             'url': url,
             'username': username,
@@ -205,8 +210,54 @@ class ConnectionManager:
             }
         }
         
+        st.session_state.config.data['integrations']['enabled'] = True
+        st.session_state.config.data['integrations']['jira'] = jira_config
+        
+        # Persist to file
+        self._save_jira_config_to_file(jira_config)
+        
         # Reinitialize integration manager with new config
         st.session_state.integration_manager = IntegrationManager(st.session_state.config)
+
+    def _save_jira_config_to_file(self, jira_config: Dict[str, Any]):
+        """Save Jira configuration to local JSON file."""
+        try:
+            os.makedirs(os.path.dirname(JIRA_CONFIG_PATH), exist_ok=True)
+            with open(JIRA_CONFIG_PATH, 'w', encoding='utf-8') as f:
+                json.dump(jira_config, f, indent=2, ensure_ascii=False)
+            logger.info(f"Jira configuration saved to {JIRA_CONFIG_PATH}")
+        except Exception as e:
+            logger.error(f"Failed to save Jira config to file: {e}")
+
+    def _load_jira_config_from_file(self):
+        """Load Jira configuration from local JSON file if it exists."""
+        if not os.path.exists(JIRA_CONFIG_PATH):
+            return
+        
+        try:
+            with open(JIRA_CONFIG_PATH, 'r', encoding='utf-8') as f:
+                jira_config = json.load(f)
+            
+            if not jira_config.get('enabled'):
+                return
+            
+            # Apply to config
+            if 'integrations' not in self.config.data:
+                self.config.data['integrations'] = {}
+            
+            self.config.data['integrations']['enabled'] = True
+            self.config.data['integrations']['jira'] = jira_config
+            
+            # Also update session state config if available
+            if hasattr(st, 'session_state') and 'config' in st.session_state:
+                if 'integrations' not in st.session_state.config.data:
+                    st.session_state.config.data['integrations'] = {}
+                st.session_state.config.data['integrations']['enabled'] = True
+                st.session_state.config.data['integrations']['jira'] = jira_config
+            
+            logger.info(f"Jira configuration loaded from {JIRA_CONFIG_PATH} (url={jira_config.get('url')})")
+        except Exception as e:
+            logger.warning(f"Failed to load Jira config from file: {e}")
     
     def _update_tfs_config(self, url: str, username: str, password: str, project_key: str, area_path: str, iteration_path: str):
         """Update TFS configuration in session state."""
